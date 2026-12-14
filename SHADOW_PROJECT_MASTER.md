@@ -219,7 +219,7 @@ Initial approval date: 2026-12-14
 
 ### Primary Bilingual Logo — APPROVED
 
-Approved 2026-12-15. Official raster reference: IMG_7998.png.
+Approved 2026-12-15. Official raster reference: SHADOW_LOGO_APPROVED.png.
 
 - Folded charcoal S ribbon with orange inner illumination.
 - Thin orange vertical divider.
@@ -428,7 +428,7 @@ Primary project document:
 SHADOW_PROJECT_MASTER.md
 
 Official approved logo reference:
-IMG_7998.png
+SHADOW_LOGO_APPROVED.png
 
 Historical initial logo reference:
 SHADOW_LOGO_V1.png
@@ -559,7 +559,7 @@ Status: PENDING
 
 ### Version 1.5
 
-- Approved and verified IMG_7998.png as the official bilingual raster logo.
+- Approved and verified SHADOW_LOGO_APPROVED.png as the official bilingual raster logo.
 - Removed all taglines from the fixed logo; retained approved tagline architecture independently.
 - Preserved the historical logo reference and all other approved decisions.
 - Production vector files and complementary variants remain pending.
