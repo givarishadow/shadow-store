@@ -1,7 +1,7 @@
 
 # SHADOW — Project Master
 
-Version: 1.7
+Version: 1.8
 Last updated: 2026-12-15
 Project language: Persian (fa), RTL
 Document status: Active
@@ -228,7 +228,7 @@ Approved 2026-12-15. Official raster reference: SHADOW_LOGO_APPROVED.png.
 - Preserve the approved composition. Exact palette and production vector files remain pending.
 - SHADOW_LOGO_V1.png is the historical initial reference, not the current official logo.
 
-## 8. Color System — PROPOSED
+## 8. Color System — APPROVED
 
 ### Shadow Black
 HEX: #222222
@@ -266,7 +266,14 @@ Usage:
 - Clean surfaces
 - Supporting backgrounds
 
-### Shadow Gray
+### Graphite
+HEX: #444444
+
+Usage:
+- Secondary typography
+- Supporting dark surfaces
+
+### Metallic Gray
 HEX: #929292
 
 Usage:
@@ -287,7 +294,7 @@ Usage:
 - Orange should not be the dominant color.
 - Preserve a premium and minimal appearance.
 - Ensure appropriate contrast and readability.
-- Signature orange is approved. Remaining palette colors require final user approval.
+- All seven palette colors are approved.
 
 ## 9. Typography — PROPOSED
 
@@ -323,7 +330,7 @@ Final font selection requires user approval.
 - Primary and secondary taglines: APPROVED
 - Updated visual identity preview: COMPLETE
 - Primary bilingual raster logo: APPROVED AND VERIFIED
-- Final color palette: PENDING
+- Final color palette: APPROVED
 - Final typography system: PENDING
 - Production-ready vector logo: PENDING
 - Light logo version: PENDING
@@ -487,7 +494,7 @@ Status: PENDING
 
 1. Preserve the approved bilingual logo and develop complementary Persian-only, English-only and symbol-only variants for approval.
 2. Finalize the SHADOWTECH commercial wordmark.
-3. Approve the exact color palette.
+3. Apply the approved seven-color palette to visual identity deliverables.
 4. Approve Persian and English typography.
 5. Prepare production-ready vector logo files.
 6. Prepare light, dark, and monochrome logo variants.
@@ -505,7 +512,7 @@ Status: PENDING
 - Social media username availability is not verified.
 - Contact information shown in design previews is illustrative.
 - Final production logo files are not yet available.
-- Exact color codes and fonts require approval.
+- Final fonts require approval; color codes are approved.
 - Technical stack compatibility requires validation.
 - GitHub read and direct write access verified on test/write-access; commit 57c41acc8ec79995fdf8fd7c0362b989a50bf777 was read back successfully.
 - Codex cloud environment configured; branch push and pull request creation verified via test PR #1.
@@ -578,5 +585,11 @@ Status: PENDING
 - User clarified the approved signature orange is #FF901F (RGB 255, 144, 31), not #F5A044.
 - Corrected the active palette; the approved logo file remains unchanged.
 - Other palette colors remain pending approval.
+
+### Version 1.8
+
+- Approved the complete seven-color palette: Shadow Black #222222, Signature Orange #FF901F, Warm White #F8F7F5, Graphite #444444, Metallic Gray #929292, Pure White #FFFFFF, Deep Orange #B84F00.
+- Preserved the approved logo file unchanged.
+- Typography and production logo variants remain pending.
 
 ## End of Project Master
