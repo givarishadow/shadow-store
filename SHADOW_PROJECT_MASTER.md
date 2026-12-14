@@ -1,7 +1,7 @@
 
 # SHADOW — Project Master
 
-Version: 1.4
+Version: 1.5
 Last updated: 2026-12-15
 Project language: Persian (fa), RTL
 Document status: Active
@@ -109,10 +109,9 @@ Focus on meaningful product selection, clarity, authenticity, and customer value
 Persian: فراتر
 English: Beyond
 
-Use the Persian tagline with the Persian wordmark (سایه | فراتر), and the English tagline with SHADOW.
+All approved taglines remain independent of the fixed logo. Use فراتر or Beyond as a separate brand signature.
 
 Applications:
-- Primary logo
 - Brand signature
 - Corporate identity
 - Packaging
@@ -218,26 +217,16 @@ Initial approval date: 2026-12-14
 - Preserve the approved symbol.
 - Do not reopen logo selection unless requested.
 
-### Logo Update — Version 1.2
+### Primary Bilingual Logo — APPROVED
 
-- Preserve the approved S-shaped symbol.
-- Use the updated brand architecture.
-- Replace the retired tagline with Beyond in English and فراتر in Persian.
-- Remove punctuation from the tagline.
-- Develop SHADOWTECH commercial wordmark.
-- Maintain visual consistency across all applications.
+Approved 2026-12-15. Official raster reference: IMG_7998.png.
 
-The revised identity board is a design preview.
-Production-ready vector logo files are still pending.
-
-### Existing Logo Reference
-
-Repository file:
-SHADOW_LOGO_V1.png
-
-This file is the approved initial visual reference.
-
-It contains the previous tagline and must not be treated as the final Version 1.2 production logo.
+- Folded charcoal S ribbon with orange inner illumination.
+- Thin orange vertical divider.
+- Persian سایه above English SHADOW, with orange accent on the tip of س and orange crossbar-free A.
+- Warm light background; no tagline inside the logo.
+- Preserve the approved composition. Exact palette and production vector files remain pending.
+- SHADOW_LOGO_V1.png is the historical initial reference, not the current official logo.
 
 ## 8. Color System — PROPOSED
 
@@ -330,6 +319,7 @@ Final font selection requires user approval.
 - Brand architecture: APPROVED
 - Primary and secondary taglines: APPROVED
 - Updated visual identity preview: COMPLETE
+- Primary bilingual raster logo: APPROVED AND VERIFIED
 - Final color palette: PENDING
 - Final typography system: PENDING
 - Production-ready vector logo: PENDING
@@ -437,7 +427,10 @@ https://github.com/givarishadow/shadow-store
 Primary project document:
 SHADOW_PROJECT_MASTER.md
 
-Initial logo reference:
+Official approved logo reference:
+IMG_7998.png
+
+Historical initial logo reference:
 SHADOW_LOGO_V1.png
 
 ### Repository Rules
@@ -489,7 +482,7 @@ Status: PENDING
 
 ## 18. Current Next Actions
 
-1. Finalize the updated Persian logo سایه | فراتر and English SHADOW | Beyond.
+1. Preserve the approved bilingual logo and develop complementary Persian-only, English-only and symbol-only variants for approval.
 2. Finalize the SHADOWTECH commercial wordmark.
 3. Approve the exact color palette.
 4. Approve Persian and English typography.
@@ -563,5 +556,12 @@ Status: PENDING
 - Defined distinct applications for each layer and fully Persian primary logo lockup.
 - Confirmed deletion of the test branch.
 - Preserved previous brand decisions and project roadmap.
+
+### Version 1.5
+
+- Approved and verified IMG_7998.png as the official bilingual raster logo.
+- Removed all taglines from the fixed logo; retained approved tagline architecture independently.
+- Preserved the historical logo reference and all other approved decisions.
+- Production vector files and complementary variants remain pending.
 
 ## End of Project Master
