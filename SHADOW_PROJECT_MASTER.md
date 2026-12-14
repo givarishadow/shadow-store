@@ -1,7 +1,7 @@
 
 # SHADOW — Project Master
 
-Version: 1.13
+Version: 1.14
 Last updated: 2026-12-15
 Project language: Persian (fa), RTL
 Document status: Active
@@ -236,6 +236,10 @@ Approved 2026-12-15: horizontal and vertical bilingual lockups, standalone Persi
 
 Approved 2026-12-15. Preserve the crossbar-free orange A, heavier SHADOW lettering, lighter graphite TECH lettering, and orange horizontal crossbar only in the final H. Both vertical strokes of the final H remain graphite. No tagline in the fixed wordmark. SHADOWTECH_Logo_Kit.zip is stored on main; Git blob SHA 3bdcf0bca7072a279db12ae4cd2c6f3dd0437667 matches the delivered archive; ZIP integrity verified. Light, dark, monochrome and transparent exports delivered; final vector and print QA and combined S-symbol lockup remain pending.
 
+### SHADOW Visual Language — APPROVED
+
+Light First is the primary identity; dark treatments are complementary for selected campaigns. Combine Shadow & Light, Signature Geometry and Precision Lines in one system. Suggested composition ratio: 60% warm light, 30% dark/gray, 10% signature orange; guidance, not a mandatory ratio. Art direction principle: سایه در نگاه اول حس ظرافت، کیفیت و آرامش را منتقل کند و در نگاه دوم شخصیت تکنولوژیک خود را نشان دهد. This is strictly an internal design principle, NOT a new brand tagline. All approved taglines and narrative remain unchanged. Preserve Estedad, Manrope and Space Grotesk and the approved seven-color palette. SHADOW_Graphic_System_Kit.zip contains 52 files including 24 SVG and 24 PNG assets, previews and documentation. Main-branch Git blob SHA 1bd2de94f01f1c29ff6a48240eb0ca898c2a7ab5 matches local archive exactly; ZIP integrity passed. Icon examples are not a complete icon library. Physical print and design-software compatibility QA remain pending.
+
 ## 8. Color System — APPROVED
 
 ### Shadow Black
@@ -336,7 +340,7 @@ Logo asset kit: SHADOW_Logo_Kit.zip delivered in chat; provisionally accepted by
 - Monochrome logo version: CONCEPT APPROVED; PRODUCTION PENDING
 - SHADOWTECH commercial wordmark: VISUAL DESIGN APPROVED; ASSET KIT VERIFIED; FINAL PRODUCTION QA PENDING
 - Brand icon and favicon: CONCEPT APPROVED; PRODUCTION PENDING
-- Graphic-element system: PENDING
+- Graphic-element system: APPROVED; DIGITAL ASSET KIT VERIFIED; PHYSICAL PRINT QA PENDING
 - Product photography direction: PENDING
 - Shopping bag design: PENDING FINALIZATION
 - Packaging design: PENDING FINALIZATION
@@ -491,7 +495,7 @@ Status: PENDING
 ## 18. Current Next Actions
 
 1. Preserve the approved bilingual logo and produce the approved complementary lockups and standalone variants.
-2. SHADOWTECH wordmark approved and kit verified. Prepare combined S-symbol lockup and perform desktop/vector/print QA for both logo kits. Next visual identity priority: graphic-element system and product photography direction.
+2. SHADOWTECH wordmark approved and kit verified. Prepare combined S-symbol lockup and perform desktop/vector/print QA for both logo kits. Graphic-element system approved and kit verified. Next visual identity priority: product photography direction.
 3. Apply the approved seven-color palette to visual identity deliverables.
 4. Apply the approved three-font typography system.
 5. Prepare production-ready vector logo files.
@@ -618,5 +622,12 @@ Status: PENDING
 - Recorded approved SHADOWTECH commercial wordmark and its signature orange A and final H crossbar.
 - Verified uploaded SHADOWTECH_Logo_Kit.zip against the delivered archive and ZIP integrity.
 - Combined S-symbol lockup and final production QA remain pending.
+
+### Version 1.14
+
+- Approved unified SHADOW Visual Language and Light First direction.
+- Recorded internal art direction principle explicitly as not a tagline; preserved official taglines and narrative.
+- Verified uploaded graphic system kit against local Git blob SHA and ZIP integrity.
+- Physical print and design-software QA remain pending. Next design priority: product photography direction.
 
 ## End of Project Master
