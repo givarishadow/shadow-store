@@ -1,7 +1,7 @@
 
 # SHADOW — Project Master
 
-Version: 1.5
+Version: 1.6
 Last updated: 2026-12-15
 Project language: Persian (fa), RTL
 Document status: Active
@@ -238,8 +238,11 @@ Usage:
 - Logo
 - Dark backgrounds
 
-### Shadow Orange
-HEX: #FFA45B
+### SHADOW Amber — APPROVED
+HEX: #F5A044
+RGB: 245, 160, 68
+
+Approved signature orange; supersedes previous proposed orange values. Existing approved raster logo remains unchanged.
 
 Usage:
 - Brand accent
@@ -284,7 +287,7 @@ Usage:
 - Orange should not be the dominant color.
 - Preserve a premium and minimal appearance.
 - Ensure appropriate contrast and readability.
-- Exact color codes require final user approval.
+- Signature orange is approved. Remaining palette colors require final user approval.
 
 ## 9. Typography — PROPOSED
 
@@ -563,5 +566,11 @@ Status: PENDING
 - Removed all taglines from the fixed logo; retained approved tagline architecture independently.
 - Preserved the historical logo reference and all other approved decisions.
 - Production vector files and complementary variants remain pending.
+
+### Version 1.6
+
+- Approved SHADOW Amber (#F5A044) as the signature orange.
+- Preserved the approved raster logo without modification.
+- Remaining palette colors and typography await approval.
 
 ## End of Project Master
