@@ -1,7 +1,7 @@
 
 # SHADOW — Project Master
 
-Version: 1.8
+Version: 1.9
 Last updated: 2026-12-15
 Project language: Persian (fa), RTL
 Document status: Active
@@ -296,32 +296,19 @@ Usage:
 - Ensure appropriate contrast and readability.
 - All seven palette colors are approved.
 
-## 9. Typography — PROPOSED
+## 9. Typography — APPROVED
 
-### Persian
-
-Vazirmatn
-
-### English
-
-Manrope
-
-### Proposed Font Weights
-
-- Regular
-- Medium
-- SemiBold
-- Bold
-
-### Typography Principles
-
-- Clear and readable.
-- Modern and minimal.
-- Suitable for Persian RTL interfaces.
-- Consistent across digital platforms.
-- Custom logo lettering remains separate from interface typography.
-
-Final font selection requires user approval.
+- Estedad: primary Persian font for all Persian content, UI, advertising and communications.
+- Manrope: primary English font for product names, specifications, general content and UI.
+- Space Grotesk: English display font for approved slogans, campaign headlines and signature typography.
+- Prices and numerals: Estedad or Manrope according to language and context.
+- Administration panel: Estedad and Manrope.
+- Packaging: all three according to their defined roles.
+- Suggested English usage ratio: 80% Manrope, 20% Space Grotesk; guidance only.
+- Avoid arbitrary mixing of English fonts within a text block.
+- Preserve the approved custom logo lettering unchanged.
+- Proposed weights: 400 body, 500 controls, 600 product titles, 700 headings and prices, 800 promotional headlines where supported by the font.
+- Verify font license files and supported weights before implementation; retain required OFL notices.
 
 ## 10. Visual Identity Deliverables
 
@@ -331,7 +318,7 @@ Final font selection requires user approval.
 - Updated visual identity preview: COMPLETE
 - Primary bilingual raster logo: APPROVED AND VERIFIED
 - Final color palette: APPROVED
-- Final typography system: PENDING
+- Final typography system: APPROVED
 - Production-ready vector logo: PENDING
 - Light logo version: PENDING
 - Dark logo version: PENDING
@@ -495,7 +482,7 @@ Status: PENDING
 1. Preserve the approved bilingual logo and develop complementary Persian-only, English-only and symbol-only variants for approval.
 2. Finalize the SHADOWTECH commercial wordmark.
 3. Apply the approved seven-color palette to visual identity deliverables.
-4. Approve Persian and English typography.
+4. Apply the approved three-font typography system.
 5. Prepare production-ready vector logo files.
 6. Prepare light, dark, and monochrome logo variants.
 7. Finalize brand icon and favicon.
@@ -512,7 +499,7 @@ Status: PENDING
 - Social media username availability is not verified.
 - Contact information shown in design previews is illustrative.
 - Final production logo files are not yet available.
-- Final fonts require approval; color codes are approved.
+- Color codes and font families are approved; implementation and license-file checks remain pending.
 - Technical stack compatibility requires validation.
 - GitHub read and direct write access verified on test/write-access; commit 57c41acc8ec79995fdf8fd7c0362b989a50bf777 was read back successfully.
 - Codex cloud environment configured; branch push and pull request creation verified via test PR #1.
@@ -591,5 +578,11 @@ Status: PENDING
 - Approved the complete seven-color palette: Shadow Black #222222, Signature Orange #FF901F, Warm White #F8F7F5, Graphite #444444, Metallic Gray #929292, Pure White #FFFFFF, Deep Orange #B84F00.
 - Preserved the approved logo file unchanged.
 - Typography and production logo variants remain pending.
+
+### Version 1.9
+
+- Approved Estedad, Manrope and Space Grotesk with distinct typography roles.
+- Preserved the approved logo and color palette.
+- Production logo variants and typography implementation remain pending.
 
 ## End of Project Master
