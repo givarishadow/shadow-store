@@ -1,7 +1,7 @@
 
 # SHADOW — Project Master
 
-Version: 1.3
+Version: 1.4
 Last updated: 2026-12-15
 Project language: Persian (fa), RTL
 Document status: Active
@@ -106,7 +106,10 @@ Focus on meaningful product selection, clarity, authenticity, and customer value
 
 ### Primary Tagline
 
-Beyond
+Persian: فراتر
+English: Beyond
+
+Use the Persian tagline with the Persian wordmark (سایه | فراتر), and the English tagline with SHADOW.
 
 Applications:
 - Primary logo
@@ -116,9 +119,17 @@ Applications:
 - Store signage
 - Selected marketing materials
 
-### Secondary Tagline
+### Brand Narrative — APPROVED
 
-Less Noise More Value
+Persian: فراتر از سایه
+English: Beyond the Shadow
+
+Applications: campaigns, store opening, brand films, About Us and brand storytelling. This narrative complements rather than replaces the primary tagline.
+
+### Secondary Tagline / Brand Philosophy
+
+Persian: هیاهوی کمتر، ارزش بیشتر
+English: Less Noise More Value
 
 Applications:
 - Website
@@ -131,7 +142,7 @@ Applications:
 ### Tagline Rules
 
 - No dots.
-- No punctuation.
+- No punctuation in the English taglines or primary Persian tagline. The approved Persian philosophy wording retains its Persian comma.
 - Secondary tagline may be displayed on two lines:
 
 Less Noise
@@ -211,7 +222,7 @@ Initial approval date: 2026-12-14
 
 - Preserve the approved S-shaped symbol.
 - Use the updated brand architecture.
-- Replace the retired tagline with Beyond.
+- Replace the retired tagline with Beyond in English and فراتر in Persian.
 - Remove punctuation from the tagline.
 - Develop SHADOWTECH commercial wordmark.
 - Maintain visual consistency across all applications.
@@ -478,7 +489,7 @@ Status: PENDING
 
 ## 18. Current Next Actions
 
-1. Finalize the updated SHADOW logo with Beyond.
+1. Finalize the updated Persian logo سایه | فراتر and English SHADOW | Beyond.
 2. Finalize the SHADOWTECH commercial wordmark.
 3. Approve the exact color palette.
 4. Approve Persian and English typography.
@@ -503,7 +514,7 @@ Status: PENDING
 - GitHub read and direct write access verified on test/write-access; commit 57c41acc8ec79995fdf8fd7c0362b989a50bf777 was read back successfully.
 - Codex cloud environment configured; branch push and pull request creation verified via test PR #1.
 - Previous HTTP 403 did not recur in the successful direct write test.
-- Test PR #1 closed without merging. Test branch deletion remains pending because the current connector has no branch deletion action.
+- Test PR #1 closed without merging. User deleted test/write-access; deletion verified by empty branch search and HTTP 404 for the deleted ref.
 - Manual updates remain a fallback if access fails.
 - ChatGPT manages strategy, design and documentation; Codex handles development; GitHub is the project source of truth. External changes require user approval.
 
@@ -545,5 +556,12 @@ Status: PENDING
 - Recorded successful GitHub and Codex write-access tests.
 - Closed test PR #1 without merging.
 - Preserved all approved brand decisions and visual identity next actions.
+
+### Version 1.4
+
+- Approved bilingual tagline architecture: primary فراتر / Beyond; narrative فراتر از سایه / Beyond the Shadow; philosophy هیاهوی کمتر، ارزش بیشتر / Less Noise More Value.
+- Defined distinct applications for each layer and fully Persian primary logo lockup.
+- Confirmed deletion of the test branch.
+- Preserved previous brand decisions and project roadmap.
 
 ## End of Project Master
