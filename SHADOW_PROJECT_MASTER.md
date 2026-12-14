@@ -1,7 +1,7 @@
 
 # SHADOW — Project Master
 
-Version: 1.12
+Version: 1.13
 Last updated: 2026-12-15
 Project language: Persian (fa), RTL
 Document status: Active
@@ -232,6 +232,10 @@ Approved 2026-12-15. Official raster reference: SHADOW_LOGO_APPROVED.png.
 
 Approved 2026-12-15: horizontal and vertical bilingual lockups, standalone Persian and English wordmarks, dark-background variant, black and white monochrome variants, independent S symbol, and light, dark and orange app-icon concepts. Favicon target sizes: 16, 32 and 64 px. Transparent PNG and genuine vector SVG/PDF/EPS production exports remain pending. The concept board is a visual reference, not a production asset. Preserve the official primary raster unchanged.
 
+### SHADOWTECH Commercial Wordmark — APPROVED
+
+Approved 2026-12-15. Preserve the crossbar-free orange A, heavier SHADOW lettering, lighter graphite TECH lettering, and orange horizontal crossbar only in the final H. Both vertical strokes of the final H remain graphite. No tagline in the fixed wordmark. SHADOWTECH_Logo_Kit.zip is stored on main; Git blob SHA 3bdcf0bca7072a279db12ae4cd2c6f3dd0437667 matches the delivered archive; ZIP integrity verified. Light, dark, monochrome and transparent exports delivered; final vector and print QA and combined S-symbol lockup remain pending.
+
 ## 8. Color System — APPROVED
 
 ### Shadow Black
@@ -330,7 +334,7 @@ Logo asset kit: SHADOW_Logo_Kit.zip delivered in chat; provisionally accepted by
 - Light logo version: CONCEPT APPROVED; PRODUCTION PENDING
 - Dark logo version: CONCEPT APPROVED; PRODUCTION PENDING
 - Monochrome logo version: CONCEPT APPROVED; PRODUCTION PENDING
-- SHADOWTECH commercial wordmark: PENDING FINALIZATION
+- SHADOWTECH commercial wordmark: VISUAL DESIGN APPROVED; ASSET KIT VERIFIED; FINAL PRODUCTION QA PENDING
 - Brand icon and favicon: CONCEPT APPROVED; PRODUCTION PENDING
 - Graphic-element system: PENDING
 - Product photography direction: PENDING
@@ -487,7 +491,7 @@ Status: PENDING
 ## 18. Current Next Actions
 
 1. Preserve the approved bilingual logo and produce the approved complementary lockups and standalone variants.
-2. Next design priority: finalize the SHADOWTECH commercial wordmark; desktop review of logo kit remains pending.
+2. SHADOWTECH wordmark approved and kit verified. Prepare combined S-symbol lockup and perform desktop/vector/print QA for both logo kits. Next visual identity priority: graphic-element system and product photography direction.
 3. Apply the approved seven-color palette to visual identity deliverables.
 4. Apply the approved three-font typography system.
 5. Prepare production-ready vector logo files.
@@ -608,5 +612,11 @@ Status: PENDING
 
 - Verified user-uploaded SHADOW_Logo_Kit.zip on main against the delivered archive by Git blob SHA.
 - ZIP integrity test passed; desktop visual and print/vector QA remain pending.
+
+### Version 1.13
+
+- Recorded approved SHADOWTECH commercial wordmark and its signature orange A and final H crossbar.
+- Verified uploaded SHADOWTECH_Logo_Kit.zip against the delivered archive and ZIP integrity.
+- Combined S-symbol lockup and final production QA remain pending.
 
 ## End of Project Master
