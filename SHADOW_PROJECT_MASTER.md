@@ -1,36 +1,539 @@
 
-## Version 1.2 — Brand Identity Update
-Approved: 2026-12-14
+# SHADOW — Project Master
 
-### Brand Architecture — APPROVED
+Version: 1.2
+Last updated: 2026-12-14
+Project language: Persian (fa), RTL
+Document status: Active
+
+## 1. Project Purpose
+
+Build a real, operational technology retail and e-commerce business under the SHADOW brand.
+
+The project includes:
+- Brand strategy
+- Visual identity
+- Physical store identity
+- E-commerce website
+- Functional administration panel
+- Product and inventory management
+- Pricing management
+- Order management
+- Content management
+- Testing and launch
+
+This is not a static AI-generated mockup.
+
+## 2. Current Project Priority
+
+SHADOW is the only active project priority.
+
+Other business, trade, finance, and personal-management activities remain outside the project unless explicitly requested by the user.
+
+## 3. Brand Architecture — APPROVED
+
 - Master Brand: SHADOW
 - Persian Brand: سایه
 - Commercial Identity: SHADOWTECH
-- SHADOWTECH is an extension of SHADOW, not a separate brand.
 
-### Brand Taglines — APPROVED
-- Primary Tagline: Beyond
-- Secondary Tagline: Less Noise More Value
-- No dots or punctuation in either tagline.
-- Previous tagline is retired.
+SHADOWTECH is an extension of SHADOW, not a separate brand or sub-brand.
 
-### Visual Identity
+### Master Brand Applications
+
+SHADOW and سایه:
+- Main brand identity
+- Primary logo
+- Corporate identity
+- Packaging
+- Physical store identity
+
+### Commercial Identity Applications
+
+SHADOWTECH:
+- E-commerce
+- Digital platforms
+- Commercial communications
+- Social media
+- Marketing campaigns
+- Selected retail applications
+
+## 4. Brand Strategy — APPROVED
+
+### Positioning
+
+Premium and specialist, but accessible.
+
+### Primary Customer Promise
+
+Product authenticity and transparency in purchasing.
+
+### Core Expertise
+
+Apple ecosystem and selected technology products.
+
+### Product Range
+
+- Apple products
+- Mobile phones
+- Mobile accessories
+- Selected multi-brand technology
+- Tech-lifestyle products
+
+### Brand Personality
+
+- Minimal
+- Intelligent
+- Premium
+- Modern
+- Trustworthy
+
+### Brand Voice
+
+- Professional but not dry
+- Friendly but not sloppy
+- Confident but not arrogant
+- Concise
+- Clear
+- Useful
+
+### Brand Philosophy
+
+Help customers make thoughtful technology choices based on their actual needs.
+
+Focus on meaningful product selection, clarity, authenticity, and customer value rather than unnecessary complexity or exaggerated marketing.
+
+## 5. Brand Taglines — APPROVED
+
+### Primary Tagline
+
+Beyond
+
+Applications:
+- Primary logo
+- Brand signature
+- Corporate identity
+- Packaging
+- Store signage
+- Selected marketing materials
+
+### Secondary Tagline
+
+Less Noise More Value
+
+Applications:
+- Website
+- Marketing campaigns
+- Social media
+- Brand communications
+- Customer experience
+- Brand philosophy
+
+### Tagline Rules
+
+- No dots.
+- No punctuation.
+- Secondary tagline may be displayed on two lines:
+
+Less Noise
+More Value
+
+- Typography, spacing, and color may distinguish the two phrases.
+- Do not modify the approved wording without user approval.
+
+### Retired Tagline
+
+Technology, Thoughtfully Selected.
+
+This tagline belongs to previous versions and is no longer the active official brand tagline.
+
+## 6. Product Architecture — APPROVED
+
+### Apple Ecosystem
+
+- iPhone
+- iPad
+- Mac and accessories
+- Apple Watch
+- AirPods
+- Apple-related accessories
+
+### Multi-brand Technology
+
+- Selected mobile products
+- Selected technology brands
+- Charging accessories
+- Audio products
+- Smart devices
+
+### Tech Lifestyle
+
+- Technology lifestyle accessories
+- Selected everyday technology
+- Personal technology products
+
+All categories belong to the same SHADOW master brand.
+
+Specific product listings and availability must be confirmed before launch.
+
+## 7. Visual Identity — IN PROGRESS
+
+### Visual Direction
+
+Warm Minimal Tech
+
+Design characteristics:
+- Minimal
+- Premium
+- Modern
+- Intelligent
+- Warm
+- Approachable
+- Trustworthy
+
+Apple is a design reference, not something to copy.
+
+SHADOW must maintain an independent visual identity.
+
+### Selected Logo Symbol — APPROVED
+
+Initial approval date: 2026-12-14
+
+- Folded S-shaped ribbon.
+- Inspired by light, shadow, and depth.
+- Charcoal and metallic gray appearance.
+- Soft orange illumination inside the symbol.
+- Persian wordmark: سایه.
+- Thin orange divider in the initial logo.
+- Preserve the approved symbol.
+- Do not reopen logo selection unless requested.
+
+### Logo Update — Version 1.2
+
 - Preserve the approved S-shaped symbol.
-- Update logo typography and tagline.
-- Design direction: Warm Minimal Tech.
-- Accent color: Soft Orange.
-- Exact color codes and fonts remain pending final approval.
+- Use the updated brand architecture.
+- Replace the retired tagline with Beyond.
+- Remove punctuation from the tagline.
+- Develop SHADOWTECH commercial wordmark.
+- Maintain visual consistency across all applications.
 
-### Application
-- SHADOW: Master brand and corporate identity.
-- SHADOWTECH: Commercial and digital identity.
-- Beyond: Primary brand signature.
-- Less Noise More Value: Marketing and brand philosophy.
+The revised identity board is a design preview.
+Production-ready vector logo files are still pending.
 
-### Current Status
-- Brand Architecture: APPROVED
-- Brand Taglines: APPROVED
-- Visual Identity Refinement: IN PROGRESS
-- Website and E-commerce: PENDING
+### Existing Logo Reference
 
-This update supersedes conflicting decisions in previous versions.
+Repository file:
+SHADOW_LOGO_V1.png
+
+This file is the approved initial visual reference.
+
+It contains the previous tagline and must not be treated as the final Version 1.2 production logo.
+
+## 8. Color System — PROPOSED
+
+### Shadow Black
+HEX: #222222
+
+Usage:
+- Primary typography
+- Logo
+- Dark backgrounds
+
+### Shadow Orange
+HEX: #FFA45B
+
+Usage:
+- Brand accent
+- Highlights
+- Graphic elements
+- Selected interactive elements
+
+### Warm White
+HEX: #F8F7F5
+
+Usage:
+- Primary backgrounds
+- Packaging
+- Light visual identity
+
+### Pure White
+HEX: #FFFFFF
+
+Usage:
+- Product cards
+- Clean surfaces
+- Supporting backgrounds
+
+### Shadow Gray
+HEX: #929292
+
+Usage:
+- Supporting graphic elements
+- Decorative details
+
+### Deep Orange
+HEX: #B84F00
+
+Usage:
+- Selected links
+- Text accents
+- Higher-contrast orange applications
+
+### Color Principles
+
+- Soft orange is the selected accent direction.
+- Orange should not be the dominant color.
+- Preserve a premium and minimal appearance.
+- Ensure appropriate contrast and readability.
+- Exact color codes require final user approval.
+
+## 9. Typography — PROPOSED
+
+### Persian
+
+Vazirmatn
+
+### English
+
+Manrope
+
+### Proposed Font Weights
+
+- Regular
+- Medium
+- SemiBold
+- Bold
+
+### Typography Principles
+
+- Clear and readable.
+- Modern and minimal.
+- Suitable for Persian RTL interfaces.
+- Consistent across digital platforms.
+- Custom logo lettering remains separate from interface typography.
+
+Final font selection requires user approval.
+
+## 10. Visual Identity Deliverables
+
+- Initial logo symbol selection: COMPLETE
+- Brand architecture: APPROVED
+- Primary and secondary taglines: APPROVED
+- Updated visual identity preview: COMPLETE
+- Final color palette: PENDING
+- Final typography system: PENDING
+- Production-ready vector logo: PENDING
+- Light logo version: PENDING
+- Dark logo version: PENDING
+- Monochrome logo version: PENDING
+- SHADOWTECH commercial wordmark: PENDING FINALIZATION
+- Brand icon and favicon: PENDING FINALIZATION
+- Graphic-element system: PENDING
+- Product photography direction: PENDING
+- Shopping bag design: PENDING FINALIZATION
+- Packaging design: PENDING FINALIZATION
+- Business card design: PENDING FINALIZATION
+- Store signage: PENDING FINALIZATION
+- Social media identity: PENDING FINALIZATION
+- Visual Identity Guidelines: PENDING
+
+Concept previews are not final production files.
+
+## 11. Digital Experience — PENDING
+
+### Website Identity
+
+Commercial identity:
+SHADOWTECH
+
+Master brand:
+SHADOW / سایه
+
+### Website Principles
+
+- Persian-first interface
+- RTL layout
+- Responsive design
+- Mobile-friendly experience
+- Minimal and premium visual language
+- Clear product information
+- Transparent purchasing process
+- Accessible navigation
+- Customer trust
+- Consistent brand identity
+
+Detailed website architecture and UI/UX require a separate design phase.
+
+## 12. E-commerce Requirements
+
+The website must be a functional online store.
+
+Required management capabilities:
+- Product creation and editing
+- Product categorization
+- Price management
+- Inventory management
+- Order management
+- Content management
+- Product image management
+
+Detailed operational requirements must be defined before implementation.
+
+Payment, shipping, warranty, return policies, and customer-account requirements are not yet finalized.
+
+## 13. Technical Architecture — PROPOSED
+
+- Next.js App Router
+- TypeScript
+- Tailwind CSS
+- Supabase
+- PostgreSQL
+- Supabase Auth
+- Supabase Storage
+- GitHub
+- Vercel
+- Claude Code
+
+The technical stack is proposed, not implemented.
+
+Validate:
+- Current version compatibility
+- Hosting availability
+- Regional accessibility
+- Hardware compatibility
+- Security requirements
+- Operational costs
+
+Do not claim that any component is implemented until it has been built and tested.
+
+## 14. User Hardware and Workflow
+
+Current development computer:
+Surface Laptop 1
+
+Requirements:
+- Windows-compatible workflow
+- Beginner-friendly instructions
+- Step-by-step guidance
+- Copy-paste-ready commands
+- Validate hardware and operating system compatibility before installing heavy development tools.
+
+## 15. Project Repository
+
+GitHub repository:
+https://github.com/givarishadow/shadow-store
+
+Primary project document:
+SHADOW_PROJECT_MASTER.md
+
+Initial logo reference:
+SHADOW_LOGO_V1.png
+
+### Repository Rules
+
+- Use the latest main-branch document as the project source of truth.
+- Preserve approved decisions.
+- Maintain version history.
+- Keep approved visual assets in the repository.
+- Do not overwrite important project information with partial updates.
+- Every new master document must be complete and consolidated.
+- Verify saved changes after each update.
+- Do not claim a GitHub update succeeded unless verified.
+
+## 16. Operating Principles
+
+- Communicate with the user in Persian.
+- Provide practical, beginner-friendly instructions.
+- Focus on SHADOW unless priorities change.
+- Distinguish approved decisions from proposals.
+- Do not restart approved phases unnecessarily.
+- Never invent project progress.
+- Important external actions require explicit user approval.
+- Do not perform sensitive changes without authorization.
+- Maintain continuity through the project master document.
+- Review the latest document at the start of a new project session.
+- Update the document after approved decisions and completed phases.
+- Preserve previous decisions in version history.
+- Report blockers and unresolved issues clearly.
+
+## 17. Project Roadmap
+
+### Phase 1 — Brand Strategy
+Status: COMPLETE
+
+### Phase 2 — Visual Identity
+Status: IN PROGRESS
+
+### Phase 3 — Digital Experience and UI/UX
+Status: PENDING
+
+### Phase 4 — E-commerce Development
+Status: PENDING
+
+### Phase 5 — Administration Panel
+Status: PENDING
+
+### Phase 6 — Integration, Testing and Launch
+Status: PENDING
+
+## 18. Current Next Actions
+
+1. Finalize the updated SHADOW logo with Beyond.
+2. Finalize the SHADOWTECH commercial wordmark.
+3. Approve the exact color palette.
+4. Approve Persian and English typography.
+5. Prepare production-ready vector logo files.
+6. Prepare light, dark, and monochrome logo variants.
+7. Finalize brand icon and favicon.
+8. Finalize packaging and shopping bags.
+9. Finalize store signage and business cards.
+10. Finalize social media identity.
+11. Complete Visual Identity Guidelines.
+12. Begin website architecture and UI/UX.
+
+## 19. Open Issues and Dependencies
+
+- Trademark availability is not verified.
+- Domain ownership and availability are not verified.
+- Social media username availability is not verified.
+- Contact information shown in design previews is illustrative.
+- Final production logo files are not yet available.
+- Exact color codes and fonts require approval.
+- Technical stack compatibility requires validation.
+- GitHub integration can read repository files.
+- Previous automated write attempt returned HTTP 403.
+- Manual repository updates remain the current fallback.
+
+## 20. Version History
+
+### Version 1.0
+
+- Initial project documentation.
+- Approved brand strategy.
+- Defined product architecture.
+- Defined project requirements.
+- Proposed technical architecture.
+
+### Version 1.1
+
+- Approved initial Persian logo.
+- Selected S-shaped symbol.
+- Selected soft orange accent direction.
+- Proposed updated color palette.
+- Proposed Persian and English typography.
+- Advanced to visual identity refinement.
+
+### Version 1.2
+
+- Retained SHADOW as the master brand.
+- Approved SHADOWTECH as the commercial identity.
+- Approved Beyond as the primary tagline.
+- Approved Less Noise More Value as the secondary tagline.
+- Removed punctuation from both taglines.
+- Retired the previous tagline.
+- Preserved the approved S-shaped logo symbol.
+- Updated visual identity direction.
+- Restored and consolidated previous project information.
+- Preserved technical requirements and project roadmap.
+- Updated project status and next actions.
+
+## End of Project Master
