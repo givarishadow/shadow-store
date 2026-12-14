@@ -1,8 +1,8 @@
 
 # SHADOW — Project Master
 
-Version: 1.2
-Last updated: 2026-12-14
+Version: 1.3
+Last updated: 2026-12-15
 Project language: Persian (fa), RTL
 Document status: Active
 
@@ -391,7 +391,8 @@ Payment, shipping, warranty, return policies, and customer-account requirements 
 - Supabase Storage
 - GitHub
 - Vercel
-- Claude Code
+- Codex (cloud environment configured; write access tested)
+- Claude Code (previously proposed, not implemented)
 
 The technical stack is proposed, not implemented.
 
@@ -499,9 +500,12 @@ Status: PENDING
 - Final production logo files are not yet available.
 - Exact color codes and fonts require approval.
 - Technical stack compatibility requires validation.
-- GitHub integration can read repository files.
-- Previous automated write attempt returned HTTP 403.
-- Manual repository updates remain the current fallback.
+- GitHub read and direct write access verified on test/write-access; commit 57c41acc8ec79995fdf8fd7c0362b989a50bf777 was read back successfully.
+- Codex cloud environment configured; branch push and pull request creation verified via test PR #1.
+- Previous HTTP 403 did not recur in the successful direct write test.
+- Test PR #1 closed without merging. Test branch deletion remains pending because the current connector has no branch deletion action.
+- Manual updates remain a fallback if access fails.
+- ChatGPT manages strategy, design and documentation; Codex handles development; GitHub is the project source of truth. External changes require user approval.
 
 ## 20. Version History
 
@@ -535,5 +539,11 @@ Status: PENDING
 - Restored and consolidated previous project information.
 - Preserved technical requirements and project roadmap.
 - Updated project status and next actions.
+
+### Version 1.3
+
+- Recorded successful GitHub and Codex write-access tests.
+- Closed test PR #1 without merging.
+- Preserved all approved brand decisions and visual identity next actions.
 
 ## End of Project Master
