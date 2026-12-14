@@ -1,7 +1,7 @@
 
 # SHADOW — Project Master
 
-Version: 1.9
+Version: 1.10
 Last updated: 2026-12-15
 Project language: Persian (fa), RTL
 Document status: Active
@@ -225,8 +225,12 @@ Approved 2026-12-15. Official raster reference: SHADOW_LOGO_APPROVED.png.
 - Thin orange vertical divider.
 - Persian سایه above English SHADOW, with orange accent on the tip of س and orange crossbar-free A.
 - Warm light background; no tagline inside the logo.
-- Preserve the approved composition. Exact palette and production vector files remain pending.
+- Preserve the approved composition. Palette is approved; production vector files remain pending.
 - SHADOW_LOGO_V1.png is the historical initial reference, not the current official logo.
+
+### Logo System — VISUAL CONCEPT APPROVED
+
+Approved 2026-12-15: horizontal and vertical bilingual lockups, standalone Persian and English wordmarks, dark-background variant, black and white monochrome variants, independent S symbol, and light, dark and orange app-icon concepts. Favicon target sizes: 16, 32 and 64 px. Transparent PNG and genuine vector SVG/PDF/EPS production exports remain pending. The concept board is a visual reference, not a production asset. Preserve the official primary raster unchanged.
 
 ## 8. Color System — APPROVED
 
@@ -320,11 +324,12 @@ Usage:
 - Final color palette: APPROVED
 - Final typography system: APPROVED
 - Production-ready vector logo: PENDING
-- Light logo version: PENDING
-- Dark logo version: PENDING
-- Monochrome logo version: PENDING
+- Logo system visual concept: APPROVED
+- Light logo version: CONCEPT APPROVED; PRODUCTION PENDING
+- Dark logo version: CONCEPT APPROVED; PRODUCTION PENDING
+- Monochrome logo version: CONCEPT APPROVED; PRODUCTION PENDING
 - SHADOWTECH commercial wordmark: PENDING FINALIZATION
-- Brand icon and favicon: PENDING FINALIZATION
+- Brand icon and favicon: CONCEPT APPROVED; PRODUCTION PENDING
 - Graphic-element system: PENDING
 - Product photography direction: PENDING
 - Shopping bag design: PENDING FINALIZATION
@@ -479,7 +484,7 @@ Status: PENDING
 
 ## 18. Current Next Actions
 
-1. Preserve the approved bilingual logo and develop complementary Persian-only, English-only and symbol-only variants for approval.
+1. Preserve the approved bilingual logo and produce the approved complementary lockups and standalone variants.
 2. Finalize the SHADOWTECH commercial wordmark.
 3. Apply the approved seven-color palette to visual identity deliverables.
 4. Apply the approved three-font typography system.
@@ -584,5 +589,11 @@ Status: PENDING
 - Approved Estedad, Manrope and Space Grotesk with distinct typography roles.
 - Preserved the approved logo and color palette.
 - Production logo variants and typography implementation remain pending.
+
+### Version 1.10
+
+- Approved the complete logo-system visual concept board.
+- Production exports and quality checks remain pending.
+- Preserved the official primary logo, approved palette and typography.
 
 ## End of Project Master
