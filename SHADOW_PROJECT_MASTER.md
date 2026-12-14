@@ -1,7 +1,7 @@
 
 # SHADOW — Project Master
 
-Version: 1.11
+Version: 1.12
 Last updated: 2026-12-15
 Project language: Persian (fa), RTL
 Document status: Active
@@ -316,7 +316,7 @@ Usage:
 
 ## 10. Visual Identity Deliverables
 
-Logo asset kit: SHADOW_Logo_Kit.zip delivered in chat; provisionally accepted by user on 2026-12-15. Desktop inspection and print/vector quality checks remain pending. The archive has not been uploaded to GitHub.
+Logo asset kit: SHADOW_Logo_Kit.zip delivered in chat; provisionally accepted by user on 2026-12-15. Desktop inspection and print/vector quality checks remain pending. The archive is uploaded to main as SHADOW_Logo_Kit.zip; Git blob SHA 85408605b38a49613a08333b45910de8e63cd1a7 matches the delivered local archive exactly. ZIP integrity test passed. Desktop visual and print/vector QA remain pending.
 
 - Initial logo symbol selection: COMPLETE
 - Brand architecture: APPROVED
@@ -603,5 +603,10 @@ Status: PENDING
 - Recorded provisional acceptance of the delivered logo asset kit, subject to desktop inspection.
 - Final production quality approval remains pending.
 - Next design priority: SHADOWTECH commercial identity.
+
+### Version 1.12
+
+- Verified user-uploaded SHADOW_Logo_Kit.zip on main against the delivered archive by Git blob SHA.
+- ZIP integrity test passed; desktop visual and print/vector QA remain pending.
 
 ## End of Project Master
