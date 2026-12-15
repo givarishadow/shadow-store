@@ -1,7 +1,7 @@
 
 # SHADOW — Project Master
 
-Version: 1.14
+Version: 1.15
 Last updated: 2026-12-15
 Project language: Persian (fa), RTL
 Document status: Active
@@ -225,16 +225,16 @@ Approved 2026-12-15. Official raster reference: SHADOW_LOGO_APPROVED.png.
 - Thin orange vertical divider.
 - Persian سایه above English SHADOW, with orange accent on the tip of س and orange crossbar-free A.
 - Warm light background; no tagline inside the logo.
-- Preserve the approved composition. Palette is approved; production vector files remain pending.
+- Preserve the approved composition. Palette is approved. Draft vector exports have been delivered and passed initial file-format QA; final production certification remains pending.
 - SHADOW_LOGO_V1.png is the historical initial reference, not the current official logo.
 
 ### Logo System — VISUAL CONCEPT APPROVED
 
-Approved 2026-12-15: horizontal and vertical bilingual lockups, standalone Persian and English wordmarks, dark-background variant, black and white monochrome variants, independent S symbol, and light, dark and orange app-icon concepts. Favicon target sizes: 16, 32 and 64 px. Transparent PNG and genuine vector SVG/PDF/EPS production exports remain pending. The concept board is a visual reference, not a production asset. Preserve the official primary raster unchanged.
+Approved 2026-12-15: horizontal and vertical bilingual lockups, standalone Persian and English wordmarks, dark-background variant, black and white monochrome variants, independent S symbol, and light, dark and orange app-icon concepts. Favicon target sizes: 16, 32 and 64 px. Transparent PNG and draft vector SVG/PDF/EPS exports have been delivered; initial file-format QA passed, final production certification remains pending. The concept board is a visual reference, not a production asset. Preserve the official primary raster unchanged.
 
 ### SHADOWTECH Commercial Wordmark — APPROVED
 
-Approved 2026-12-15. Preserve the crossbar-free orange A, heavier SHADOW lettering, lighter graphite TECH lettering, and orange horizontal crossbar only in the final H. Both vertical strokes of the final H remain graphite. No tagline in the fixed wordmark. SHADOWTECH_Logo_Kit.zip is stored on main; Git blob SHA 3bdcf0bca7072a279db12ae4cd2c6f3dd0437667 matches the delivered archive; ZIP integrity verified. Light, dark, monochrome and transparent exports delivered; final vector and print QA and combined S-symbol lockup remain pending.
+Approved 2026-12-15. Preserve the crossbar-free orange A, heavier SHADOW lettering, lighter graphite TECH lettering, and orange horizontal crossbar only in the final H. Both vertical strokes of the final H remain graphite. No tagline in the fixed wordmark. SHADOWTECH_Logo_Kit.zip is stored on main; Git blob SHA 3bdcf0bca7072a279db12ae4cd2c6f3dd0437667 matches the delivered archive; ZIP integrity verified. Light, dark, monochrome and transparent exports delivered; initial digital file-format QA passed on 2026-12-15 (see section 10A). Final curve refinement, desktop/editor and print QA and combined S-symbol lockup remain pending.
 
 ### SHADOW Visual Language — APPROVED
 
@@ -324,7 +324,7 @@ Usage:
 
 ## 10. Visual Identity Deliverables
 
-Logo asset kit: SHADOW_Logo_Kit.zip delivered in chat; provisionally accepted by user on 2026-12-15. Desktop inspection and print/vector quality checks remain pending. The archive is uploaded to main as SHADOW_Logo_Kit.zip; Git blob SHA 85408605b38a49613a08333b45910de8e63cd1a7 matches the delivered local archive exactly. ZIP integrity test passed. Desktop visual and print/vector QA remain pending.
+Logo asset kit: SHADOW_Logo_Kit.zip delivered in chat; provisionally accepted by user on 2026-12-15. Desktop inspection and print/vector quality checks remain pending. The archive is uploaded to main as SHADOW_Logo_Kit.zip; Git blob SHA 85408605b38a49613a08333b45910de8e63cd1a7 matches the delivered local archive exactly. ZIP integrity test passed. Initial digital file-format QA completed on 2026-12-15 (see section 10A). Full desktop/editor and print QA remain pending.
 
 - Initial logo symbol selection: COMPLETE
 - Brand architecture: APPROVED
@@ -333,13 +333,13 @@ Logo asset kit: SHADOW_Logo_Kit.zip delivered in chat; provisionally accepted by
 - Primary bilingual raster logo: APPROVED AND VERIFIED
 - Final color palette: APPROVED
 - Final typography system: APPROVED
-- Production-ready vector logo: DRAFT EXPORTS DELIVERED; FINAL QA PENDING
+- Production-ready vector logo: DRAFT EXPORTS DELIVERED; INITIAL DIGITAL QA PASSED WITH CONDITIONS; FINAL PRODUCTION QA PENDING
 - Logo system visual concept: APPROVED
-- Light logo version: CONCEPT APPROVED; PRODUCTION PENDING
-- Dark logo version: CONCEPT APPROVED; PRODUCTION PENDING
-- Monochrome logo version: CONCEPT APPROVED; PRODUCTION PENDING
+- Light logo version: CONCEPT APPROVED; DRAFT EXPORTS DELIVERED; FINAL PRODUCTION QA PENDING
+- Dark logo version: CONCEPT APPROVED; DRAFT EXPORTS DELIVERED; FINAL PRODUCTION QA PENDING
+- Monochrome logo version: CONCEPT APPROVED; DRAFT EXPORTS DELIVERED; FINAL PRODUCTION QA PENDING
 - SHADOWTECH commercial wordmark: VISUAL DESIGN APPROVED; ASSET KIT VERIFIED; FINAL PRODUCTION QA PENDING
-- Brand icon and favicon: CONCEPT APPROVED; PRODUCTION PENDING
+- Brand icon and favicon: CONCEPT APPROVED; DRAFT EXPORTS DELIVERED; FINAL PRODUCTION QA PENDING
 - Graphic-element system: APPROVED; DIGITAL ASSET KIT VERIFIED; PHYSICAL PRINT QA PENDING
 - Product photography direction: PENDING
 - Shopping bag design: PENDING FINALIZATION
@@ -350,6 +350,45 @@ Logo asset kit: SHADOW_Logo_Kit.zip delivered in chat; provisionally accepted by
 - Visual Identity Guidelines: PENDING
 
 Concept previews are not final production files.
+
+## 10A. Quality Control Checkpoint — 2026-12-15
+
+**Status: PASS WITH CONDITIONS — initial digital QA completed; proceed to next design step. Not final commercial/print approval.**
+
+Scope: the three delivered ZIP kits inspected in the project conversation; the previous repository verification records and blob SHAs in sections 7 and 10 identify the repository copies. The QA report did not re-download and compare the current GitHub ZIPs.
+
+| Kit | Files | Initial result |
+| --- | ---: | --- |
+| SHADOW_Logo_Kit.zip | 52 | Conditional pass |
+| SHADOWTECH_Logo_Kit.zip | 22 | Conditional pass |
+| SHADOW_Graphic_System_Kit.zip | 52 | Ready for design development |
+| Total | 126 | No blocking archive/file-format error identified |
+
+Checks performed:
+- ZIP extraction/integrity (CRC): all three passed.
+- PNG: 46 images decoded; dimensions and alpha channels inspected.
+- SVG: 41 parsed as XML; no XML parse errors. This is not a full vector fidelity or editor compatibility test.
+- PDF: 17 opened successfully.
+- EPS: 17 valid PostScript header checks; full EPS rendering/print compatibility not certified.
+- Text: 4 documents read, including the kits' caveats.
+- Favicon: 1 ICO present; actual browser/size display test pending.
+- Logo/contact sheet reviewed for general visual consistency; master and commercial wordmarks remain approved as visual references, not newly certified production files.
+- Graphic system: 8 elements in light, dark and transparent variants, 24 SVG and 24 PNG assets; asset PNGs 1600 × 900. Existing kit QA notes report SVG rendering and eight transparent PNG checks.
+
+Outstanding production QA (do not mark complete):
+- SHADOW: exact reconstruction fidelity to approved raster; low contrast of the ribbon gradient on dark backgrounds; manual vector curve refinement and cross-format visual consistency.
+- SHADOWTECH: traced rather than original lettering outlines; manual curve refinement; preserve orange crossbar-free A and only the final H horizontal crossbar in orange. Dark #D0D0D0 is a proposed adaptation, not an approved palette addition.
+- Both logo kits: Illustrator/editor compatibility, small-size legibility/favicon display, print proof and physical production tests.
+- Graphic kit: physical print, accessibility in final layouts, editor compatibility; no complete icon library.
+- No visual assets, palette, tagline or approved logo altered by this QA checkpoint.
+
+### Resume checkpoint — READ FIRST when continuing SHADOW
+
+- Phase 2, Visual Identity: initial digital quality control COMPLETE (conditional pass).
+- **Next immediate action: design the combined SHADOW folded S-symbol / initial S of SHADOWTECH lockup (نسخه ترکیبی نماد S با حرف S ابتدایی SHADOWTECH).** Present options for user review without modifying the approved master symbol or commercial wordmark as standalone assets; preserve orange A and orange horizontal crossbar of final H, Light First and approved palette. No combined logo has been approved yet.
+- Follow with proportion/spacing and application tests, final production QA, product photography direction, remaining visual identity deliverables and Brandbook.
+- Do not repeat completed initial QA simply because a conversation ended. Re-test only if relevant files change, a remaining specific check is being executed, or the user requests it.
+- Read the latest main-branch Project Master and continuation checkpoint at the start of each new SHADOW session; update and verify the master after completed milestones and approved decisions.
 
 ## 11. Digital Experience — PENDING
 
@@ -494,8 +533,8 @@ Status: PENDING
 
 ## 18. Current Next Actions
 
-1. Preserve the approved bilingual logo and produce the approved complementary lockups and standalone variants.
-2. SHADOWTECH wordmark approved and kit verified. Prepare combined S-symbol lockup and perform desktop/vector/print QA for both logo kits. Graphic-element system approved and kit verified. Next visual identity priority: product photography direction.
+1. Resume from section 10A: prepare the combined folded S-symbol / initial S of SHADOWTECH design options without modifying approved standalone assets; obtain user review.
+2. Initial digital QA of all three kits is complete (conditional pass). Complete remaining desktop/editor, vector refinement, cross-format and print QA at the appropriate production stage; then proceed with product photography direction and remaining visual identity work.
 3. Apply the approved seven-color palette to visual identity deliverables.
 4. Apply the approved three-font typography system.
 5. Prepare production-ready vector logo files.
@@ -629,5 +668,12 @@ Status: PENDING
 - Recorded internal art direction principle explicitly as not a tagline; preserved official taglines and narrative.
 - Verified uploaded graphic system kit against local Git blob SHA and ZIP integrity.
 - Physical print and design-software QA remain pending. Next design priority: product photography direction.
+
+### Version 1.15
+
+- Recorded completed initial technical and visual QA across all three kits (126 files): PASS WITH CONDITIONS.
+- Distinguished initial archive/file-format checks from outstanding final production and print QA.
+- Set explicit resume checkpoint: combined S-symbol with initial S of SHADOWTECH; do not restart completed checks merely because the conversation changes.
+- Preserved prior approved decisions, source assets, approved taglines, palette and typography.
 
 ## End of Project Master
