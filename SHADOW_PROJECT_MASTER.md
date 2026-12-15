@@ -1,7 +1,7 @@
 
 # SHADOW — Project Master
 
-Version: 1.16
+Version: 1.17
 Last updated: 2026-12-15
 Project language: Persian (fa), RTL
 Document status: Active
@@ -234,7 +234,7 @@ Approved 2026-12-15: horizontal and vertical bilingual lockups, standalone Persi
 
 ### SHADOWTECH Commercial Wordmark — APPROVED
 
-Approved 2026-12-15. Preserve the crossbar-free orange A, heavier SHADOW lettering, lighter graphite TECH lettering, and orange horizontal crossbar only in the final H. Both vertical strokes of the final H remain graphite. No tagline in the fixed wordmark. SHADOWTECH_Logo_Kit.zip is stored on main; Git blob SHA 3bdcf0bca7072a279db12ae4cd2c6f3dd0437667 matches the delivered archive; ZIP integrity verified. Light, dark, monochrome and transparent exports delivered; initial digital file-format QA passed on 2026-12-15 (see section 10A). Final curve refinement, desktop/editor and print QA remain pending. Combined lockup concept B selected by user on 2026-12-15; refined candidate delivered and verified as recorded in section 10B, awaiting final visual approval.
+Approved 2026-12-15. Preserve the crossbar-free orange A, heavier SHADOW lettering, lighter graphite TECH lettering, and orange horizontal crossbar only in the final H. Both vertical strokes of the final H remain graphite. No tagline in the fixed wordmark. SHADOWTECH_Logo_Kit.zip is stored on main; Git blob SHA 3bdcf0bca7072a279db12ae4cd2c6f3dd0437667 matches the delivered archive; ZIP integrity verified. Light, dark, monochrome and transparent exports delivered; initial digital file-format QA passed on 2026-12-15 (see section 10A). Final curve refinement, desktop/editor and print QA remain pending. Combined lockup concept B selected and refined version visually approved by user on 2026-12-15; initial application study delivered (sections 10B–10C). Final production certification remains pending.
 
 ### SHADOW Visual Language — APPROVED
 
@@ -385,22 +385,34 @@ Outstanding production QA (do not mark complete):
 ### Resume checkpoint — READ FIRST when continuing SHADOW
 
 - Phase 2, Visual Identity: initial digital quality control COMPLETE (conditional pass).
-- Combined SHADOW folded S-symbol / initial S of SHADOWTECH: concept B (Signature) selected by user; optical spacing refinement and initial size tests completed. See section 10B and repository files.
-- **Next immediate action: obtain user visual confirmation of the refined B lockup, then test website header, store signage, packaging and social/digital applications.** Do not reopen the concept selection without request. Final production QA, product photography direction, remaining visual identity deliverables and Brandbook follow.
+- Combined SHADOW folded S-symbol / initial S of SHADOWTECH: refined B (Signature) VISUALLY APPROVED by user. Do not reopen selection or visual refinement without request; final production QA remains pending.
+- Initial application mockups and analytical header size checks completed (section 10C). Actual browser/device and physical/print proofs remain pending. The application concepts themselves are not yet user-approved.
+- **Next immediate action: review the application study with the user, then develop product photography direction and remaining visual identity deliverables.** Continue final production checks at appropriate implementation/physical production stage; complete Brandbook before website architecture.
 - Do not repeat completed initial QA simply because a conversation ended. Re-test only if relevant files change, a remaining specific check is being executed, or the user requests it.
 - Read the latest main-branch Project Master and continuation checkpoint at the start of each new SHADOW session; update and verify the master after completed milestones and approved decisions.
 
-## 10B. Combined SHADOWTECH Signature Lockup — B SELECTED / REFINED
+## 10B. Combined SHADOWTECH Signature Lockup — B VISUALLY APPROVED
 
-Date: 2026-12-15. The user explicitly selected option B (Signature: enlarged folded ribbon in place of the first S) and requested final refinement. This records concept selection, not final approval of subsequent adjustments.
+Date: 2026-12-15. The user explicitly selected option B (Signature: enlarged folded ribbon in place of the first S) and requested final refinement. The user subsequently explicitly approved the refined B version and requested application design/testing on 2026-12-15. Visual approval is complete; final production certification remains separate.
 
 - Preserved source ribbon path geometry/aspect and all other commercial lettering contours; removed only the original first typographic S in this combined variant. Standalone approved assets are unchanged.
 - Refined ribbon height from 218 to 210 reference units, nominal gap to H from 17 to 24 units, and optical positioning; the ribbon retains its larger-than-cap-height signature.
 - Light First: increased opacity at the lower ribbon tip from 0.05 to 0.82 to preserve visibility. Existing orange gradient and signature details preserved. Dark complementary proposed treatment uses #F8F7F5 and #929292 wordmark and a lighter gray ribbon gradient; no new solid palette color added. Black (#222222) and white (#FFFFFF) monochrome variants prepared.
 - Four transparent SVG, four transparent PNG (3600 × 508), four vector PDF exports, review contact sheet and README (14 files). SVG XML parsed, PNG decode/dimensions/alpha validated, PDFs opened with pdfinfo, ZIP CRC passed.
 - Reviewed light/dark at 128, 180, 240 and 320 px on the contact sheet. Proposed minimum digital full-lockup width 180 px; below this, prefer standalone symbol when appropriate. Not an actual browser/device or physical print test.
-- Remaining: user approval of refined candidate, applications on website/header, physical store signage, packaging and social media, final original traced-lettering curve refinement, cross-editor/print proof; no final production certification.
-- Repository files: SHADOWTECH_Signature_B_Kit.zip (Git blob 3e4129ef2b8b79e7c6bac4621f3ca75e1a7eb940) and SHADOWTECH_B_Review.png (Git blob 2466bf1bb9168860e92a3f78d0fa25948cd7e2c6). Both blob hashes matched local files. Treat as a refined review candidate, not replacements for the approved standalone kits.
+- Remaining: actual browser/device and physical application tests (initial visual study complete in section 10C), final original traced-lettering curve refinement, cross-editor/print proof; no final production certification.
+- Repository files: SHADOWTECH_Signature_B_Kit.zip (Git blob 3e4129ef2b8b79e7c6bac4621f3ca75e1a7eb940) and SHADOWTECH_B_Review.png (Git blob 2466bf1bb9168860e92a3f78d0fa25948cd7e2c6). Both blob hashes matched local files. Treat as the visually approved combined variant, not replacements for the approved standalone kits; the review PNG remains a historical review sheet.
+
+## 10C. Application Study — Initial Visual Mockups COMPLETE / Production Tests Pending
+
+Date: 2026-12-15. User approved refined B and requested practical usage design/testing. Created two illustrative application boards and an offline static responsive header prototype using exact existing logo assets. No changes to the approved visual assets.
+
+- Digital: commercial B as primary header logo on warm/light background, RTL desktop/mobile structure; dark B on complementary social campaign banner; standalone symbol for circular avatar. Approved taglines separate from fixed logo.
+- Physical: master bilingual SHADOW / سایه stays on main facade and shopping bags; proposed B on selected online-order pickup sign, single-color B on commercial shipping box and standalone white symbol for narrow tape. These are illustrative visual concepts, not final signage/packaging production drawings. Actual store dimensions, lighting/materials, print proofs remain unknown.
+- Static header prototype (header.html) uses Noto Kufi Arabic fallback because Estedad was unavailable in the environment. Final site must use approved Estedad/Manrope/Space Grotesk with license/weight checks. Prototype is not a functional site.
+- Analytical CSS width budget reviewed: at viewport 1440/1024 px, logo 244 px; at 768 px, 210 px; at 390/320 px, 190 px. Each fits calculated header width and exceeds the proposed 180 px minimum. Existing small-size contact sheet remains the prior visual check. Attempted Chromium/Playwright launch failed because executable was missing. No actual browser layout measurement, responsive/device pass, or live shopping flow was performed. Browser tests remain required.
+- PNG boards visually inspected; ZIP CRC passed (14 files). Application direction awaits user review; not a new approved application guideline. Final production/editor/print QA remains pending.
+- Repository files: SHADOWTECH_Application_Study.zip (blob 2df0ca81c834876e9ca3523ee0353604d66eb16b; includes boards, static prototype, source assets, reproduction/test scripts and analytical QA report), SHADOWTECH_Digital_Applications.png (blob 7084a958cdde5a854cce5cf15eddc5a941370387), SHADOWTECH_Retail_Applications.png (blob ca7c39b23251566f3ef3ab41d11de4649902ce6d). Blob hashes matched local bytes.
 
 ## 11. Digital Experience — PENDING
 
@@ -545,7 +557,7 @@ Status: PENDING
 
 ## 18. Current Next Actions
 
-1. Resume from section 10B: option B selected, refined candidate delivered. Obtain final visual confirmation of the refined B candidate and test applications (web header, physical store signage, packaging, social/digital) before final production certification. Preserve all standalone approved assets.
+1. Resume from section 10C: refined B is visually approved; initial application study delivered. Obtain user feedback on application direction and proceed to product photography direction. Actual browser/device and real-world physical proofs remain pending; preserve all standalone approved assets.
 2. Initial digital QA of all three kits is complete (conditional pass). Complete remaining desktop/editor, vector refinement, cross-format and print QA at the appropriate production stage; then proceed with product photography direction and remaining visual identity work.
 3. Apply the approved seven-color palette to visual identity deliverables.
 4. Apply the approved three-font typography system.
@@ -694,5 +706,12 @@ Status: PENDING
 - Delivered four color treatments, vector and transparent raster files and initial digital size review.
 - Preserved all standalone assets and previously approved decisions.
 - Next: final visual confirmation and application testing; full production QA remains pending.
+
+### Version 1.17
+
+- Recorded user's explicit visual approval of refined SHADOWTECH Signature B.
+- Delivered initial digital/retail/packaging application study and analytical header width checks; recorded browser launch blocker and outstanding physical production tests.
+- Preserved master/commercial identity hierarchy and all approved assets.
+- Next: application-direction review and product photography direction; actual browser/physical production QA remains open.
 
 ## End of Project Master
