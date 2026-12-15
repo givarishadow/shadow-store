@@ -1,8 +1,8 @@
 
 # SHADOW — Project Master
 
-Version: 1.17
-Last updated: 2026-12-15
+Version: 1.18
+Last updated: 2026-12-16
 Project language: Persian (fa), RTL
 Document status: Active
 
@@ -35,6 +35,8 @@ Other business, trade, finance, and personal-management activities remain outsid
 - Master Brand: SHADOW
 - Persian Brand: سایه
 - Commercial Identity: SHADOWTECH
+
+Explicit user confirmation on 2026-12-16: physical storefront name «سایه», e-commerce website name SHADOWTECH. The domain/URL is not yet decided. This is the existing single-brand architecture, not two separate brands.
 
 SHADOWTECH is an extension of SHADOW, not a separate brand or sub-brand.
 
@@ -387,7 +389,7 @@ Outstanding production QA (do not mark complete):
 - Phase 2, Visual Identity: initial digital quality control COMPLETE (conditional pass).
 - Combined SHADOW folded S-symbol / initial S of SHADOWTECH: refined B (Signature) VISUALLY APPROVED by user. Do not reopen selection or visual refinement without request; final production QA remains pending.
 - Initial application mockups and analytical header size checks completed (section 10C). Actual browser/device and physical/print proofs remain pending. The application concepts themselves are not yet user-approved.
-- **Next immediate action: review the application study with the user, then develop product photography direction and remaining visual identity deliverables.** Continue final production checks at appropriate implementation/physical production stage; complete Brandbook before website architecture.
+- **Next immediate action: finalize the specific physical shop sign (section 10D) before moving on to product photography direction.** User confirmed physical store name «سایه» and website name SHADOWTECH; actual storefront reference photo supplied privately, nominal 50 × 30 size suggested, assumed cm horizontal pending actual measurement. Review two sign concepts and confirm placement/size/materials; no final fabrication approval. Continue final production checks at appropriate stages.
 - Do not repeat completed initial QA simply because a conversation ended. Re-test only if relevant files change, a remaining specific check is being executed, or the user requests it.
 - Read the latest main-branch Project Master and continuation checkpoint at the start of each new SHADOW session; update and verify the master after completed milestones and approved decisions.
 
@@ -413,6 +415,16 @@ Date: 2026-12-15. User approved refined B and requested practical usage design/t
 - Analytical CSS width budget reviewed: at viewport 1440/1024 px, logo 244 px; at 768 px, 210 px; at 390/320 px, 190 px. Each fits calculated header width and exceeds the proposed 180 px minimum. Existing small-size contact sheet remains the prior visual check. Attempted Chromium/Playwright launch failed because executable was missing. No actual browser layout measurement, responsive/device pass, or live shopping flow was performed. Browser tests remain required.
 - PNG boards visually inspected; ZIP CRC passed (14 files). Application direction awaits user review; not a new approved application guideline. Final production/editor/print QA remains pending.
 - Repository files: SHADOWTECH_Application_Study.zip (blob 2df0ca81c834876e9ca3523ee0353604d66eb16b; includes boards, static prototype, source assets, reproduction/test scripts and analytical QA report), SHADOWTECH_Digital_Applications.png (blob 7084a958cdde5a854cce5cf15eddc5a941370387), SHADOWTECH_Retail_Applications.png (blob ca7c39b23251566f3ef3ab41d11de4649902ce6d). Blob hashes matched local bytes.
+
+## 10D. Actual Store Signage — Concept Stage
+
+2026-12-16: user explicitly confirmed physical shop name «سایه» and website name SHADOWTECH. User supplied actual shop exterior photo privately and tentatively suggested 50 × 30; interpreted for concept as 500 mm wide × 300 mm high (cm assumed; verify dimensions/orientation on site). Domain remains undecided. Do not publish actual shop photo or photo-derived mockups to public GitHub without separate approval.
+
+- Developed two independent 500 × 300 mm sign-face concepts using existing master-logo assets: A Persian-only سایه with folded S symbol and orange divider (recommended for facility name); B official bilingual سایه / SHADOW logo. Neither contains SHADOWTECH or tagline. Warm white #F8F7F5 face, proposed charcoal edge and restrained orange accent, optional indirect warm lighting; proposals pending review.
+- Suggested location: upper fixed glass section to the right of entrance/number 26, with appropriate support from a verified mounting surface/structure. Do not obstruct doorway, hardware, number, or display. Exact dimensions, ceiling/frame support, light reflection and visibility, mounting, material, thickness, electrical installation and actual visibility must be checked on site by a qualified installer. No heavy direct-to-glass mounting proposal approved.
+- Preview files SVG, PDF (500 × 300 mm concept size), PNG (1500 × 900), review sheet and README (8 files); ZIP CRC passed, PDF page size verified for A. No actual fabrication, print proof or installed sign. The user has not selected a face option or approved construction.
+- Public repository contains only standalone artwork and non-photo concept sheet: SHADOW_Store_Sign_Concepts.zip (blob 4902bdc765fe435161f699f00405a0367fc818c0) and SHADOW_Store_Sign_Review.png (blob 682f4ec6c179cb3f4a896a92742a04c5d8978abb). Both local blob hashes matched.
+- Next: confirm sign choice, actual size and placement using supplied photo, then proceed to final signage design and photography direction.
 
 ## 11. Digital Experience — PENDING
 
@@ -557,7 +569,7 @@ Status: PENDING
 
 ## 18. Current Next Actions
 
-1. Resume from section 10C: refined B is visually approved; initial application study delivered. Obtain user feedback on application direction and proceed to product photography direction. Actual browser/device and real-world physical proofs remain pending; preserve all standalone approved assets.
+1. Resume from section 10D: physical store name «سایه», website name SHADOWTECH confirmed; review compact sign concept and confirm dimensions/placement, then complete sign design and proceed to product photography direction. Refined B remains visually approved; actual browser/device and real-world physical proofs remain pending; preserve approved assets.
 2. Initial digital QA of all three kits is complete (conditional pass). Complete remaining desktop/editor, vector refinement, cross-format and print QA at the appropriate production stage; then proceed with product photography direction and remaining visual identity work.
 3. Apply the approved seven-color palette to visual identity deliverables.
 4. Apply the approved three-font typography system.
@@ -713,5 +725,11 @@ Status: PENDING
 - Delivered initial digital/retail/packaging application study and analytical header width checks; recorded browser launch blocker and outstanding physical production tests.
 - Preserved master/commercial identity hierarchy and all approved assets.
 - Next: application-direction review and product photography direction; actual browser/physical production QA remains open.
+
+### Version 1.18
+
+- Confirmed physical storefront name «سایه» and website name SHADOWTECH; domain pending.
+- Added compact storefront sign concept based on tentative 50 × 30 size, assumed cm; two faces created for review. Actual storefront photograph remains private.
+- Set next action to review sign and measured installation constraints before product photography direction.
 
 ## End of Project Master
