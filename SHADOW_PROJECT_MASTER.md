@@ -1,7 +1,7 @@
 
 # SHADOW — Project Master
 
-Version: 1.18
+Version: 1.19
 Last updated: 2026-12-16
 Project language: Persian (fa), RTL
 Document status: Active
@@ -389,7 +389,7 @@ Outstanding production QA (do not mark complete):
 - Phase 2, Visual Identity: initial digital quality control COMPLETE (conditional pass).
 - Combined SHADOW folded S-symbol / initial S of SHADOWTECH: refined B (Signature) VISUALLY APPROVED by user. Do not reopen selection or visual refinement without request; final production QA remains pending.
 - Initial application mockups and analytical header size checks completed (section 10C). Actual browser/device and physical/print proofs remain pending. The application concepts themselves are not yet user-approved.
-- **Next immediate action: finalize the specific physical shop sign (section 10D) before moving on to product photography direction.** User confirmed physical store name «سایه» and website name SHADOWTECH; actual storefront reference photo supplied privately, nominal 50 × 30 size suggested, assumed cm horizontal pending actual measurement. Review two sign concepts and confirm placement/size/materials; no final fabrication approval. Continue final production checks at appropriate stages.
+- **Next immediate action: finalize the specific physical shop sign (section 10D) before moving on to product photography direction.** User confirmed physical store name «سایه» and website name SHADOWTECH; actual storefront reference photo supplied privately, nominal 50 × 30 size suggested, assumed cm horizontal pending actual measurement. Review five sign concepts (A–E) and confirm placement/size/materials; no final fabrication approval. Continue final production checks at appropriate stages.
 - Do not repeat completed initial QA simply because a conversation ended. Re-test only if relevant files change, a remaining specific check is being executed, or the user requests it.
 - Read the latest main-branch Project Master and continuation checkpoint at the start of each new SHADOW session; update and verify the master after completed milestones and approved decisions.
 
@@ -424,7 +424,9 @@ Date: 2026-12-15. User approved refined B and requested practical usage design/t
 - Suggested location: upper fixed glass section to the right of entrance/number 26, with appropriate support from a verified mounting surface/structure. Do not obstruct doorway, hardware, number, or display. Exact dimensions, ceiling/frame support, light reflection and visibility, mounting, material, thickness, electrical installation and actual visibility must be checked on site by a qualified installer. No heavy direct-to-glass mounting proposal approved.
 - Preview files SVG, PDF (500 × 300 mm concept size), PNG (1500 × 900), review sheet and README (8 files); ZIP CRC passed, PDF page size verified for A. No actual fabrication, print proof or installed sign. The user has not selected a face option or approved construction.
 - Public repository contains only standalone artwork and non-photo concept sheet: SHADOW_Store_Sign_Concepts.zip (blob 4902bdc765fe435161f699f00405a0367fc818c0) and SHADOW_Store_Sign_Review.png (blob 682f4ec6c179cb3f4a896a92742a04c5d8978abb). Both local blob hashes matched.
-- Next: confirm sign choice, actual size and placement using supplied photo, then proceed to final signage design and photography direction.
+- Added three further concepts per user request (2026-12-16): C matte charcoal with warm-white Persian lettering and silver/orange ribbon, optional warm indirect halo; D frosted translucent warm-white face, no divider, proposed contrast/opacity to verify; E stacked symbol and Persian lettering on warm-white panel. Shapes are derived from existing master assets, not a change to the standalone approved logo. All five retain nominal 500 × 300 mm dimensions; no option is selected yet.
+- Combined set: SHADOW_Store_Sign_All_5_Concepts.zip (blob c8364cce5e6c541e8981c0263e160f9cfd050ae7, 18 files: five SVG/PDF/PNG sets, two review boards, README) and SHADOW_Store_Sign_3_Concepts.png (blob 75936af48a14f644d2997fcec4a85060944ca498). All SVG page sizes, PDF page dimensions and PNG sizes verified, ZIP CRC passed, local blob hashes matched. Actual storefront photo remains private. User reported prior chat file link not found; repository file links are alternate delivery route.
+- Next: confirm sign choice among A–E, actual size and placement using supplied photo, then proceed to final signage design and photography direction.
 
 ## 11. Digital Experience — PENDING
 
@@ -731,5 +733,11 @@ Status: PENDING
 - Confirmed physical storefront name «سایه» and website name SHADOWTECH; domain pending.
 - Added compact storefront sign concept based on tentative 50 × 30 size, assumed cm; two faces created for review. Actual storefront photograph remains private.
 - Set next action to review sign and measured installation constraints before product photography direction.
+
+### Version 1.19
+
+- Added additional signage concepts C (charcoal), D (frosted), E (stacked).
+- Consolidated all five concepts in one verified ZIP; reference boards remain available in main.
+- No sign option approved yet. Resume with user selection and site measurement.
 
 ## End of Project Master
