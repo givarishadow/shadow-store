@@ -1,7 +1,7 @@
 
 # SHADOW — Project Master
 
-Version: 1.15
+Version: 1.16
 Last updated: 2026-12-15
 Project language: Persian (fa), RTL
 Document status: Active
@@ -234,7 +234,7 @@ Approved 2026-12-15: horizontal and vertical bilingual lockups, standalone Persi
 
 ### SHADOWTECH Commercial Wordmark — APPROVED
 
-Approved 2026-12-15. Preserve the crossbar-free orange A, heavier SHADOW lettering, lighter graphite TECH lettering, and orange horizontal crossbar only in the final H. Both vertical strokes of the final H remain graphite. No tagline in the fixed wordmark. SHADOWTECH_Logo_Kit.zip is stored on main; Git blob SHA 3bdcf0bca7072a279db12ae4cd2c6f3dd0437667 matches the delivered archive; ZIP integrity verified. Light, dark, monochrome and transparent exports delivered; initial digital file-format QA passed on 2026-12-15 (see section 10A). Final curve refinement, desktop/editor and print QA and combined S-symbol lockup remain pending.
+Approved 2026-12-15. Preserve the crossbar-free orange A, heavier SHADOW lettering, lighter graphite TECH lettering, and orange horizontal crossbar only in the final H. Both vertical strokes of the final H remain graphite. No tagline in the fixed wordmark. SHADOWTECH_Logo_Kit.zip is stored on main; Git blob SHA 3bdcf0bca7072a279db12ae4cd2c6f3dd0437667 matches the delivered archive; ZIP integrity verified. Light, dark, monochrome and transparent exports delivered; initial digital file-format QA passed on 2026-12-15 (see section 10A). Final curve refinement, desktop/editor and print QA remain pending. Combined lockup concept B selected by user on 2026-12-15; refined candidate delivered and verified as recorded in section 10B, awaiting final visual approval.
 
 ### SHADOW Visual Language — APPROVED
 
@@ -385,10 +385,22 @@ Outstanding production QA (do not mark complete):
 ### Resume checkpoint — READ FIRST when continuing SHADOW
 
 - Phase 2, Visual Identity: initial digital quality control COMPLETE (conditional pass).
-- **Next immediate action: design the combined SHADOW folded S-symbol / initial S of SHADOWTECH lockup (نسخه ترکیبی نماد S با حرف S ابتدایی SHADOWTECH).** Present options for user review without modifying the approved master symbol or commercial wordmark as standalone assets; preserve orange A and orange horizontal crossbar of final H, Light First and approved palette. No combined logo has been approved yet.
-- Follow with proportion/spacing and application tests, final production QA, product photography direction, remaining visual identity deliverables and Brandbook.
+- Combined SHADOW folded S-symbol / initial S of SHADOWTECH: concept B (Signature) selected by user; optical spacing refinement and initial size tests completed. See section 10B and repository files.
+- **Next immediate action: obtain user visual confirmation of the refined B lockup, then test website header, store signage, packaging and social/digital applications.** Do not reopen the concept selection without request. Final production QA, product photography direction, remaining visual identity deliverables and Brandbook follow.
 - Do not repeat completed initial QA simply because a conversation ended. Re-test only if relevant files change, a remaining specific check is being executed, or the user requests it.
 - Read the latest main-branch Project Master and continuation checkpoint at the start of each new SHADOW session; update and verify the master after completed milestones and approved decisions.
+
+## 10B. Combined SHADOWTECH Signature Lockup — B SELECTED / REFINED
+
+Date: 2026-12-15. The user explicitly selected option B (Signature: enlarged folded ribbon in place of the first S) and requested final refinement. This records concept selection, not final approval of subsequent adjustments.
+
+- Preserved source ribbon path geometry/aspect and all other commercial lettering contours; removed only the original first typographic S in this combined variant. Standalone approved assets are unchanged.
+- Refined ribbon height from 218 to 210 reference units, nominal gap to H from 17 to 24 units, and optical positioning; the ribbon retains its larger-than-cap-height signature.
+- Light First: increased opacity at the lower ribbon tip from 0.05 to 0.82 to preserve visibility. Existing orange gradient and signature details preserved. Dark complementary proposed treatment uses #F8F7F5 and #929292 wordmark and a lighter gray ribbon gradient; no new solid palette color added. Black (#222222) and white (#FFFFFF) monochrome variants prepared.
+- Four transparent SVG, four transparent PNG (3600 × 508), four vector PDF exports, review contact sheet and README (14 files). SVG XML parsed, PNG decode/dimensions/alpha validated, PDFs opened with pdfinfo, ZIP CRC passed.
+- Reviewed light/dark at 128, 180, 240 and 320 px on the contact sheet. Proposed minimum digital full-lockup width 180 px; below this, prefer standalone symbol when appropriate. Not an actual browser/device or physical print test.
+- Remaining: user approval of refined candidate, applications on website/header, physical store signage, packaging and social media, final original traced-lettering curve refinement, cross-editor/print proof; no final production certification.
+- Repository files: SHADOWTECH_Signature_B_Kit.zip (Git blob 3e4129ef2b8b79e7c6bac4621f3ca75e1a7eb940) and SHADOWTECH_B_Review.png (Git blob 2466bf1bb9168860e92a3f78d0fa25948cd7e2c6). Both blob hashes matched local files. Treat as a refined review candidate, not replacements for the approved standalone kits.
 
 ## 11. Digital Experience — PENDING
 
@@ -533,7 +545,7 @@ Status: PENDING
 
 ## 18. Current Next Actions
 
-1. Resume from section 10A: prepare the combined folded S-symbol / initial S of SHADOWTECH design options without modifying approved standalone assets; obtain user review.
+1. Resume from section 10B: option B selected, refined candidate delivered. Obtain final visual confirmation of the refined B candidate and test applications (web header, physical store signage, packaging, social/digital) before final production certification. Preserve all standalone approved assets.
 2. Initial digital QA of all three kits is complete (conditional pass). Complete remaining desktop/editor, vector refinement, cross-format and print QA at the appropriate production stage; then proceed with product photography direction and remaining visual identity work.
 3. Apply the approved seven-color palette to visual identity deliverables.
 4. Apply the approved three-font typography system.
@@ -675,5 +687,12 @@ Status: PENDING
 - Distinguished initial archive/file-format checks from outstanding final production and print QA.
 - Set explicit resume checkpoint: combined S-symbol with initial S of SHADOWTECH; do not restart completed checks merely because the conversation changes.
 - Preserved prior approved decisions, source assets, approved taglines, palette and typography.
+
+### Version 1.16
+
+- Recorded user's concept B selection and refined combined SHADOWTECH signature lockup.
+- Delivered four color treatments, vector and transparent raster files and initial digital size review.
+- Preserved all standalone assets and previously approved decisions.
+- Next: final visual confirmation and application testing; full production QA remains pending.
 
 ## End of Project Master
