@@ -1,7 +1,7 @@
 
 # SHADOW — Project Master
 
-Version: 1.22
+Version: 1.23
 Last updated: 2026-12-17
 Project language: Persian (fa), RTL
 Document status: Active
@@ -453,6 +453,14 @@ Date: 2026-12-15. User approved refined B and requested practical usage design/t
 - Office furniture has already been purchased; preserve it in subsequent design. Next immediate design task: main office/reception area, working zone by zone with minimal additional cost; executive room thereafter. Inspect visible ceiling moisture damage and resolve its cause before cosmetic repair.
 - Keep office photos and photo-derived mockups private; no public upload without separate explicit approval.
 
+### Office entrance — measured layout APPROVED (2026-12-17)
+
+- User-reported dimensions (cm): upper wall W100 × H190; lower panel W95 × H60; left/right lighting routes 200 each; clear stair width 96; reported clearance below lower panel 190.
+- Upper wall: center official logo at nominal width 60, top offset 30, side margins 20 each. Preserve exact original aspect ratio (34 cm height is an estimate only). Independent Estedad «فراتر» centered below logo, nominal width 24, gap 16 from actual logo bottom; estimated text height 9, subject to font proportions.
+- Lower panel: centered composition, safe margins 6, usable area 83 × 48; Beyond the Shadow above thin #FF901F divider, then Less Noise / More Value. Nominal top offset 12, visual text heights 7/8/8, inter-group gap 7 and final line gap 3; adjust optical spacing and actual type proportions without distortion. Space Grotesk, warm-white background, muted gray and charcoal as approved in 1.22.
+- Two linear lighting runs, each nominal 180–190 cm usable within 200 cm route, 3500 K, opal diffuser, glare controlled. Verify electrical installation and adequate functional stair lighting; do not reduce clear width/headroom. Reported 190 cm clearance requires on-site safety/code check before any installation.
+- Layout approved, not final fabrication. Surface material/condition, lower sign body, exact sightlines, electrical supply, safe clearances, original logo geometry, typography and print proof remain to be verified. No purchases or fabrication authorized.
+
 ## 11. Digital Experience — PENDING
 
 ### Website Identity
@@ -784,5 +792,10 @@ Current priority override (2026-12-17): complete zone-by-zone company office des
 
 - Recorded user approval of English narrative and philosophy on the lower office entrance sign: Beyond the Shadow, Less Noise More Value (two lines), replacing repeated logo and wayfinding proposal.
 - Preserved approved upper wall concept, all existing brand decisions and pending measurement/production checks. No fabrication approved or private photos published.
+
+### Version 1.23
+
+- Recorded user-supplied office entrance dimensions and explicit approval of Option A measured layout.
+- Preserved approved brand hierarchy, original artwork requirements and low-cost approach. Measurements are user-reported; fabrication and site safety checks remain pending.
 
 ## End of Project Master
