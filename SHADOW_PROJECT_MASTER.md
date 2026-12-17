@@ -1,8 +1,8 @@
 
 # SHADOW — Project Master
 
-Version: 1.19
-Last updated: 2026-12-16
+Version: 1.20
+Last updated: 2026-12-17
 Project language: Persian (fa), RTL
 Document status: Active
 
@@ -389,7 +389,7 @@ Outstanding production QA (do not mark complete):
 - Phase 2, Visual Identity: initial digital quality control COMPLETE (conditional pass).
 - Combined SHADOW folded S-symbol / initial S of SHADOWTECH: refined B (Signature) VISUALLY APPROVED by user. Do not reopen selection or visual refinement without request; final production QA remains pending.
 - Initial application mockups and analytical header size checks completed (section 10C). Actual browser/device and physical/print proofs remain pending. The application concepts themselves are not yet user-approved.
-- **Next immediate action: finalize the specific physical shop sign (section 10D) before moving on to product photography direction.** User confirmed physical store name «سایه» and website name SHADOWTECH; actual storefront reference photo supplied privately, nominal 50 × 30 size suggested, assumed cm horizontal pending actual measurement. Review five sign concepts (A–E) and confirm placement/size/materials; no final fabrication approval. Continue final production checks at appropriate stages.
+- **Next immediate action: implement planning for approved SHADOW Signature Store Concept 2 (section 10E), starting with specific physical shop sign selection and site measurements (section 10D), before moving on to product photography direction.** User confirmed physical store name «سایه» and website name SHADOWTECH; actual storefront reference photo supplied privately, nominal 50 × 30 size suggested, assumed cm horizontal pending actual measurement. Review five sign concepts (A–E) and confirm placement/size/materials; no final fabrication approval. Continue final production checks at appropriate stages.
 - Do not repeat completed initial QA simply because a conversation ended. Re-test only if relevant files change, a remaining specific check is being executed, or the user requests it.
 - Read the latest main-branch Project Master and continuation checkpoint at the start of each new SHADOW session; update and verify the master after completed milestones and approved decisions.
 
@@ -427,6 +427,20 @@ Date: 2026-12-15. User approved refined B and requested practical usage design/t
 - Added three further concepts per user request (2026-12-16): C matte charcoal with warm-white Persian lettering and silver/orange ribbon, optional warm indirect halo; D frosted translucent warm-white face, no divider, proposed contrast/opacity to verify; E stacked symbol and Persian lettering on warm-white panel. Shapes are derived from existing master assets, not a change to the standalone approved logo. All five retain nominal 500 × 300 mm dimensions; no option is selected yet.
 - Combined set: SHADOW_Store_Sign_All_5_Concepts.zip (blob c8364cce5e6c541e8981c0263e160f9cfd050ae7, 18 files: five SVG/PDF/PNG sets, two review boards, README) and SHADOW_Store_Sign_3_Concepts.png (blob 75936af48a14f644d2997fcec4a85060944ca498). All SVG page sizes, PDF page dimensions and PNG sizes verified, ZIP CRC passed, local blob hashes matched. Actual storefront photo remains private. User reported prior chat file link not found; repository file links are alternate delivery route.
 - Next: confirm sign choice among A–E, actual size and placement using supplied photo, then proceed to final signage design and photography direction.
+
+## 10E. Physical Store Redesign — SHADOW Signature Store (Concept 2) — APPROVED
+
+2026-12-17: user confirmed that Concept 2 was approved after discussion with partners and explicitly requested registration in GitHub. This is approval of the interior/storefront design direction, not fabrication or construction authorization.
+
+- Apply approved Warm Minimal Tech / Light First visual identity: Shadow & Light, Signature Geometry and Precision Lines. Maintain warm-white #F8F7F5 dominance, graphite #444444 / Shadow Black #222222, retained light wood and restrained Signature Orange #FF901F accents. The existing seven-color palette and typography remain unchanged.
+- Low-cost cosmetic refresh: preserve existing layout, cabinetry, glass showcase, glass entrance, floor and ceiling structure; clean/repair locally; selectively wrap lower cabinet fronts in matte warm white, retaining wood shelves and selected side panels.
+- Proposed lighting: economical black surface-mounted tracks, neutral 4000 K, preferably CRI above 90; consistent concealed shelf lighting. Verify actual illuminance, glare, wiring and mounting on site before purchase.
+- Move the front showcase monitor to the rear workstation if operationally feasible; organize products in curated groups, align accessories and remove surplus shipping cartons from display. Use unified product/price cards including model, capacity where applicable, condition, warranty and price.
+- Rear brand wall: official approved master logo, with separate approved Persian signature «فراتر». Right display niche: restrained diagonal graphics derived from ribbon geometry and selected audio/lifestyle products. One thin orange accent on a solid showcase frame member.
+- Physical store remains «سایه»; website remains SHADOWTECH. Three illustrative views (entrance, rear desk, accessory wall) were generated in chat. Rendered logo geometry, text, sign colors, lighting and dimensions are illustrative and are not production assets; use official logo files and approved typography for fabrication. Front and side renders differ on monitor placement; the intended design is a clear front showcase, subject to practical verification.
+- Existing tentative 500 × 300 mm sign concept remains subject to specific A–E selection, site measurements and qualified installer verification. Approval of the overall redesign does not select a specific sign face. No final logo production certification, construction drawings, contractor quotation, actual expenditure or installation approval yet.
+- Keep actual store photos and photo-derived renders private; no public upload without separate approval.
+- Next: finalize sign selection and measured placement; prepare a measured low-cost execution plan (lighting, paint, vinyl, graphics, price cards, labor and quotes); obtain user approval before fabrication/purchases. Then proceed to product photography direction and remaining visual identity deliverables.
 
 ## 11. Digital Experience — PENDING
 
@@ -571,7 +585,7 @@ Status: PENDING
 
 ## 18. Current Next Actions
 
-1. Resume from section 10D: physical store name «سایه», website name SHADOWTECH confirmed; review compact sign concept and confirm dimensions/placement, then complete sign design and proceed to product photography direction. Refined B remains visually approved; actual browser/device and real-world physical proofs remain pending; preserve approved assets.
+1. Resume from sections 10D–10E: approved Signature Store Concept 2; prepare measured low-cost implementation plan and confirm specific sign selection. physical store name «سایه», website name SHADOWTECH confirmed; review compact sign concept and confirm dimensions/placement, then complete sign design and proceed to product photography direction. Refined B remains visually approved; actual browser/device and real-world physical proofs remain pending; preserve approved assets.
 2. Initial digital QA of all three kits is complete (conditional pass). Complete remaining desktop/editor, vector refinement, cross-format and print QA at the appropriate production stage; then proceed with product photography direction and remaining visual identity work.
 3. Apply the approved seven-color palette to visual identity deliverables.
 4. Apply the approved three-font typography system.
@@ -739,5 +753,12 @@ Status: PENDING
 - Added additional signage concepts C (charcoal), D (frosted), E (stacked).
 - Consolidated all five concepts in one verified ZIP; reference boards remain available in main.
 - No sign option approved yet. Resume with user selection and site measurement.
+
+### Version 1.20
+
+- Recorded explicit user and partner approval of SHADOW Signature Store Concept 2 on 2026-12-17.
+- Added section 10E with low-cost cosmetic redesign scope, approved identity constraints, proposed lighting and merchandising, limitations and execution dependencies.
+- Updated continuation checkpoint; specific sign selection, measurements, quotes and production approval remain pending.
+- Preserved all previous brand decisions and assets; no private store images published.
 
 ## End of Project Master
