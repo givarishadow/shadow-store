@@ -1,7 +1,7 @@
 
 # SHADOW — Project Master
 
-Version: 1.21
+Version: 1.22
 Last updated: 2026-12-17
 Project language: Persian (fa), RTL
 Document status: Active
@@ -448,7 +448,7 @@ Date: 2026-12-15. User approved refined B and requested practical usage design/t
 
 - Remove the existing upper MineGame sign and apply the official approved SHADOW logo directly to the existing front-facing wall; no new upper signboard. Prepare and repair the surface locally and use matte warm white #F8F7F5. Preferred economical execution: matte printed/cut vinyl as suitable for the actual surface and official logo detail.
 - Place the approved Persian tagline «فراتر» separately below the fixed logo. Keep generous negative space; only very subtle geometric background lines if used. Preserve approved logo geometry, colors and typography; use original repository artwork, not AI approximations. Retired slogan Technology, Thoughtfully Selected is prohibited. Existing unrelated company signage in photos is not SHADOW identity.
-- Reuse the lower sign body with refreshed branding and office wayfinding; confirm actual direction before printing. Retain existing stairs, floor, walls and structure. Proposed discreet linear lighting on both sides, subject to safe electrical installation, budget and adequate stair illumination; keep passage and headroom clear.
+- Lower sign design APPROVED by user on 2026-12-17: reuse the existing sign body; replace redundant logo and office wayfinding text with English brand narrative `Beyond the Shadow` above a thin Signature Orange #FF901F divider, then the approved brand philosophy on two lines: `Less Noise` / `More Value`. Use Space Grotesk, matte warm white #F8F7F5 background, muted gray for Less Noise and Shadow Black #222222 for More Value; verify contrast and viewing distance before printing. No punctuation, repeated logo or directional arrow in this brand-message panel. Provide separate wayfinding if needed for safe navigation. Upper wall retains the official master logo and independent Persian tagline «فراتر». Retain existing stairs, floor, walls and structure. Proposed discreet linear lighting on both sides, subject to safe electrical installation, budget and adequate stair illumination; keep passage and headroom clear.
 - No construction, print, or purchase approval implied. Actual wall width/height, lower sign dimensions, surface condition, safe handrail/lighting arrangements and installation feasibility must be checked on site. Earlier office renders are illustrative only; any inaccurate logo or obsolete slogan is rejected.
 - Office furniture has already been purchased; preserve it in subsequent design. Next immediate design task: main office/reception area, working zone by zone with minimal additional cost; executive room thereafter. Inspect visible ceiling moisture damage and resolve its cause before cosmetic repair.
 - Keep office photos and photo-derived mockups private; no public upload without separate explicit approval.
@@ -779,5 +779,10 @@ Current priority override (2026-12-17): complete zone-by-zone company office des
 - Recorded explicit approval of economical SHADOW company office entrance direct-wall concept (section 10F).
 - Preserved official identity, separate «فراتر» tagline, existing stairs and lower sign body; upper sign removal and matte vinyl preferred.
 - Recorded office design priority before product photography and retail execution pending measurements; updated continuation checkpoint. No private images published or fabrication authorized.
+
+### Version 1.22
+
+- Recorded user approval of English narrative and philosophy on the lower office entrance sign: Beyond the Shadow, Less Noise More Value (two lines), replacing repeated logo and wayfinding proposal.
+- Preserved approved upper wall concept, all existing brand decisions and pending measurement/production checks. No fabrication approved or private photos published.
 
 ## End of Project Master
