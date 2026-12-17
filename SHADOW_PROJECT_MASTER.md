@@ -1,7 +1,7 @@
 
 # SHADOW — Project Master
 
-Version: 1.20
+Version: 1.21
 Last updated: 2026-12-17
 Project language: Persian (fa), RTL
 Document status: Active
@@ -389,7 +389,7 @@ Outstanding production QA (do not mark complete):
 - Phase 2, Visual Identity: initial digital quality control COMPLETE (conditional pass).
 - Combined SHADOW folded S-symbol / initial S of SHADOWTECH: refined B (Signature) VISUALLY APPROVED by user. Do not reopen selection or visual refinement without request; final production QA remains pending.
 - Initial application mockups and analytical header size checks completed (section 10C). Actual browser/device and physical/print proofs remain pending. The application concepts themselves are not yet user-approved.
-- **Next immediate action: implement planning for approved SHADOW Signature Store Concept 2 (section 10E), starting with specific physical shop sign selection and site measurements (section 10D), before moving on to product photography direction.** User confirmed physical store name «سایه» and website name SHADOWTECH; actual storefront reference photo supplied privately, nominal 50 × 30 size suggested, assumed cm horizontal pending actual measurement. Review five sign concepts (A–E) and confirm placement/size/materials; no final fabrication approval. Continue final production checks at appropriate stages.
+- **Next immediate action: continue economical company office design, starting with main office/reception (section 10F).** Office entrance concept is approved; execution awaits measurements. Retail Signature Store Concept 2 and sign selection (sections 10D–10E) await measurements requested from staff. Product photography direction is deferred until office design is addressed. Preserve all approved assets and outstanding production QA.
 - Do not repeat completed initial QA simply because a conversation ended. Re-test only if relevant files change, a remaining specific check is being executed, or the user requests it.
 - Read the latest main-branch Project Master and continuation checkpoint at the start of each new SHADOW session; update and verify the master after completed milestones and approved decisions.
 
@@ -441,6 +441,17 @@ Date: 2026-12-15. User approved refined B and requested practical usage design/t
 - Existing tentative 500 × 300 mm sign concept remains subject to specific A–E selection, site measurements and qualified installer verification. Approval of the overall redesign does not select a specific sign face. No final logo production certification, construction drawings, contractor quotation, actual expenditure or installation approval yet.
 - Keep actual store photos and photo-derived renders private; no public upload without separate approval.
 - Next: finalize sign selection and measured placement; prepare a measured low-cost execution plan (lighting, paint, vinyl, graphics, price cards, labor and quotes); obtain user approval before fabrication/purchases. Then proceed to product photography direction and remaining visual identity deliverables.
+
+## 10F. SHADOW Company Office Entrance — Concept APPROVED
+
+2026-12-17: user explicitly approved the economical direct-wall entrance concept after reviewing alternative stairwell designs. Office redesign is a separate physical space from the retail shop, but uses the same approved SHADOW master identity. User requested office design before product photography; retail execution remains pending measurements requested from staff.
+
+- Remove the existing upper MineGame sign and apply the official approved SHADOW logo directly to the existing front-facing wall; no new upper signboard. Prepare and repair the surface locally and use matte warm white #F8F7F5. Preferred economical execution: matte printed/cut vinyl as suitable for the actual surface and official logo detail.
+- Place the approved Persian tagline «فراتر» separately below the fixed logo. Keep generous negative space; only very subtle geometric background lines if used. Preserve approved logo geometry, colors and typography; use original repository artwork, not AI approximations. Retired slogan Technology, Thoughtfully Selected is prohibited. Existing unrelated company signage in photos is not SHADOW identity.
+- Reuse the lower sign body with refreshed branding and office wayfinding; confirm actual direction before printing. Retain existing stairs, floor, walls and structure. Proposed discreet linear lighting on both sides, subject to safe electrical installation, budget and adequate stair illumination; keep passage and headroom clear.
+- No construction, print, or purchase approval implied. Actual wall width/height, lower sign dimensions, surface condition, safe handrail/lighting arrangements and installation feasibility must be checked on site. Earlier office renders are illustrative only; any inaccurate logo or obsolete slogan is rejected.
+- Office furniture has already been purchased; preserve it in subsequent design. Next immediate design task: main office/reception area, working zone by zone with minimal additional cost; executive room thereafter. Inspect visible ceiling moisture damage and resolve its cause before cosmetic repair.
+- Keep office photos and photo-derived mockups private; no public upload without separate explicit approval.
 
 ## 11. Digital Experience — PENDING
 
@@ -584,6 +595,8 @@ Status: PENDING
 Status: PENDING
 
 ## 18. Current Next Actions
+
+Current priority override (2026-12-17): complete zone-by-zone company office design (10F), starting with main office/reception. Entrance concept approved; measured implementation pending. Retail measurements pending; product photography deferred, not approved.
 
 1. Resume from sections 10D–10E: approved Signature Store Concept 2; prepare measured low-cost implementation plan and confirm specific sign selection. physical store name «سایه», website name SHADOWTECH confirmed; review compact sign concept and confirm dimensions/placement, then complete sign design and proceed to product photography direction. Refined B remains visually approved; actual browser/device and real-world physical proofs remain pending; preserve approved assets.
 2. Initial digital QA of all three kits is complete (conditional pass). Complete remaining desktop/editor, vector refinement, cross-format and print QA at the appropriate production stage; then proceed with product photography direction and remaining visual identity work.
@@ -760,5 +773,11 @@ Status: PENDING
 - Added section 10E with low-cost cosmetic redesign scope, approved identity constraints, proposed lighting and merchandising, limitations and execution dependencies.
 - Updated continuation checkpoint; specific sign selection, measurements, quotes and production approval remain pending.
 - Preserved all previous brand decisions and assets; no private store images published.
+
+### Version 1.21
+
+- Recorded explicit approval of economical SHADOW company office entrance direct-wall concept (section 10F).
+- Preserved official identity, separate «فراتر» tagline, existing stairs and lower sign body; upper sign removal and matte vinyl preferred.
+- Recorded office design priority before product photography and retail execution pending measurements; updated continuation checkpoint. No private images published or fabrication authorized.
 
 ## End of Project Master
