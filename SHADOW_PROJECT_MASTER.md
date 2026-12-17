@@ -1,7 +1,7 @@
 
 # SHADOW — Project Master
 
-Version: 1.23
+Version: 1.24
 Last updated: 2026-12-17
 Project language: Persian (fa), RTL
 Document status: Active
@@ -389,7 +389,7 @@ Outstanding production QA (do not mark complete):
 - Phase 2, Visual Identity: initial digital quality control COMPLETE (conditional pass).
 - Combined SHADOW folded S-symbol / initial S of SHADOWTECH: refined B (Signature) VISUALLY APPROVED by user. Do not reopen selection or visual refinement without request; final production QA remains pending.
 - Initial application mockups and analytical header size checks completed (section 10C). Actual browser/device and physical/print proofs remain pending. The application concepts themselves are not yet user-approved.
-- **Next immediate action: continue economical company office design, starting with main office/reception (section 10F).** Office entrance concept is approved; execution awaits measurements. Retail Signature Store Concept 2 and sign selection (sections 10D–10E) await measurements requested from staff. Product photography direction is deferred until office design is addressed. Preserve all approved assets and outstanding production QA.
+- **Next immediate action: coordinated main office/reception visualization and measured implementation planning for approved combined concept (section 10H), then executive room.** Office entrance measured layout and Pure Graphite door concept approved (10F–10G); fabrication pending. Retail Signature Store Concept 2 awaits measurements; product photography deferred. Preserve all approved assets and outstanding production QA.
 - Do not repeat completed initial QA simply because a conversation ended. Re-test only if relevant files change, a remaining specific check is being executed, or the user requests it.
 - Read the latest main-branch Project Master and continuation checkpoint at the start of each new SHADOW session; update and verify the master after completed milestones and approved decisions.
 
@@ -460,6 +460,20 @@ Date: 2026-12-15. User approved refined B and requested practical usage design/t
 - Lower panel: centered composition, safe margins 6, usable area 83 × 48; Beyond the Shadow above thin #FF901F divider, then Less Noise / More Value. Nominal top offset 12, visual text heights 7/8/8, inter-group gap 7 and final line gap 3; adjust optical spacing and actual type proportions without distortion. Space Grotesk, warm-white background, muted gray and charcoal as approved in 1.22.
 - Two linear lighting runs, each nominal 180–190 cm usable within 200 cm route, 3500 K, opal diffuser, glare controlled. Verify electrical installation and adequate functional stair lighting; do not reduce clear width/headroom. Reported 190 cm clearance requires on-site safety/code check before any installation.
 - Layout approved, not final fabrication. Surface material/condition, lower sign body, exact sightlines, electrical supply, safe clearances, original logo geometry, typography and print proof remain to be verified. No purchases or fabrication authorized.
+
+## 10G. Company Office Door — Pure Graphite (Concept A) APPROVED
+
+2026-12-17: user explicitly selected Concept A. Retain the existing paneled door, frame, lock, hinges and accordion security gate; repair and refinish the door in matte/semi-matte Graphite #444444 and frame/gate in Shadow Black #222222. Proposed brushed stainless-steel lever handle only if compatible with existing lock and hardware. No logo, orange accents or additional lettering. Verify surface material, coating compatibility, corrosion, hardware operation, egress and clearances before installation. Concept approved, no fabrication or purchases authorized.
+
+## 10H. Main Company Office / Reception — Combined Concept APPROVED
+
+2026-12-17: user explicitly approved combining the original office architectural concept (the reference supplied again by user, on which furniture purchases were based) with the newer diagonal graphite/orange feature-wall graphics and official brand identity, narrative and philosophy. Do not replace the original layout direction or discard purchased furniture.
+
+- Preserve purchased desks/chairs/cabinets, existing flooring, glass partition, ceiling and room geometry. Original concept: lounge/reception toward entrance and staff workspace toward rear glass partition; adapt to verified furniture dimensions and circulation. Use existing lighting where feasible, with economical improvements. Investigate and fix visible ceiling moisture damage before cosmetic repair.
+- Retain the approved diagonal graphite feature-wall graphic with restrained Signature Orange #FF901F precision accent, balanced against dominant Warm White #F8F7F5 and existing wood. Apply approved Shadow & Light, Signature Geometry and Precision Lines. No redesign of logo or new palette.
+- Approved proposed distribution: official master logo on diagonal feature wall; English narrative `Beyond the Shadow` on reception/lounge wall; English philosophy `Less Noise` / `More Value` on wall facing staff desks; standalone approved S symbol only on reception counter and subtle matte/frosted S symbol on executive-room glass door. Exact positioning/scale subject to site measurement. Do not confuse these with primary tagline «فراتر» or use obsolete wording. Preserve approved typography (Space Grotesk for English display, Estedad for Persian) and original artwork.
+- This is approval of combined design direction, not approval of any AI-rendered incorrect logo, new furniture procurement or fabrication. Next: produce coordinated visualization faithful to original room/reference and actual purchased furniture; then measure and prepare economical execution details, followed by executive office design.
+- Keep office photos and photo-derived mockups private; no public upload without separate explicit approval.
 
 ## 11. Digital Experience — PENDING
 
@@ -604,7 +618,7 @@ Status: PENDING
 
 ## 18. Current Next Actions
 
-Current priority override (2026-12-17): complete zone-by-zone company office design (10F), starting with main office/reception. Entrance concept approved; measured implementation pending. Retail measurements pending; product photography deferred, not approved.
+Current priority override (2026-12-17): develop coordinated main office/reception visualization and execution plan for approved combined concept (10H), then executive room. Entrance and door concepts approved; production pending. Retail measurements pending; product photography deferred, not approved.
 
 1. Resume from sections 10D–10E: approved Signature Store Concept 2; prepare measured low-cost implementation plan and confirm specific sign selection. physical store name «سایه», website name SHADOWTECH confirmed; review compact sign concept and confirm dimensions/placement, then complete sign design and proceed to product photography direction. Refined B remains visually approved; actual browser/device and real-world physical proofs remain pending; preserve approved assets.
 2. Initial digital QA of all three kits is complete (conditional pass). Complete remaining desktop/editor, vector refinement, cross-format and print QA at the appropriate production stage; then proceed with product photography direction and remaining visual identity work.
@@ -797,5 +811,11 @@ Current priority override (2026-12-17): complete zone-by-zone company office des
 
 - Recorded user-supplied office entrance dimensions and explicit approval of Option A measured layout.
 - Preserved approved brand hierarchy, original artwork requirements and low-cost approach. Measurements are user-reported; fabrication and site safety checks remain pending.
+
+### Version 1.24
+
+- Recorded explicit approval of Pure Graphite door Concept A (10G).
+- Recorded explicit approval of combined main office concept: original architectural layout and purchased furniture, diagonal graphite/orange graphics, and official identity/narrative/philosophy distribution (10H).
+- Updated continuation checkpoint; preserved prior decisions and pending production checks. No private images published or fabrication authorized.
 
 ## End of Project Master
