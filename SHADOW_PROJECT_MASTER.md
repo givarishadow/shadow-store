@@ -1,8 +1,8 @@
 
 # SHADOW — Project Master
 
-Version: 1.27
-Last updated: 2026-12-17
+Version: 1.28
+Last updated: 2026-12-18
 Project language: Persian (fa), RTL
 Document status: Active
 
@@ -389,7 +389,7 @@ Outstanding production QA (do not mark complete):
 - Phase 2, Visual Identity: initial digital quality control COMPLETE (conditional pass).
 - Combined SHADOW folded S-symbol / initial S of SHADOWTECH: refined B (Signature) VISUALLY APPROVED by user. Do not reopen selection or visual refinement without request; final production QA remains pending.
 - Initial application mockups and analytical header size checks completed (section 10C). Actual browser/device and physical/print proofs remain pending. The application concepts themselves are not yet user-approved.
-- **Next immediate action: lounge furniture selection and executive room design, preserving approved Open Executive Lounge baseline and SHADOWTECH feature wall (10H).** Verify dimensions and circulation before procurement; entrance and Pure Graphite door concepts approved, fabrication pending. Retail measurements pending; product photography deferred. Preserve all prior identity and production QA requirements.
+- **Next immediate action: lounge furniture selection and executive room design, preserving approved Open Executive Lounge baseline and SHADOWTECH feature wall (10H) and the approved former reception recess/stair feature wall (10I).** Verify dimensions and circulation before procurement; entrance and Pure Graphite door concepts approved, fabrication pending. Retail measurements pending; product photography deferred. Preserve all prior identity and production QA requirements.
 - Do not repeat completed initial QA simply because a conversation ended. Re-test only if relevant files change, a remaining specific check is being executed, or the user requests it.
 - Read the latest main-branch Project Master and continuation checkpoint at the start of each new SHADOW session; update and verify the master after completed milestones and approved decisions.
 
@@ -488,6 +488,16 @@ Date: 2026-12-15. User approved refined B and requested practical usage design/t
 - Commercial identity SHADOWTECH replaces the earlier master-logo proposal on the right feature wall, beneath the windows, with graphite diagonal graphic and restrained orange accent. Use official approved combined lockup B from repository; preserve charcoal/graphite lettering, orange crossbar-free A and orange horizontal crossbar only in final H. Rendered approximations (including all-orange TECH or altered S) are not approved logo assets. No unapproved E-Commerce & Digital Solutions caption. Master identity remains at entrance and executive office. Opposite wall retains Less Noise / More Value; narrative Beyond the Shadow remains approved, with any additional lounge placement subject to later refinement.
 - Baseline visual concept approved; detailed finishes, exact signage dimensions, furniture purchase, verified measurements, circulation, ceiling moisture remediation, print/installation QA and fabrication remain pending. User may revise details later without reopening the overall concept. Private reference photos and renders not uploaded.
 - Next: lounge furniture selection and/or executive room concept, retaining the approved hall baseline; measured execution plan and final procurement approvals later.
+
+## 10I. Former Reception Counter Recess / Stair Feature Wall — CONCEPT APPROVED
+
+2026-12-18: user explicitly selected the attached render after comparison with alternative concepts. This is the approved design reference for the recessed wall beside the internal stairs, not a new whole-hall layout.
+
+- Reference: `EC3940A5-45EA-49DF-B6FB-9C2F839DBDA6.webp` (user-selected render, retained privately in ChatGPT Library; original SHA-256 `d0642691137f1642222b3fd5853adb3dca4510cc456b43e4301c8d1853f6c155`). The image itself is not published to GitHub.
+- Keep the former reception counter removed and this section free of loose lounge furniture; no coffee bar or invented counter. This local no-furniture choice does not cancel the approved central lounge elsewhere in 10H.
+- Approved render: warm wood-grain backing combined with dark graphite vertical fluted/slatted paneling, intersected by a rising diagonal concealed warm light line toward the stairs; three floating wood shelves on the left with warm under-shelf lighting, restrained plants and small decorative objects. Maintain the existing wall-mounted AC visibly above the feature, accessible electrical panel and power/switch points; preserve existing doors, white storage, stair geometry, flooring and circulation. Warm stair-tread, perimeter and shelf lighting are visual concept references, not final electrical specifications.
+- Continue the existing premium, low-cost SHADOW Shadow & Light / Signature Geometry direction. Do not introduce a new wordmark, tagline, narrative or logo into this niche; the selected render has none. Keep the approved separate brand applications elsewhere (10F–10H). Do not regenerate or replace this selected concept without the user's request; subsequent details should refine it.
+- Pending: measured recess width/height/depth, shelf sizes and placement, actual AC/service and electrical access clearances, safe stair/rail details, lighting and material samples, economical finish alternatives, installation details and cost estimate. Concept approval is not procurement, fabrication or electrical-work authorization. Prioritize existing surfaces and fittings; verify site conditions and obtain explicit execution approval.
 
 ## 11. Digital Experience — PENDING
 
@@ -632,7 +642,7 @@ Status: PENDING
 
 ## 18. Current Next Actions
 
-Current priority override (2026-12-17): main hall baseline and SHADOWTECH feature wall approved (10H); proceed with lounge furniture selection and executive room design. Detailed execution and measurements pending. Retail measurements pending; product photography deferred.
+Current priority override (2026-12-18): main hall baseline and SHADOWTECH feature wall approved (10H); former reception recess/stair feature wall concept approved (10I); proceed with lounge furniture selection and executive room design. Detailed execution and measurements pending. Retail measurements pending; product photography deferred.
 
 1. Resume from sections 10D–10E: approved Signature Store Concept 2; prepare measured low-cost implementation plan and confirm specific sign selection. physical store name «سایه», website name SHADOWTECH confirmed; review compact sign concept and confirm dimensions/placement, then complete sign design and proceed to product photography direction. Refined B remains visually approved; actual browser/device and real-world physical proofs remain pending; preserve approved assets.
 2. Initial digital QA of all three kits is complete (conditional pass). Complete remaining desktop/editor, vector refinement, cross-format and print QA at the appropriate production stage; then proceed with product photography direction and remaining visual identity work.
@@ -847,5 +857,11 @@ Current priority override (2026-12-17): main hall baseline and SHADOWTECH featur
 
 - Recorded user approval of Open Executive Lounge baseline and SHADOWTECH feature-wall refinement, with both real windows preserved, counter and duplicate table removed, and actual conference table retained near management.
 - Clarified official commercial lockup requirements and rejected AI logo approximations. Detailed execution, measurements and purchases remain pending; no private images published.
+
+### Version 1.28
+
+- Recorded the user's explicit approval of the former reception recess/stair feature-wall reference (10I); identified exact private render and its SHA-256, with warm wood, graphite slats, diagonal lighting and three illuminated shelves, no loose furniture or counter.
+- Preserved main hall baseline, official identity and other approved concepts; retained all measurement, budget, site access and execution checks. No private image uploaded or fabrication authorized.
+- Updated continuation checkpoint and current priority; future work must preserve the selected design unless the user requests changes.
 
 ## End of Project Master
