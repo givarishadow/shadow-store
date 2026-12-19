@@ -1,8 +1,8 @@
 
 # SHADOW — Project Master
 
-Version: 1.28
-Last updated: 2026-12-18
+Version: 1.29
+Last updated: 2026-12-19
 Project language: Persian (fa), RTL
 Document status: Active
 
@@ -389,7 +389,7 @@ Outstanding production QA (do not mark complete):
 - Phase 2, Visual Identity: initial digital quality control COMPLETE (conditional pass).
 - Combined SHADOW folded S-symbol / initial S of SHADOWTECH: refined B (Signature) VISUALLY APPROVED by user. Do not reopen selection or visual refinement without request; final production QA remains pending.
 - Initial application mockups and analytical header size checks completed (section 10C). Actual browser/device and physical/print proofs remain pending. The application concepts themselves are not yet user-approved.
-- **Next immediate action: lounge furniture selection and executive room design, preserving approved Open Executive Lounge baseline and SHADOWTECH feature wall (10H) and the approved former reception recess/stair feature wall (10I).** Verify dimensions and circulation before procurement; entrance and Pure Graphite door concepts approved, fabrication pending. Retail measurements pending; product photography deferred. Preserve all prior identity and production QA requirements.
+- **Next immediate action: refine the user's selected executive office Concept F (10J), and select main-hall lounge furniture, preserving approved Open Executive Lounge baseline and SHADOWTECH feature wall (10H) and former reception recess/stair feature wall (10I).** Verify dimensions and circulation before procurement; entrance and Pure Graphite door concepts approved, fabrication pending. Retail measurements pending; product photography deferred. Preserve all prior identity and production QA requirements.
 - Do not repeat completed initial QA simply because a conversation ended. Re-test only if relevant files change, a remaining specific check is being executed, or the user requests it.
 - Read the latest main-branch Project Master and continuation checkpoint at the start of each new SHADOW session; update and verify the master after completed milestones and approved decisions.
 
@@ -498,6 +498,17 @@ Date: 2026-12-15. User approved refined B and requested practical usage design/t
 - Approved render: warm wood-grain backing combined with dark graphite vertical fluted/slatted paneling, intersected by a rising diagonal concealed warm light line toward the stairs; three floating wood shelves on the left with warm under-shelf lighting, restrained plants and small decorative objects. Maintain the existing wall-mounted AC visibly above the feature, accessible electrical panel and power/switch points; preserve existing doors, white storage, stair geometry, flooring and circulation. Warm stair-tread, perimeter and shelf lighting are visual concept references, not final electrical specifications.
 - Continue the existing premium, low-cost SHADOW Shadow & Light / Signature Geometry direction. Do not introduce a new wordmark, tagline, narrative or logo into this niche; the selected render has none. Keep the approved separate brand applications elsewhere (10F–10H). Do not regenerate or replace this selected concept without the user's request; subsequent details should refine it.
 - Pending: measured recess width/height/depth, shelf sizes and placement, actual AC/service and electrical access clearances, safe stair/rail details, lighting and material samples, economical finish alternatives, installation details and cost estimate. Concept approval is not procurement, fabrication or electrical-work authorization. Prioritize existing surfaces and fittings; verify site conditions and obtain explicit execution approval.
+
+## 10J. Executive Office — Concept F / Boutique Executive — USER PREFERRED
+
+2026-12-19: user stated preference for Concept F after reviewing A–F, including iterations with guest furniture and richer walls. Treat F as the selected direction for refinement, not final fabrication/partner approval.
+
+- User-reported room area approximately 20 m² (exact length/width pending); purchased black/wood management desk 180 × 80 cm; purchased glass whiteboard 120 × 60 cm. Preserve these, original high rear window, glass partition/blinds and door, existing floor and existing ceiling-light geometry. Retain all existing equipment and its functional access; no invented furniture or structural alterations.
+- Selected visual reference: Concept F two-angle render, `exec-5b03eba9-f192-4c84-a10b-6a943a81e7de.png`, SHA-256 `de9524ca395090f96fe23f1762013ad98e42e5f89354cb1b5013b19bbd6604de`. Private image not uploaded to GitHub.
+- Distinct guest lounge set back from desk: compact two-seat cognac/caramel matte sofa facing management desk, small dark round coffee table, optional neutral pouf only if circulation allows. No wheeled guest chairs. Keep doorway, whiteboard and circulation unobstructed. Seating dimensions, finishes and procurement await approval.
+- Warm White base, Shadow Black/Graphite geometric accent fields with thin Signature Orange #FF901F precision line, two restrained framed architectural light-and-shadow artworks. Official master bilingual SHADOW logo on light wall beneath original window; use exact `SHADOW_LOGO_APPROVED.png` / approved production artwork, not generated approximation. Opposite wall: official philosophy `Less Noise` / `More Value` with restrained orange emphasis on Value. No new slogan. Remove old unrelated door branding with surface-compatible method; preserve glass and hardware.
+- Budget approach: prioritize paint, vinyl and printed framed art instead of broad new carpentry; retain existing fixtures where feasible, improve light color and finish only as needed. Ensure the whiteboard and all existing equipment remain accessible. Render differs from an exact measured floor plan; final placement (including whiteboard wall), artwork files, paint geometry, logo scale, furniture samples and price require confirmation. Private architectural photos and equipment details remain private.
+- Next: refine Concept F and confirm final visual selection, then prepare measured installation/furniture plan and obtain budget and explicit execution approval. Do not reopen A–E without user request.
 
 ## 11. Digital Experience — PENDING
 
@@ -642,7 +653,7 @@ Status: PENDING
 
 ## 18. Current Next Actions
 
-Current priority override (2026-12-18): main hall baseline and SHADOWTECH feature wall approved (10H); former reception recess/stair feature wall concept approved (10I); proceed with lounge furniture selection and executive room design. Detailed execution and measurements pending. Retail measurements pending; product photography deferred.
+Current priority override (2026-12-19): main hall baseline and SHADOWTECH feature wall approved (10H); former reception recess/stair feature wall concept approved (10I); executive office Concept F selected for refinement (10J); proceed with final visual confirmation and lounge furniture selection. Detailed execution and measurements pending. Retail measurements pending; product photography deferred.
 
 1. Resume from sections 10D–10E: approved Signature Store Concept 2; prepare measured low-cost implementation plan and confirm specific sign selection. physical store name «سایه», website name SHADOWTECH confirmed; review compact sign concept and confirm dimensions/placement, then complete sign design and proceed to product photography direction. Refined B remains visually approved; actual browser/device and real-world physical proofs remain pending; preserve approved assets.
 2. Initial digital QA of all three kits is complete (conditional pass). Complete remaining desktop/editor, vector refinement, cross-format and print QA at the appropriate production stage; then proceed with product photography direction and remaining visual identity work.
@@ -863,5 +874,10 @@ Current priority override (2026-12-18): main hall baseline and SHADOWTECH featur
 - Recorded the user's explicit approval of the former reception recess/stair feature-wall reference (10I); identified exact private render and its SHA-256, with warm wood, graphite slats, diagonal lighting and three illuminated shelves, no loose furniture or counter.
 - Preserved main hall baseline, official identity and other approved concepts; retained all measurement, budget, site access and execution checks. No private image uploaded or fabrication authorized.
 - Updated continuation checkpoint and current priority; future work must preserve the selected design unless the user requests changes.
+
+### Version 1.29
+
+- Recorded executive office user preference for Concept F / Boutique Executive, after comparison of A–F (10J), user-reported room and purchased desk/whiteboard dimensions, guest sofa zone and richer visual wall treatment.
+- Updated continuation checkpoint; final visual approval, verified measurements, budget, artwork placement and procurement/fabrication remain pending. No private images or sensitive equipment-location details published.
 
 ## End of Project Master
