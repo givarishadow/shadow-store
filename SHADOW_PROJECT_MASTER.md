@@ -1,7 +1,7 @@
 
 # SHADOW — Project Master
 
-Version: 1.31
+Version: 1.32
 Last updated: 2026-12-23
 Project language: Persian (fa), RTL
 Document status: Active
@@ -539,6 +539,14 @@ SHADOW / سایه
 - Exact artwork, contact details, bilingual layout as appropriate, dimensions, print proof and production remain pending. No shareholder information recorded here; no printing or DNS changes authorized.
 - This is an approved brand/communication usage policy, not a deployed technical routing or canonical-domain configuration.
 
+### Executive Business Card — Hybrid A/B, CONTACT SIDE APPROVED
+
+- User shortlisted A (Light Signature) and B (Graphite Executive), requested A brand side plus B contact side and balanced information distribution.
+- Contact side of AB4 explicitly approved: Shadow Black #222222; Signature Orange #FF901F narrow edge; two optically balanced columns (name/role and contact details), subtle divider, no duplicate logo, footer with exact philosophy Less Noise More Value (More Value orange).
+- Brand side remains under refinement: Warm White #F8F7F5 and unchanged official bilingual logo; user proposed Persian fragment «فراتر از» upper right and English fragment "Beyond the" lower left, visually completed by the logo. AB5 preview prepared; explicit approval of front still pending. This composition does not change the fixed official logo or tagline hierarchy.
+- Use only shadow-tech.co for executive cards; 85 × 55 mm double-sided matte stock is proposed. Confirm contact text, mailbox activation, individual layout fit, print proof and production before printing.
+- Private contact details, shareholder information and personalized artwork are not recorded or uploaded to GitHub.
+
 ### Website Principles
 
 - Persian-first interface
@@ -910,5 +918,10 @@ Current priority override (2026-12-19): main hall baseline and SHADOWTECH featur
 - Recorded user-approved domain usage separation: shadow-tech.co for corporate/management cards and commercial correspondence; shadow-tech.ir for e-commerce/customer-facing cards and Iranian customer communications.
 - Recorded unified business-card family direction D; concepts and production approval remain pending.
 - Preserved approved identity and earlier design decisions; no private shareholder details or technical configuration changes recorded.
+
+### Version 1.32
+
+- Recorded executive card hybrid A/B direction and explicit user approval of AB4 contact side; front narrative composition AB5 proposed for review.
+- Preserved official logo and established tagline/narrative hierarchy, prior domain usage policy and all existing decisions. Print approval and email activation remain pending.
 
 ## End of Project Master
