@@ -1,8 +1,8 @@
 
 # SHADOW — Project Master
 
-Version: 1.29
-Last updated: 2026-12-19
+Version: 1.30
+Last updated: 2026-12-23
 Project language: Persian (fa), RTL
 Document status: Active
 
@@ -36,7 +36,7 @@ Other business, trade, finance, and personal-management activities remain outsid
 - Persian Brand: سایه
 - Commercial Identity: SHADOWTECH
 
-Explicit user confirmation on 2026-12-16: physical storefront name «سایه», e-commerce website name SHADOWTECH. The domain/URL is not yet decided. This is the existing single-brand architecture, not two separate brands.
+Explicit user confirmation on 2026-12-16: physical storefront name «سایه», e-commerce website name SHADOWTECH. On 2026-12-23 the user confirmed purchase of shadow-tech.ir and shadow-tech.co; see section 11 (Domain Registration). This is the existing single-brand architecture, not two separate brands.
 
 SHADOWTECH is an extension of SHADOW, not a separate brand or sub-brand.
 
@@ -418,7 +418,7 @@ Date: 2026-12-15. User approved refined B and requested practical usage design/t
 
 ## 10D. Actual Store Signage — Concept Stage
 
-2026-12-16: user explicitly confirmed physical shop name «سایه» and website name SHADOWTECH. User supplied actual shop exterior photo privately and tentatively suggested 50 × 30; interpreted for concept as 500 mm wide × 300 mm high (cm assumed; verify dimensions/orientation on site). Domain remains undecided. Do not publish actual shop photo or photo-derived mockups to public GitHub without separate approval.
+2026-12-16: user explicitly confirmed physical shop name «سایه» and website name SHADOWTECH. User supplied actual shop exterior photo privately and tentatively suggested 50 × 30; interpreted for concept as 500 mm wide × 300 mm high (cm assumed; verify dimensions/orientation on site). Domain was undecided at that checkpoint; see section 11 for the subsequent purchase confirmation. Do not publish actual shop photo or photo-derived mockups to public GitHub without separate approval.
 
 - Developed two independent 500 × 300 mm sign-face concepts using existing master-logo assets: A Persian-only سایه with folded S symbol and orange divider (recommended for facility name); B official bilingual سایه / SHADOW logo. Neither contains SHADOWTECH or tagline. Warm white #F8F7F5 face, proposed charcoal edge and restrained orange accent, optional indirect warm lighting; proposals pending review.
 - Suggested location: upper fixed glass section to the right of entrance/number 26, with appropriate support from a verified mounting surface/structure. Do not obstruct doorway, hardware, number, or display. Exact dimensions, ceiling/frame support, light reflection and visibility, mounting, material, thickness, electrical installation and actual visibility must be checked on site by a qualified installer. No heavy direct-to-glass mounting proposal approved.
@@ -519,6 +519,16 @@ SHADOWTECH
 
 Master brand:
 SHADOW / سایه
+
+### Domain Registration — PURCHASE CONFIRMED BY USER (2026-12-23)
+
+- `shadow-tech.ir` — intended Iranian market domain.
+- `shadow-tech.co` — intended international / future expansion domain.
+- User deliberately selected the same hyphenated spelling for both domains, to keep digital addresses consistent.
+- SHADOWTECH remains the commercial name without a hyphen; SHADOW / سایه remains the master brand. Domain spelling does not change approved logos, typography or taglines.
+- Purchase is user-reported; registrar ownership, registration expiry, account security and DNS have not been independently verified.
+- Before launch: confirm registrar ownership and renewal terms, enable two-factor authentication and renewal reminders/auto-renewal where supported, choose hosting and DNS, establish HTTPS and decide the canonical domain and redirect/localization strategy. Organizational email configuration remains pending.
+- No DNS, hosting, email or redirects have been configured or authorized by this milestone.
 
 ### Website Principles
 
@@ -666,12 +676,12 @@ Current priority override (2026-12-19): main hall baseline and SHADOWTECH featur
 9. Finalize store signage and business cards.
 10. Finalize social media identity.
 11. Complete Visual Identity Guidelines.
-12. Begin website architecture and UI/UX.
+12. Begin website architecture and UI/UX; plan deployment for the purchased shadow-tech.ir and shadow-tech.co domains (section 11).
 
 ## 19. Open Issues and Dependencies
 
 - Trademark availability is not verified.
-- Domain ownership and availability are not verified.
+- Both domains purchased per user confirmation (section 11); registrar ownership, expiry and technical configuration remain to be verified.
 - Social media username availability is not verified.
 - Contact information shown in design previews is illustrative.
 - Final production logo files are not yet available.
@@ -879,5 +889,11 @@ Current priority override (2026-12-19): main hall baseline and SHADOWTECH featur
 
 - Recorded executive office user preference for Concept F / Boutique Executive, after comparison of A–F (10J), user-reported room and purchased desk/whiteboard dimensions, guest sofa zone and richer visual wall treatment.
 - Updated continuation checkpoint; final visual approval, verified measurements, budget, artwork placement and procurement/fabrication remain pending. No private images or sensitive equipment-location details published.
+
+### Version 1.30
+
+- Recorded user-confirmed purchase of shadow-tech.ir and shadow-tech.co on 2026-12-23; consistent hyphenated domain addresses are intentional (section 11).
+- Preserved SHADOWTECH commercial identity without a hyphen and all prior approved brand and physical-design decisions.
+- Registration and technical configuration have not been independently verified; DNS, hosting, email, canonical/redirect strategy and launch remain pending. No infrastructure changes performed.
 
 ## End of Project Master
