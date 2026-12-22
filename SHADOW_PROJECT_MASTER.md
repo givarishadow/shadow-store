@@ -1,7 +1,7 @@
 
 # SHADOW — Project Master
 
-Version: 1.30
+Version: 1.31
 Last updated: 2026-12-23
 Project language: Persian (fa), RTL
 Document status: Active
@@ -346,7 +346,7 @@ Logo asset kit: SHADOW_Logo_Kit.zip delivered in chat; provisionally accepted by
 - Product photography direction: PENDING
 - Shopping bag design: PENDING FINALIZATION
 - Packaging design: PENDING FINALIZATION
-- Business card design: PENDING FINALIZATION
+- Business card design: APPROVED family direction / visual concepts and production PENDING (see section 11, Domain Usage and Business Cards).
 - Store signage: PENDING FINALIZATION
 - Social media identity: PENDING FINALIZATION
 - Visual Identity Guidelines: PENDING
@@ -529,6 +529,15 @@ SHADOW / سایه
 - Purchase is user-reported; registrar ownership, registration expiry, account security and DNS have not been independently verified.
 - Before launch: confirm registrar ownership and renewal terms, enable two-factor authentication and renewal reminders/auto-renewal where supported, choose hosting and DNS, establish HTTPS and decide the canonical domain and redirect/localization strategy. Organizational email configuration remains pending.
 - No DNS, hosting, email or redirects have been configured or authorized by this milestone.
+
+### Domain Usage and Business Cards — APPROVED DIRECTION (2026-12-23)
+
+- Corporate/management business cards, corporate identity and commercial correspondence: use only `shadow-tech.co`.
+- E-commerce/retail customer-facing business cards and communications for the Iranian market: use only `shadow-tech.ir`.
+- Do not display both domains on these cards; preserve a clean layout.
+- User selected a unified card family (direction D): management cards with consistent design, general corporate card and retail/e-commerce customer card. Preserve the approved official logos, palette, typography and Light First visual language.
+- Exact artwork, contact details, bilingual layout as appropriate, dimensions, print proof and production remain pending. No shareholder information recorded here; no printing or DNS changes authorized.
+- This is an approved brand/communication usage policy, not a deployed technical routing or canonical-domain configuration.
 
 ### Website Principles
 
@@ -895,5 +904,11 @@ Current priority override (2026-12-19): main hall baseline and SHADOWTECH featur
 - Recorded user-confirmed purchase of shadow-tech.ir and shadow-tech.co on 2026-12-23; consistent hyphenated domain addresses are intentional (section 11).
 - Preserved SHADOWTECH commercial identity without a hyphen and all prior approved brand and physical-design decisions.
 - Registration and technical configuration have not been independently verified; DNS, hosting, email, canonical/redirect strategy and launch remain pending. No infrastructure changes performed.
+
+### Version 1.31
+
+- Recorded user-approved domain usage separation: shadow-tech.co for corporate/management cards and commercial correspondence; shadow-tech.ir for e-commerce/customer-facing cards and Iranian customer communications.
+- Recorded unified business-card family direction D; concepts and production approval remain pending.
+- Preserved approved identity and earlier design decisions; no private shareholder details or technical configuration changes recorded.
 
 ## End of Project Master
