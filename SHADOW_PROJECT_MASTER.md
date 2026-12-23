@@ -1,7 +1,7 @@
 
 # SHADOW — Project Master
 
-Version: 1.45
+Version: 1.46
 Last updated: 2026-12-23
 Project language: Persian (fa), RTL
 Document status: Active
@@ -1001,5 +1001,9 @@ Current priority override (2026-12-19): main hall baseline and SHADOWTECH featur
 
 - Revised retail card R3 into R4 per user instructions: exchange the positions of «هیاهوی کمتر، ارزش بیشتر» and «فروشگاه اینترنتی»; add recognizable orange paper-plane Telegram marker alongside @sayetech under the approved landline. Front, website hierarchy, address, palette and contact formatting retained. No QR or personal partner number.
 - R4 concept preview created and visually checked; awaiting final user approval, print proof and production authorization. No private artwork or contact details uploaded to the repository.
+
+### Version 1.46
+
+- Revised retail card R4 to R5 at user request: move shadow-tech.ir into the lower dedicated online-store block immediately below «فروشگاه اینترنتی». Brand philosophy at top, phone and Telegram with marker plus current store address in middle, URL prominent at bottom. Preserve AB5 front and all contact strings, colours and no-QR direction. R5 visually reviewed and awaiting user approval; not print-ready. No private artwork or contact details uploaded.
 
 ## End of Project Master
