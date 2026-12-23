@@ -1,7 +1,7 @@
 
 # SHADOW — Project Master
 
-Version: 1.35
+Version: 1.36
 Last updated: 2026-12-23
 Project language: Persian (fa), RTL
 Document status: Active
@@ -552,9 +552,9 @@ SHADOW / سایه
 
 - Establish Telegram as a dedicated customer-facing digital channel alongside the Persian-first e-commerce website and physical store. The user explicitly reminded the project to include this goal.
 - Proposed positioning (not yet approved): curated product announcements, pricing/availability linked to verified listings, educational purchasing content, authenticity and warranty information, customer communication and transitions to shadow-tech.ir.
-- Channel name, username, existing-channel status, customer support workflow, content cadence, visual templates and launch timing still need confirmation. Do not invent a handle or claim a channel is created.
-- Retail business-card contact hierarchy may include the verified Telegram handle if approved; do not print an unverified address. Preserve separate corporate domain and Iranian retail domain policy.
-- No channel, account, bot or message has been created or published by this milestone.
+- The user confirmed securing the Telegram username @sayetech on 2026-12-23. Intended public URL: https://t.me/sayetech. The handle is user-confirmed; live channel ownership, access and availability have not been independently verified. Proposed display name: «سایه | SHADOWTECH». Channel description, profile application, support workflow, content cadence, visual templates and launch timing remain pending.
+- Retail business-card contact hierarchy may include @sayetech after user approval and live-link verification; do not print an unverified address. Preserve separate corporate domain and Iranian retail domain policy.
+- No channel, account, bot or message has been created or published by the assistant.
 
 ### Website Principles
 
@@ -950,5 +950,10 @@ Current priority override (2026-12-19): main hall baseline and SHADOWTECH featur
 
 - Added user-confirmed Telegram channel as a dedicated digital goal; proposed communication role and retail-card integration remain pending user approval.
 - Channel existence/username and launch operations remain unverified. No external accounts created, no publication performed.
+
+### Version 1.36
+
+- Recorded user-confirmed Telegram username @sayetech and intended public URL https://t.me/sayetech. The Persian transliteration is intentional; the commercial brand remains SHADOWTECH.
+- Proposed bilingual display name and official light-first symbol for the channel profile; channel configuration, independent live-link verification and retail-card integration remain pending. No external account or publication actions performed.
 
 ## End of Project Master
