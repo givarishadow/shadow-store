@@ -1,7 +1,7 @@
 
 # SHADOW — Project Master
 
-Version: 1.46
+Version: 1.47
 Last updated: 2026-12-23
 Project language: Persian (fa), RTL
 Document status: Active
@@ -1005,5 +1005,10 @@ Current priority override (2026-12-19): main hall baseline and SHADOWTECH featur
 ### Version 1.46
 
 - Revised retail card R4 to R5 at user request: move shadow-tech.ir into the lower dedicated online-store block immediately below «فروشگاه اینترنتی». Brand philosophy at top, phone and Telegram with marker plus current store address in middle, URL prominent at bottom. Preserve AB5 front and all contact strings, colours and no-QR direction. R5 visually reviewed and awaiting user approval; not print-ready. No private artwork or contact details uploaded.
+
+### Version 1.47
+
+- User explicitly approved R5 / Digital First retail-card visual composition. Preserve the approved front and back layout, slogan, Telegram marker and placement, website footer, store address and existing landline formatting. User plans to obtain a dedicated store mobile number tomorrow (2026-12-24); add it only after the user supplies and confirms the number. Do not use personal partner numbers.
+- Visual design approved; final contact artwork, layout fit after adding the dedicated number, contact verification and print-ready proof remain pending. No new number fabricated, no printing authorized. Resume here before changing the approved composition.
 
 ## End of Project Master
