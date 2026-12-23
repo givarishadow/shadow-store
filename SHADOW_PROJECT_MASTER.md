@@ -1,7 +1,7 @@
 
 # SHADOW — Project Master
 
-Version: 1.44
+Version: 1.45
 Last updated: 2026-12-23
 Project language: Persian (fa), RTL
 Document status: Active
@@ -996,5 +996,10 @@ Current priority override (2026-12-19): main hall baseline and SHADOWTECH featur
 
 - Prepared retail card concept R3 / Digital First for user comparison and approval: official AB5 light brand side retained, graphite contact side with prominent shadow-tech.ir, confirmed store landline in 4–3–4 LTR notation and @sayetech immediately below, current store address in a separate Persian block, and «هیاهوی کمتر، ارزش بیشتر» footer. No QR or personal partner number in R3; user intends to obtain a dedicated business mobile line, not yet available. Exact contact details supplied privately for artwork; not uploaded to repository.
 - Preview created and visually checked; awaiting user approval, final contact policy, website/support readiness and print proof. Not a print-ready file. No production authorized.
+
+### Version 1.45
+
+- Revised retail card R3 into R4 per user instructions: exchange the positions of «هیاهوی کمتر، ارزش بیشتر» and «فروشگاه اینترنتی»; add recognizable orange paper-plane Telegram marker alongside @sayetech under the approved landline. Front, website hierarchy, address, palette and contact formatting retained. No QR or personal partner number.
+- R4 concept preview created and visually checked; awaiting final user approval, print proof and production authorization. No private artwork or contact details uploaded to the repository.
 
 ## End of Project Master
