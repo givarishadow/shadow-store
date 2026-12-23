@@ -1,7 +1,7 @@
 
 # SHADOW — Project Master
 
-Version: 1.34
+Version: 1.35
 Last updated: 2026-12-23
 Project language: Persian (fa), RTL
 Document status: Active
@@ -548,6 +548,14 @@ SHADOW / سایه
 - Use only shadow-tech.co for executive cards; 85 × 55 mm double-sided matte stock is proposed. Confirm contact text, mailbox activation, individual layout fit, print proof and production before printing.
 - Private contact details, shareholder information and personalized artwork are not recorded or uploaded to GitHub.
 
+### Telegram Channel — USER-CONFIRMED DIGITAL GOAL (2026-12-23)
+
+- Establish Telegram as a dedicated customer-facing digital channel alongside the Persian-first e-commerce website and physical store. The user explicitly reminded the project to include this goal.
+- Proposed positioning (not yet approved): curated product announcements, pricing/availability linked to verified listings, educational purchasing content, authenticity and warranty information, customer communication and transitions to shadow-tech.ir.
+- Channel name, username, existing-channel status, customer support workflow, content cadence, visual templates and launch timing still need confirmation. Do not invent a handle or claim a channel is created.
+- Retail business-card contact hierarchy may include the verified Telegram handle if approved; do not print an unverified address. Preserve separate corporate domain and Iranian retail domain policy.
+- No channel, account, bot or message has been created or published by this milestone.
+
 ### Website Principles
 
 - Persian-first interface
@@ -692,7 +700,7 @@ Current priority override (2026-12-19): main hall baseline and SHADOWTECH featur
 7. Finalize brand icon and favicon.
 8. Finalize packaging and shopping bags.
 9. Finalize store signage and business cards.
-10. Finalize social media identity.
+10. Finalize social media identity; define and launch the user-confirmed Telegram channel workstream (section 11).
 11. Complete Visual Identity Guidelines.
 12. Begin website architecture and UI/UX; plan deployment for the purchased shadow-tech.ir and shadow-tech.co domains (section 11).
 
@@ -937,5 +945,10 @@ Current priority override (2026-12-19): main hall baseline and SHADOWTECH featur
 - Verified PDF page dimensions, text, page order, render and embedded fonts. Generic CMYK SWOP output intent; printer-specific ICC profile, stock, imposition and physical color proof remain to be confirmed; not claimed as PDF/X-certified.
 - Role mailbox addresses confirmed for design, but mailbox provisioning and mail-flow tests not performed. No printing or technical domain changes performed.
 - Personalized PDFs and contact details remain private; not uploaded to GitHub.
+
+### Version 1.35
+
+- Added user-confirmed Telegram channel as a dedicated digital goal; proposed communication role and retail-card integration remain pending user approval.
+- Channel existence/username and launch operations remain unverified. No external accounts created, no publication performed.
 
 ## End of Project Master
