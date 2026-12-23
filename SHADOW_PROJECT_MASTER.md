@@ -1,7 +1,7 @@
 
 # SHADOW — Project Master
 
-Version: 1.48
+Version: 1.49
 Last updated: 2026-12-23
 Project language: Persian (fa), RTL
 Document status: Active
@@ -526,7 +526,7 @@ SHADOW / سایه
 - `shadow-tech.co` — intended international / future expansion domain.
 - User deliberately selected the same hyphenated spelling for both domains, to keep digital addresses consistent.
 - SHADOWTECH remains the commercial name without a hyphen; SHADOW / سایه remains the master brand. Domain spelling does not change approved logos, typography or taglines.
-- Purchase is user-reported; registrar ownership, registration expiry, account security and DNS have not been independently verified.
+- User confirmed both domains were purchased through Pars Host (pars.host) and that no web hosting has been purchased. A private screenshot showed shadow-tech.co active in the registrar panel. Registrar account ownership, .ir status, expiration and DNS configuration have not been independently verified.
 - Before launch: confirm registrar ownership and renewal terms, enable two-factor authentication and renewal reminders/auto-renewal where supported, choose hosting and DNS, establish HTTPS and decide the canonical domain and redirect/localization strategy. Organizational email configuration remains pending.
 - No DNS, hosting, email or redirects have been configured or authorized by this milestone.
 
@@ -1016,5 +1016,10 @@ Current priority override (2026-12-19): main hall baseline and SHADOWTECH featur
 - User prioritized organizational email and customer-support infrastructure while approved R5 awaits the dedicated store mobile number. Preserve approved role addresses ceo/coo/cto@shadow-tech.co and customer-facing shadow-tech.ir domain policy.
 - Proposed minimum setup: three separate executive mailboxes, support@shadow-tech.ir as customer support mailbox, optional sales alias if justified; dedicated business mobile and WhatsApp Business plus Telegram channel as announcement channel with separate support contact. Proposed architecture awaits provider, budget, ownership/administration and access confirmation.
 - Next checkpoint: identify both registrars and whether email hosting is included; choose compatible mail provider and verify DNS; create authorized mailboxes, implement MX/SPF/DKIM/DMARC and access security, test inbound/outbound delivery, then establish customer-support workflow. No account, mailbox, DNS, access or billing changes made. No secrets or personal customer data stored.
+
+### Version 1.49
+
+- User confirmed Pars Host as domain registrar and no web hosting purchased; private screenshot showed active .co status. Compared official Pars Host organizational-email and economical Linux/cPanel offerings. Dedicated email plan has excess initial capacity; shared hosting email is a potential lower-cost option if it supports both domains independently, required mailboxes, DNS authentication, secure access and acceptable international deliverability. Website hosting stack remains a separate decision.
+- Next checkpoint: ask provider to confirm two independent domains under one service, total pricing/renewals, mail storage/limits, backups, MX/SPF/DKIM/DMARC and access/security before selecting or purchasing any plan. No purchase, account or DNS change made; no private panel screenshot included.
 
 ## End of Project Master
