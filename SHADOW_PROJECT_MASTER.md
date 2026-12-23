@@ -1,7 +1,7 @@
 
 # SHADOW — Project Master
 
-Version: 1.38
+Version: 1.39
 Last updated: 2026-12-23
 Project language: Persian (fa), RTL
 Document status: Active
@@ -552,7 +552,7 @@ SHADOW / سایه
 
 - Establish Telegram as a dedicated customer-facing digital channel alongside the Persian-first e-commerce website and physical store. The user explicitly reminded the project to include this goal.
 - Proposed positioning (not yet approved): curated product announcements, pricing/availability linked to verified listings, educational purchasing content, authenticity and warranty information, customer communication and transitions to shadow-tech.ir.
-- The user confirmed securing the Telegram username @sayetech on 2026-12-23. Intended public URL: https://t.me/sayetech. The handle is user-confirmed and the public listing resolves; administrator ownership and access remain unverified. Approved display name: «سایه | SHADOWTECH» (uppercase, no hyphen). Approved profile direction: official standalone S symbol on the light background, with no bilingual lettering in the small circular avatar. Use the full official bilingual logo in the launch post; retain the standalone symbol for product/price templates as a design direction. Public listing checked on 2026-12-23: https://t.me/sayetech resolves to a Telegram channel, title displayed as «SHADOWTECH | سایه», one subscriber at review time, and description includes فراتر از سایه, selected Apple/mobile/accessory products, authenticity/transparency, هیاهوی کمتر، ارزش بیشتر and shadow-tech.ir. RTL display order differs from the written design specification but both names are present and wording is accepted for public-facing text QA. Profile image could not be visually verified (browser access unavailable); no claim of image approval or administrator ownership verification. Website readiness, support workflow, content cadence, visual templates and launch timing remain pending.
+- The user confirmed securing the Telegram username @sayetech on 2026-12-23. Intended public URL: https://t.me/sayetech. The handle is user-confirmed and the public listing resolves; administrator ownership and access remain unverified. Approved display name: «سایه | SHADOWTECH» (uppercase, no hyphen). Approved profile direction: official standalone S symbol on the light background, with no bilingual lettering in the small circular avatar. Use the full official bilingual logo in the launch post; retain the standalone symbol for product/price templates as a design direction. Public listing checked on 2026-12-23: https://t.me/sayetech resolves to a Telegram channel, title displayed as «SHADOWTECH | سایه», one subscriber at review time, and description includes فراتر از سایه, selected Apple/mobile/accessory products, authenticity/transparency, هیاهوی کمتر، ارزش بیشتر and shadow-tech.ir. RTL display order differs from the written design specification but both names are present. User-supplied Telegram screenshot on 2026-12-23 visually confirms the approved light-background standalone S avatar and bilingual title; visual QA passes. User explicitly rejected the current description's narrow mobile/Apple product wording; description is NOT approved and must be revised toward broader curated technology, customer value, authenticity and transparency before final channel identity approval. Do not treat revised copy as approved until user confirms. Administrator ownership has not been independently authenticated. Website readiness, support workflow, content cadence, visual templates and launch timing remain pending.
 - Retail business-card contact hierarchy may include @sayetech after user approval and live-link verification; do not print an unverified address. Preserve separate corporate domain and Iranian retail domain policy.
 - No channel, account, bot or message has been created or published by the assistant.
 
@@ -965,5 +965,10 @@ Current priority override (2026-12-19): main hall baseline and SHADOWTECH featur
 
 - Independently checked the public Telegram listing at https://t.me/sayetech: channel exists, bilingual name and brand description are present, including the retail domain. Public text and link QA passed.
 - Visual avatar QA remains pending because direct browser access returned 403; user screenshot or equivalent inspection required. No account changes or publication performed. Retail URL functionality and full launch readiness not verified.
+
+### Version 1.39
+
+- Reviewed the user-supplied channel screenshot: standalone light-background S avatar and bilingual title match the approved identity. Visual QA passed; no screenshot uploaded to this repository.
+- User rejected the current bio wording listing mobile and Apple products. Bio approval reopened, with broader technology positioning to be proposed. Overall channel branding QA remains conditional pending revised bio approval.
 
 ## End of Project Master
