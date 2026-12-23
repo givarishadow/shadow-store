@@ -1,7 +1,7 @@
 
 # SHADOW — Project Master
 
-Version: 1.39
+Version: 1.40
 Last updated: 2026-12-23
 Project language: Persian (fa), RTL
 Document status: Active
@@ -970,5 +970,10 @@ Current priority override (2026-12-19): main hall baseline and SHADOWTECH featur
 
 - Reviewed the user-supplied channel screenshot: standalone light-background S avatar and bilingual title match the approved identity. Visual QA passed; no screenshot uploaded to this repository.
 - User rejected the current bio wording listing mobile and Apple products. Bio approval reopened, with broader technology positioning to be proposed. Overall channel branding QA remains conditional pending revised bio approval.
+
+### Version 1.40
+
+- User selected the revised Telegram bio direction with «تجربه‌ای فراتر از خرید» instead of the earlier technology-purchase phrase, conditional on removing «فراتر از» before the opening «سایه». Remaining accepted lines: «محصولات منتخب، اصالت و شفافیت در خرید»، «هیاهوی کمتر، ارزش بیشتر»، shadow-tech.ir.
+- Proposed assembled bio awaits final confirmation and live application. This is a channel-specific copy choice, not a change to the master brand slogans or architecture.
 
 ## End of Project Master
