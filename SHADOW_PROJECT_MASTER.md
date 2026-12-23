@@ -1,7 +1,7 @@
 
 # SHADOW — Project Master
 
-Version: 1.42
+Version: 1.43
 Last updated: 2026-12-23
 Project language: Persian (fa), RTL
 Document status: Active
@@ -700,7 +700,7 @@ Current priority override (2026-12-19): main hall baseline and SHADOWTECH featur
 7. Finalize brand icon and favicon.
 8. Finalize packaging and shopping bags.
 9. Finalize store signage and business cards.
-10. Continue the Telegram workstream (section 11): identity design approved and application user-confirmed; independently check final bio when accessible, then design the bilingual launch/pinned introduction, product/price/content templates, support and publishing workflow, retail-card integration and website linkage. Do not publish without user authorization.
+10. Resume retail/customer-facing card design now, per explicit user priority on 2026-12-23. Preserve the approved D card family and retail domain; propose @sayetech integration. Telegram opening post and content work are deferred, not cancelled; independently check final bio when accessible. Do not publish or print without user authorization.
 11. Complete Visual Identity Guidelines.
 12. Begin website architecture and UI/UX; plan deployment for the purchased shadow-tech.ir and shadow-tech.co domains (section 11).
 
@@ -986,5 +986,10 @@ Current priority override (2026-12-19): main hall baseline and SHADOWTECH featur
 - User explicitly approved final Telegram identity/bio and reported applying the revised description. Identity design milestone is complete; independent post-change public readback remains pending because the listing and preview were inaccessible at this check. Do not claim independent operational QA passed.
 - Completed work: channel username chosen and public link previously verified; bilingual title approved and visually checked; official light S avatar approved and visually checked; final bio copy/order approved and user-reported applied. Next checkpoint: opening/pinned post with official bilingual logo, branded product and price templates, editorial/support workflow, retail card integration and linkage to the Iranian website. Content designs, publication, customer support and website readiness are still pending.
 - No account changes or publications performed by the assistant. No private screenshot or shareholder details uploaded.
+
+### Version 1.43
+
+- User explicitly prioritized resuming retail/store customer business-card design over the Telegram opening post, now that the channel identity is settled. Return to the existing card-family D direction; only shadow-tech.ir is the retail web domain, and @sayetech is available for proposed contact hierarchy. Keep official logo, Light First palette and established brand messaging.
+- Pending card decisions: exact customer-facing phone/contact channel, verified current store address or address omission, composition, QR decision, dimensions and print proof. Do not invent personal/contact details or use the future office as a current retail location without approval. Telegram launch content deferred; no printing, publishing or other external configuration authorized.
 
 ## End of Project Master
