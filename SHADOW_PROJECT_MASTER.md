@@ -1,7 +1,7 @@
 
 # SHADOW — Project Master
 
-Version: 1.40
+Version: 1.41
 Last updated: 2026-12-23
 Project language: Persian (fa), RTL
 Document status: Active
@@ -975,5 +975,10 @@ Current priority override (2026-12-19): main hall baseline and SHADOWTECH featur
 
 - User selected the revised Telegram bio direction with «تجربه‌ای فراتر از خرید» instead of the earlier technology-purchase phrase, conditional on removing «فراتر از» before the opening «سایه». Remaining accepted lines: «محصولات منتخب، اصالت و شفافیت در خرید»، «هیاهوی کمتر، ارزش بیشتر»، shadow-tech.ir.
 - Proposed assembled bio awaits final confirmation and live application. This is a channel-specific copy choice, not a change to the master brand slogans or architecture.
+
+### Version 1.41
+
+- User requested moving «هیاهوی کمتر، ارزش بیشتر» to the second line of the Telegram bio. Revised line order: «سایه» / «هیاهوی کمتر، ارزش بیشتر» / «تجربه‌ای فراتر از خرید» / «محصولات منتخب، اصالت و شفافیت در خرید» / shadow-tech.ir.
+- Revised copy is not yet verified on the live channel; no profile change performed by the assistant.
 
 ## End of Project Master
