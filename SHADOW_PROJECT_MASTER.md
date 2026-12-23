@@ -1,7 +1,7 @@
 
 # SHADOW — Project Master
 
-Version: 1.33
+Version: 1.34
 Last updated: 2026-12-23
 Project language: Persian (fa), RTL
 Document status: Active
@@ -929,6 +929,13 @@ Current priority override (2026-12-19): main hall baseline and SHADOWTECH featur
 
 - Recorded explicit final visual approval of executive card AB5 (front and back) and delivery of three personalized preview designs.
 - Corporate/management domain remains shadow-tech.co; retail/customer domain policy unchanged. No private personal details or personalized previews uploaded.
-- Mailbox activation, spelling/contact verification and actual print-ready production proofs remain pending. Next: general company and retail card family designs, then digital infrastructure setup.
+- Mailbox activation, spelling/contact verification and actual print-ready production proofs were pending at this checkpoint. See v1.34 for the subsequent final confirmation and print PDFs. Next: general company and retail card family designs, then digital infrastructure setup.
+
+### Version 1.34
+
+- User confirmed final executive business card content and requested print files. Three private two-page CMYK PDFs prepared for CEO/COO/CTO: 85 × 55 mm trim, 3 mm bleed on every side (91 × 61 mm media), front page 1/back page 2, embedded English fonts, high-resolution official logo and Persian lettering.
+- Verified PDF page dimensions, text, page order, render and embedded fonts. Generic CMYK SWOP output intent; printer-specific ICC profile, stock, imposition and physical color proof remain to be confirmed; not claimed as PDF/X-certified.
+- Role mailbox addresses confirmed for design, but mailbox provisioning and mail-flow tests not performed. No printing or technical domain changes performed.
+- Personalized PDFs and contact details remain private; not uploaded to GitHub.
 
 ## End of Project Master
