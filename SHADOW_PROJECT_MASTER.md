@@ -1,7 +1,7 @@
 
 # SHADOW — Project Master
 
-Version: 1.32
+Version: 1.33
 Last updated: 2026-12-23
 Project language: Persian (fa), RTL
 Document status: Active
@@ -539,11 +539,12 @@ SHADOW / سایه
 - Exact artwork, contact details, bilingual layout as appropriate, dimensions, print proof and production remain pending. No shareholder information recorded here; no printing or DNS changes authorized.
 - This is an approved brand/communication usage policy, not a deployed technical routing or canonical-domain configuration.
 
-### Executive Business Card — Hybrid A/B, CONTACT SIDE APPROVED
+### Executive Business Card — Hybrid A/B (AB5), DESIGN APPROVED
 
 - User shortlisted A (Light Signature) and B (Graphite Executive), requested A brand side plus B contact side and balanced information distribution.
 - Contact side of AB4 explicitly approved: Shadow Black #222222; Signature Orange #FF901F narrow edge; two optically balanced columns (name/role and contact details), subtle divider, no duplicate logo, footer with exact philosophy Less Noise More Value (More Value orange).
-- Brand side remains under refinement: Warm White #F8F7F5 and unchanged official bilingual logo; user proposed Persian fragment «فراتر از» upper right and English fragment "Beyond the" lower left, visually completed by the logo. AB5 preview prepared; explicit approval of front still pending. This composition does not change the fixed official logo or tagline hierarchy.
+- Brand side AB5 explicitly approved on 2026-12-23: Warm White #F8F7F5 and unchanged official bilingual logo; Persian fragment «فراتر از» upper right (Estedad) and English fragment "Beyond the" lower left (Space Grotesk), visually completed by the logo. This composition does not change the fixed official logo or tagline hierarchy.
+- Three personalized executive card design previews prepared and visually checked (CEO, COO, CTO). Adjusted name font sizing for longer names while retaining the approved grid, colors, front and footer. Personal contact information and preview files remain private. Executive role mailboxes are proposed, not activated; confirm before print.
 - Use only shadow-tech.co for executive cards; 85 × 55 mm double-sided matte stock is proposed. Confirm contact text, mailbox activation, individual layout fit, print proof and production before printing.
 - Private contact details, shareholder information and personalized artwork are not recorded or uploaded to GitHub.
 
@@ -923,5 +924,11 @@ Current priority override (2026-12-19): main hall baseline and SHADOWTECH featur
 
 - Recorded executive card hybrid A/B direction and explicit user approval of AB4 contact side; front narrative composition AB5 proposed for review.
 - Preserved official logo and established tagline/narrative hierarchy, prior domain usage policy and all existing decisions. Print approval and email activation remain pending.
+
+### Version 1.33
+
+- Recorded explicit final visual approval of executive card AB5 (front and back) and delivery of three personalized preview designs.
+- Corporate/management domain remains shadow-tech.co; retail/customer domain policy unchanged. No private personal details or personalized previews uploaded.
+- Mailbox activation, spelling/contact verification and actual print-ready production proofs remain pending. Next: general company and retail card family designs, then digital infrastructure setup.
 
 ## End of Project Master
