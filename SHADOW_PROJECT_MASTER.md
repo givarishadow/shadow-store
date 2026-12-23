@@ -1,7 +1,7 @@
 
 # SHADOW — Project Master
 
-Version: 1.47
+Version: 1.48
 Last updated: 2026-12-23
 Project language: Persian (fa), RTL
 Document status: Active
@@ -1010,5 +1010,11 @@ Current priority override (2026-12-19): main hall baseline and SHADOWTECH featur
 
 - User explicitly approved R5 / Digital First retail-card visual composition. Preserve the approved front and back layout, slogan, Telegram marker and placement, website footer, store address and existing landline formatting. User plans to obtain a dedicated store mobile number tomorrow (2026-12-24); add it only after the user supplies and confirms the number. Do not use personal partner numbers.
 - Visual design approved; final contact artwork, layout fit after adding the dedicated number, contact verification and print-ready proof remain pending. No new number fabricated, no printing authorized. Resume here before changing the approved composition.
+
+### Version 1.48
+
+- User prioritized organizational email and customer-support infrastructure while approved R5 awaits the dedicated store mobile number. Preserve approved role addresses ceo/coo/cto@shadow-tech.co and customer-facing shadow-tech.ir domain policy.
+- Proposed minimum setup: three separate executive mailboxes, support@shadow-tech.ir as customer support mailbox, optional sales alias if justified; dedicated business mobile and WhatsApp Business plus Telegram channel as announcement channel with separate support contact. Proposed architecture awaits provider, budget, ownership/administration and access confirmation.
+- Next checkpoint: identify both registrars and whether email hosting is included; choose compatible mail provider and verify DNS; create authorized mailboxes, implement MX/SPF/DKIM/DMARC and access security, test inbound/outbound delivery, then establish customer-support workflow. No account, mailbox, DNS, access or billing changes made. No secrets or personal customer data stored.
 
 ## End of Project Master
