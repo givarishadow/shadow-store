@@ -1,7 +1,7 @@
 
 # SHADOW — Project Master
 
-Version: 1.53
+Version: 1.54
 Last updated: 2026-12-24
 Project language: Persian (fa), RTL
 Document status: Active
@@ -1038,5 +1038,9 @@ Current priority override (2026-12-19): main hall baseline and SHADOWTECH featur
 ### Version 1.53
 
 - 2026-12-24: User confirmed purchase of Netafraz Silver, superseding the Bronze proposal. Only Pars Host support had been contacted. Activation, primary domain, billing term and server location remain unverified. Next check service details and independent mailboxes for both domains before DNS changes. No mail setup or delivery testing confirmed.
+
+### Version 1.54
+
+- 2026-12-24: User-provided Netafraz panel shows hosting active and shadow-tech.co as the displayed domain. Verify the DirectAdmin domain list and shadow-tech.ir setup next. DNS delegation and mailbox functionality remain unverified.
 
 ## End of Project Master
