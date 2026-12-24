@@ -1,7 +1,7 @@
 
 # SHADOW — Project Master
 
-Version: 1.57
+Version: 1.58
 Last updated: 2026-12-24
 Project language: Persian (fa), RTL
 Document status: Active
@@ -1054,5 +1054,9 @@ Current priority override (2026-12-19): main hall baseline and SHADOWTECH featur
 ### Version 1.57
 
 - 2026-12-24: DirectAdmin confirmed creation of the CEO mailbox on shadow-tech.co. Quota, DNS, secure client access and external mail delivery are unverified. Next check webmail, then test sending and receiving with an external account.
+
+### Version 1.58
+
+- 2026-12-24: DirectAdmin lists three non-suspended management mailboxes on shadow-tech.co. Quotas: CEO 500 MB, COO and CTO 300 MB each. Per-mailbox sending limits currently shown as unlimited, separate account limit displayed. Retail support on shadow-tech.ir is not visible in this view. Public DNS and external mail delivery remain unverified.
 
 ## End of Project Master
