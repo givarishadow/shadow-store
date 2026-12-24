@@ -1,7 +1,7 @@
 
 # SHADOW — Project Master
 
-Version: 1.51
+Version: 1.52
 Last updated: 2026-12-24
 Project language: Persian (fa), RTL
 Document status: Active
@@ -1030,5 +1030,9 @@ Current priority override (2026-12-19): main hall baseline and SHADOWTECH featur
 ### Version 1.51
 
 - Reviewed user-provided Pars Host monthly organizational-email comparison screenshot: Business Email 1 (1.6m toman/month, 20 accounts, 20 GB, 25 messages/hour, 1 attachment up to 5 MB, dedicated IP marked unavailable); Business Email 2 (4.2m/month, 50 accounts, 50 GB, 150/hour, 2 attachments up to 25 MB, dedicated IP marked available); Business Email 3 (24.6m/month, 250 accounts, 250 GB, 340/hour, 99 attachments up to 50 MB, dedicated IP marked available). These are displayed plan specifications, not independently tested; annual pricing/renewal, security and recovery remain pending. Plan 1 attachment cap is a material fit concern for business quotations/invoices. No provider selected, no purchase or DNS changes.
+
+### Version 1.52
+
+- User confirmed Pars Host organizational-email annual billing offers no discount. At the displayed Business Email 1 monthly price, two required domain-specific services annualize to 38.4 million toman before any applicable additional charges. Recommend not purchasing these plans at this stage; evaluate Netafraz Bronze Lite as a conditional alternative after written provider confirmation of mail-only two-domain configuration, mail security/backup and delivery limits. No provider or purchase approved.
 
 ## End of Project Master
