@@ -1,7 +1,7 @@
 
 # SHADOW — Project Master
 
-Version: 1.59
+Version: 1.60
 Last updated: 2026-12-24
 Project language: Persian (fa), RTL
 Document status: Active
@@ -1062,5 +1062,9 @@ Current priority override (2026-12-19): main hall baseline and SHADOWTECH featur
 ### Version 1.59
 
 - 2026-12-24: DirectAdmin lists support@shadow-tech.ir. All four initial mailboxes now exist. External delivery, replies and authentication results for both domains remain to be tested.
+
+### Version 1.60
+
+- 2026-12-24: User confirmed direct Roundcube access to the CEO inbox after DirectAdmin SSO returned Access Denied. SSO remains unverified. Next test external delivery, reply and authentication for the corporate and retail domains.
 
 ## End of Project Master
