@@ -1,7 +1,7 @@
 
 # SHADOW — Project Master
 
-Version: 1.52
+Version: 1.53
 Last updated: 2026-12-24
 Project language: Persian (fa), RTL
 Document status: Active
@@ -1034,5 +1034,9 @@ Current priority override (2026-12-19): main hall baseline and SHADOWTECH featur
 ### Version 1.52
 
 - User confirmed Pars Host organizational-email annual billing offers no discount. At the displayed Business Email 1 monthly price, two required domain-specific services annualize to 38.4 million toman before any applicable additional charges. Recommend not purchasing these plans at this stage; evaluate Netafraz Bronze Lite as a conditional alternative after written provider confirmation of mail-only two-domain configuration, mail security/backup and delivery limits. No provider or purchase approved.
+
+### Version 1.53
+
+- 2026-12-24: User confirmed purchase of Netafraz Silver, superseding the Bronze proposal. Only Pars Host support had been contacted. Activation, primary domain, billing term and server location remain unverified. Next check service details and independent mailboxes for both domains before DNS changes. No mail setup or delivery testing confirmed.
 
 ## End of Project Master
