@@ -1,7 +1,7 @@
 
 # SHADOW — Project Master
 
-Version: 1.54
+Version: 1.55
 Last updated: 2026-12-24
 Project language: Persian (fa), RTL
 Document status: Active
@@ -1042,5 +1042,9 @@ Current priority override (2026-12-19): main hall baseline and SHADOWTECH featur
 ### Version 1.54
 
 - 2026-12-24: User-provided Netafraz panel shows hosting active and shadow-tech.co as the displayed domain. Verify the DirectAdmin domain list and shadow-tech.ir setup next. DNS delegation and mailbox functionality remain unverified.
+
+### Version 1.55
+
+- 2026-12-24: DirectAdmin screenshot confirms shadow-tech.co and shadow-tech.ir as separate hosted domains (2/5), zero parked domains and zero email accounts. Check DNS zones and existing records before delegation. Public DNS and email delivery are unverified.
 
 ## End of Project Master
