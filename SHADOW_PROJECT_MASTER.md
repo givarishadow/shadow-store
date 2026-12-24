@@ -1,8 +1,8 @@
 
 # SHADOW — Project Master
 
-Version: 1.49
-Last updated: 2026-12-23
+Version: 1.50
+Last updated: 2026-12-24
 Project language: Persian (fa), RTL
 Document status: Active
 
@@ -1021,5 +1021,10 @@ Current priority override (2026-12-19): main hall baseline and SHADOWTECH featur
 
 - User confirmed Pars Host as domain registrar and no web hosting purchased; private screenshot showed active .co status. Compared official Pars Host organizational-email and economical Linux/cPanel offerings. Dedicated email plan has excess initial capacity; shared hosting email is a potential lower-cost option if it supports both domains independently, required mailboxes, DNS authentication, secure access and acceptable international deliverability. Website hosting stack remains a separate decision.
 - Next checkpoint: ask provider to confirm two independent domains under one service, total pricing/renewals, mail storage/limits, backups, MX/SPF/DKIM/DMARC and access/security before selecting or purchasing any plan. No purchase, account or DNS change made; no private panel screenshot included.
+
+### Version 1.50
+
+- Reviewed user-provided Pars Host support reply on 2026-12-24: provider says independent mailboxes for the two domains require separate services; provider reports DNS record assistance and mobile/international email access under stable connectivity. Exact renewal price, 2FA and mail backup/recovery conditions not confirmed in visible reply. No ticket screenshot uploaded.
+- Compared current public alternatives: Pars Host Business Email 1 listed at 1.6 million toman monthly per service (two services 3.2m/month, 38.4m annualized at monthly list price, not an annual quote); Netafraz Bronze Lite shared hosting advertised 2 primary domains, 20 email accounts, 5 GB storage, Iranian server 910k/3 months or 3.49m/year, European server 2.15m/3 months or 8.14m/year. Provider documentation confirms separate-domain email creation. Netafraz is a conditional shortlist, not selected or purchased; ask for confirmation of both domains, mail-only MX/DNS setup without constraining future web hosting, email-only backup and recovery, individual 2FA, international deliverability and exact renewal/SMTP/storage limits. Keep domains at Pars Host unless separately approved. No purchase/account/DNS changes made.
 
 ## End of Project Master
