@@ -1,7 +1,7 @@
 
 # SHADOW — Project Master
 
-Version: 1.50
+Version: 1.51
 Last updated: 2026-12-24
 Project language: Persian (fa), RTL
 Document status: Active
@@ -1026,5 +1026,9 @@ Current priority override (2026-12-19): main hall baseline and SHADOWTECH featur
 
 - Reviewed user-provided Pars Host support reply on 2026-12-24: provider says independent mailboxes for the two domains require separate services; provider reports DNS record assistance and mobile/international email access under stable connectivity. Exact renewal price, 2FA and mail backup/recovery conditions not confirmed in visible reply. No ticket screenshot uploaded.
 - Compared current public alternatives: Pars Host Business Email 1 listed at 1.6 million toman monthly per service (two services 3.2m/month, 38.4m annualized at monthly list price, not an annual quote); Netafraz Bronze Lite shared hosting advertised 2 primary domains, 20 email accounts, 5 GB storage, Iranian server 910k/3 months or 3.49m/year, European server 2.15m/3 months or 8.14m/year. Provider documentation confirms separate-domain email creation. Netafraz is a conditional shortlist, not selected or purchased; ask for confirmation of both domains, mail-only MX/DNS setup without constraining future web hosting, email-only backup and recovery, individual 2FA, international deliverability and exact renewal/SMTP/storage limits. Keep domains at Pars Host unless separately approved. No purchase/account/DNS changes made.
+
+### Version 1.51
+
+- Reviewed user-provided Pars Host monthly organizational-email comparison screenshot: Business Email 1 (1.6m toman/month, 20 accounts, 20 GB, 25 messages/hour, 1 attachment up to 5 MB, dedicated IP marked unavailable); Business Email 2 (4.2m/month, 50 accounts, 50 GB, 150/hour, 2 attachments up to 25 MB, dedicated IP marked available); Business Email 3 (24.6m/month, 250 accounts, 250 GB, 340/hour, 99 attachments up to 50 MB, dedicated IP marked available). These are displayed plan specifications, not independently tested; annual pricing/renewal, security and recovery remain pending. Plan 1 attachment cap is a material fit concern for business quotations/invoices. No provider selected, no purchase or DNS changes.
 
 ## End of Project Master
