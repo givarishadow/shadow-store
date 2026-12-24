@@ -1,7 +1,7 @@
 
 # SHADOW — Project Master
 
-Version: 1.56
+Version: 1.57
 Last updated: 2026-12-24
 Project language: Persian (fa), RTL
 Document status: Active
@@ -1050,5 +1050,9 @@ Current priority override (2026-12-19): main hall baseline and SHADOWTECH featur
 ### Version 1.56
 
 - 2026-12-24: User reports submitting nameserver changes for both domains at Pars Host. Intended NS: irns1.netafraz.com and irns2.netafraz.com. Public delegation has not been verified. Next prepare management mailboxes, verify DNS and test delivery before public use.
+
+### Version 1.57
+
+- 2026-12-24: DirectAdmin confirmed creation of the CEO mailbox on shadow-tech.co. Quota, DNS, secure client access and external mail delivery are unverified. Next check webmail, then test sending and receiving with an external account.
 
 ## End of Project Master
