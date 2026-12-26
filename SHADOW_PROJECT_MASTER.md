@@ -1,8 +1,8 @@
 
 # SHADOW — Project Master
 
-Version: 1.60
-Last updated: 2026-12-24
+Version: 1.61
+Last updated: 2026-12-26
 Project language: Persian (fa), RTL
 Document status: Active
 
@@ -1066,5 +1066,9 @@ Current priority override (2026-12-19): main hall baseline and SHADOWTECH featur
 ### Version 1.60
 
 - 2026-12-24: User confirmed direct Roundcube access to the CEO inbox after DirectAdmin SSO returned Access Denied. SSO remains unverified. Next test external delivery, reply and authentication for the corporate and retail domains.
+
+### Version 1.61
+
+- 2026-12-26: User reports DNS change. Two corporate CEO test messages were verified in Gmail Spam. Gmail reported SPF and DKIM pass on both, no DMARC result shown. Inbox placement unresolved. Check DMARC DNS, inbound reply and separate retail delivery. No inference about the spam cause.
 
 ## End of Project Master
