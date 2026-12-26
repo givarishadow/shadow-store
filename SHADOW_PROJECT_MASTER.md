@@ -1,7 +1,7 @@
 
 # SHADOW — Project Master
 
-Version: 1.61
+Version: 1.62
 Last updated: 2026-12-26
 Project language: Persian (fa), RTL
 Document status: Active
@@ -1070,5 +1070,9 @@ Current priority override (2026-12-19): main hall baseline and SHADOWTECH featur
 ### Version 1.61
 
 - 2026-12-26: User reports DNS change. Two corporate CEO test messages were verified in Gmail Spam. Gmail reported SPF and DKIM pass on both, no DMARC result shown. Inbox placement unresolved. Check DMARC DNS, inbound reply and separate retail delivery. No inference about the spam cause.
+
+### Version 1.62
+
+- 2026-12-26: DirectAdmin shows _dmarc TXT on shadow-tech.co with v=DMARC1; p=none; and TTL 3600. No report destination configured. Earlier messages were manually marked not spam. Verify public DMARC evaluation with a fresh message, test replies and check retail DNS separately.
 
 ## End of Project Master
