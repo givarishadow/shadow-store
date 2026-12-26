@@ -1,7 +1,7 @@
 
 # SHADOW — Project Master
 
-Version: 1.63
+Version: 1.64
 Last updated: 2026-12-26
 Project language: Persian (fa), RTL
 Document status: Active
@@ -1078,5 +1078,9 @@ Current priority override (2026-12-19): main hall baseline and SHADOWTECH featur
 ### Version 1.63
 
 - 2026-12-26: Fresh CEO message verified in Gmail Inbox with SPF, DKIM and DMARC all passing (p=none). This recipient previously marked messages as not spam. Independent inbox placement, inbound replies and retail domain testing remain open.
+
+### Version 1.64
+
+- 2026-12-26: User confirmed the Gmail reply arrived in the CEO Roundcube Inbox. Two-way delivery passed for this mailbox and Gmail recipient. Independent inbox placement and retail-domain DNS and delivery tests remain open.
 
 ## End of Project Master
