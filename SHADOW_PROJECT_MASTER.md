@@ -1,7 +1,7 @@
 
 # SHADOW — Project Master
 
-Version: 1.65
+Version: 1.66
 Last updated: 2026-12-26
 Project language: Persian (fa), RTL
 Document status: Active
@@ -1086,5 +1086,9 @@ Current priority override (2026-12-19): main hall baseline and SHADOWTECH featur
 ### Version 1.65
 
 - 2026-12-26: Verified retail support message in Gmail primary inbox. Gmail reported SPF, DKIM and DMARC pass for shadow-tech.ir (p=none). Retail reply receipt in Roundcube and independent inbox placement remain unverified.
+
+### Version 1.66
+
+- 2026-12-26: User submitted a Netafraz ticket on missing retail inbound mail and blank incoming SMTP log. DirectAdmin screenshot shows local mail enabled and MX 10 mail.shadow-tech.ir. Await provider findings and confirm receipt before closing retail QA.
 
 ## End of Project Master
