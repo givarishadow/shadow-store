@@ -1,7 +1,7 @@
 
 # SHADOW — Project Master
 
-Version: 1.64
+Version: 1.65
 Last updated: 2026-12-26
 Project language: Persian (fa), RTL
 Document status: Active
@@ -1082,5 +1082,9 @@ Current priority override (2026-12-19): main hall baseline and SHADOWTECH featur
 ### Version 1.64
 
 - 2026-12-26: User confirmed the Gmail reply arrived in the CEO Roundcube Inbox. Two-way delivery passed for this mailbox and Gmail recipient. Independent inbox placement and retail-domain DNS and delivery tests remain open.
+
+### Version 1.65
+
+- 2026-12-26: Verified retail support message in Gmail primary inbox. Gmail reported SPF, DKIM and DMARC pass for shadow-tech.ir (p=none). Retail reply receipt in Roundcube and independent inbox placement remain unverified.
 
 ## End of Project Master
