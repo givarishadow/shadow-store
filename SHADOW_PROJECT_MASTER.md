@@ -1,10 +1,28 @@
 
 # SHADOW — Project Master
 
-Version: 1.67
+Version: 1.68
 Last updated: 2026-12-26
 Project language: Persian (fa), RTL
 Document status: Active
+
+## 0. شروع هر گفتگوی جدید | مرجع ادامه پروژه
+
+اول آخرین نسخه همین فایل را از شاخه main در givarishadow/shadow-store بخوان. سپس بخش ۱۸، آخرین یادداشت‌های بخش ۲۰ و جزئیات همان حوزه را بررسی کن. تاریخچه برای ردیابی تصمیم‌هاست. درخواست تازه کاربر و آخرین تصمیم تأییدشده مقدم‌اند. در هر تحویل، نسخه و وضعیت واقعی بخش‌های مرتبط را نیز به‌روز و از مخزن بازخوانی کن. اطلاعات خصوصی، مشخصات شرکا، داده‌های تماس شخصی، تصاویر محیط و اطلاعات ورود را در مخزن عمومی ننویس.
+
+**نقطه توقف در روز ۵ دی ۱۴۰۵** — کاربر پیش از انتخاب مرحله بعد خواست یک ممیزی کامل انجام شود. موضوع باز فوری، قابلیت اتکای دریافت ایمیل خارجی است. از بخش ۱۸ ادامه بده. انتخاب سربرگ یا فاکتور، طراحی پشتیبانی، محتوای کانال یا شروع معماری سایت هنوز انجام نشده است. سفارش خرید، چاپ، انتشار، ارسال پیام، تغییر تنظیمات و تصمیم‌های حساس به مجوز روشن کاربر نیاز دارند.
+
+| حوزه | تصمیم ماندگار | مرجع |
+|---|---|---|
+| برند | سایه / SHADOW برند مادر، SHADOWTECH هویت تجاری همان برند. لوگوی دوزبانه بدون شعار. نسخه روشن اولویت دارد. | ۳ تا ۱۰C |
+| شعارها | فراتر / Beyond، روایت فراتر از سایه / Beyond the Shadow، فلسفه هیاهوی کمتر، ارزش بیشتر / Less Noise More Value | ۵ |
+| فروشگاه | کانسپت ۲ با تأیید شرکا، حفظ ویترین و کابینت‌ها، انتخاب مستقل تابلوی نهایی و ابعاد باز است | ۱۰D و ۱۰E |
+| دفتر | ورودی A، در گرافیتی A، سالن با مبنای ۴ و اصلاح پنجره‌ها، دیوار پله تأیید، اتاق مدیر F جهت منتخب | ۱۰F تا ۱۰J |
+| کارت‌ها | خانواده D، سه فایل چاپی خصوصی AB5، فروشگاه R5 منتظر موبایل اختصاصی | ۱۱ |
+| ارتباطات | تلگرام @sayetech، دامنه شرکتی .co و فروشگاهی .ir با خط تیره، چهار صندوق اولیه، امضای BC2 | ۱۱ و ۱۸ |
+| وب | فروشگاه واقعی فارسی و پنل مدیریت هدف هستند. فناوری‌ها و استقرار هنوز پیشنهادی‌اند | ۱۲ تا ۱۴ |
+
+**نسخه خصوصی بازیابی** — SHADOW-Continuity-v1.68.zip در فایل‌های شخصی کاربر شامل خروجی‌های منتخب و گزارش فارسی است. دسترسی به فایل خصوصی را بررسی کن. اگر در جلسه جدید در دسترس نبود فقط همان بسته یا مرجع لازم را بخواه. برای وضعیت جدیدتر همیشه main را مبنا قرار بده.
 
 ## 1. Project Purpose
 
@@ -346,7 +364,7 @@ Logo asset kit: SHADOW_Logo_Kit.zip delivered in chat; provisionally accepted by
 - Product photography direction: PENDING
 - Shopping bag design: PENDING FINALIZATION
 - Packaging design: PENDING FINALIZATION
-- Business card design: APPROVED family direction / visual concepts and production PENDING (see section 11, Domain Usage and Business Cards).
+- Business cards: AB5 and R5 approved at different stages (section 11).
 - Store signage: PENDING FINALIZATION
 - Social media identity: PENDING FINALIZATION
 - Visual Identity Guidelines: PENDING
@@ -384,12 +402,12 @@ Outstanding production QA (do not mark complete):
 - Graphic kit: physical print, accessibility in final layouts, editor compatibility; no complete icon library.
 - No visual assets, palette, tagline or approved logo altered by this QA checkpoint.
 
-### Resume checkpoint — READ FIRST when continuing SHADOW
+### Historical visual QA checkpoint — see sections 0 and 18 for current work
 
 - Phase 2, Visual Identity: initial digital quality control COMPLETE (conditional pass).
 - Combined SHADOW folded S-symbol / initial S of SHADOWTECH: refined B (Signature) VISUALLY APPROVED by user. Do not reopen selection or visual refinement without request; final production QA remains pending.
 - Initial application mockups and analytical header size checks completed (section 10C). Actual browser/device and physical/print proofs remain pending. The application concepts themselves are not yet user-approved.
-- **Next immediate action: refine the user's selected executive office Concept F (10J), and select main-hall lounge furniture, preserving approved Open Executive Lounge baseline and SHADOWTECH feature wall (10H) and former reception recess/stair feature wall (10I).** Verify dimensions and circulation before procurement; entrance and Pure Graphite door concepts approved, fabrication pending. Retail measurements pending; product photography deferred. Preserve all prior identity and production QA requirements.
+- Current priorities are maintained in section 18.
 - Do not repeat completed initial QA simply because a conversation ended. Re-test only if relevant files change, a remaining specific check is being executed, or the user requests it.
 - Read the latest main-branch Project Master and continuation checkpoint at the start of each new SHADOW session; update and verify the master after completed milestones and approved decisions.
 
@@ -450,7 +468,7 @@ Date: 2026-12-15. User approved refined B and requested practical usage design/t
 - Place the approved Persian tagline «فراتر» separately below the fixed logo. Keep generous negative space; only very subtle geometric background lines if used. Preserve approved logo geometry, colors and typography; use original repository artwork, not AI approximations. Retired slogan Technology, Thoughtfully Selected is prohibited. Existing unrelated company signage in photos is not SHADOW identity.
 - Lower sign design APPROVED by user on 2026-12-17: reuse the existing sign body; replace redundant logo and office wayfinding text with English brand narrative `Beyond the Shadow` above a thin Signature Orange #FF901F divider, then the approved brand philosophy on two lines: `Less Noise` / `More Value`. Use Space Grotesk, matte warm white #F8F7F5 background, muted gray for Less Noise and Shadow Black #222222 for More Value; verify contrast and viewing distance before printing. No punctuation, repeated logo or directional arrow in this brand-message panel. Provide separate wayfinding if needed for safe navigation. Upper wall retains the official master logo and independent Persian tagline «فراتر». Retain existing stairs, floor, walls and structure. Proposed discreet linear lighting on both sides, subject to safe electrical installation, budget and adequate stair illumination; keep passage and headroom clear.
 - No construction, print, or purchase approval implied. Actual wall width/height, lower sign dimensions, surface condition, safe handrail/lighting arrangements and installation feasibility must be checked on site. Earlier office renders are illustrative only; any inaccurate logo or obsolete slogan is rejected.
-- Office furniture has already been purchased; preserve it in subsequent design. Next immediate design task: main office/reception area, working zone by zone with minimal additional cost; executive room thereafter. Inspect visible ceiling moisture damage and resolve its cause before cosmetic repair.
+- Office furniture has already been purchased; preserve it in subsequent design. See sections 10H–10J for subsequent decisions. Inspect visible ceiling moisture damage and resolve its cause before cosmetic repair.
 - Keep office photos and photo-derived mockups private; no public upload without separate explicit approval.
 
 ### Office entrance — measured layout APPROVED (2026-12-17)
@@ -487,7 +505,7 @@ Date: 2026-12-15. User approved refined B and requested practical usage design/t
 - Remove the existing reception counter entirely. Use a central lounge (two proposed single armchairs, round coffee table, neutral rug) offset to maintain the free route to management. Armchairs are not purchased; final selection pending. Keep the actual white-base wood-top conference table (150 × 80 cm) near the executive glass partition with four purchased black chairs; remove the invented duplicate table. Preserve existing two wooden storage cabinets and architecture.
 - Commercial identity SHADOWTECH replaces the earlier master-logo proposal on the right feature wall, beneath the windows, with graphite diagonal graphic and restrained orange accent. Use official approved combined lockup B from repository; preserve charcoal/graphite lettering, orange crossbar-free A and orange horizontal crossbar only in final H. Rendered approximations (including all-orange TECH or altered S) are not approved logo assets. No unapproved E-Commerce & Digital Solutions caption. Master identity remains at entrance and executive office. Opposite wall retains Less Noise / More Value; narrative Beyond the Shadow remains approved, with any additional lounge placement subject to later refinement.
 - Baseline visual concept approved; detailed finishes, exact signage dimensions, furniture purchase, verified measurements, circulation, ceiling moisture remediation, print/installation QA and fabrication remain pending. User may revise details later without reopening the overall concept. Private reference photos and renders not uploaded.
-- Next: lounge furniture selection and/or executive room concept, retaining the approved hall baseline; measured execution plan and final procurement approvals later.
+- See section 18 for remaining site decisions.
 
 ## 10I. Former Reception Counter Recess / Stair Feature Wall — CONCEPT APPROVED
 
@@ -510,7 +528,7 @@ Date: 2026-12-15. User approved refined B and requested practical usage design/t
 - Budget approach: prioritize paint, vinyl and printed framed art instead of broad new carpentry; retain existing fixtures where feasible, improve light color and finish only as needed. Ensure the whiteboard and all existing equipment remain accessible. Render differs from an exact measured floor plan; final placement (including whiteboard wall), artwork files, paint geometry, logo scale, furniture samples and price require confirmation. Private architectural photos and equipment details remain private.
 - Next: refine Concept F and confirm final visual selection, then prepare measured installation/furniture plan and obtain budget and explicit execution approval. Do not reopen A–E without user request.
 
-## 11. Digital Experience — PENDING
+## 11. Digital Experience — communications active, website pending
 
 ### Website Identity
 
@@ -526,9 +544,15 @@ SHADOW / سایه
 - `shadow-tech.co` — intended international / future expansion domain.
 - User deliberately selected the same hyphenated spelling for both domains, to keep digital addresses consistent.
 - SHADOWTECH remains the commercial name without a hyphen; SHADOW / سایه remains the master brand. Domain spelling does not change approved logos, typography or taglines.
-- User confirmed both domains were purchased through Pars Host (pars.host) and that no web hosting has been purchased. A private screenshot showed shadow-tech.co active in the registrar panel. Registrar account ownership, .ir status, expiration and DNS configuration have not been independently verified.
-- Before launch: confirm registrar ownership and renewal terms, enable two-factor authentication and renewal reminders/auto-renewal where supported, choose hosting and DNS, establish HTTPS and decide the canonical domain and redirect/localization strategy. Organizational email configuration remains pending.
-- No DNS, hosting, email or redirects have been configured or authorized by this milestone.
+### Retail R5, communications and email — current state
+
+- Retail R5 / Digital First approved. Keep AB5 front. Back: Persian philosophy above contact block, landline in LTR groups 4–3–4, Telegram marker and @sayetech directly beneath, shop address opposite, online-store caption and shadow-tech.ir at bottom. Dedicated shop mobile not yet confirmed. No personal numbers or office address on retail card. Existing R5 PDF is a review sheet. General corporate card remains open.
+- Both domains registered via Pars Host per user. Netafraz Silver purchased for email. DirectAdmin confirmed active service, 8192 MB shared, both domains independent. User submitted NS changes. Earlier selection alternatives are historical. Recheck live records when needed. Website deployment, renewals and account security review separate.
+- Executive CEO, COO and CTO mailboxes on shadow-tech.co and support on shadow-tech.ir confirmed created. Observed management quotas 500/300/300 MB. Other suggested aliases, mailbox limits and staff access are not confirmed deployed. Do not copy contact or security data into this repo.
+- CEO and support outbound samples reached one Gmail Inbox with SPF, DKIM and DMARC pass under p=none. Earlier CEO tests landed in Spam and were manually marked not spam. One CEO reply arrived per user. No broad deliverability guarantee. Retail inbound and subsequent CEO attachment receipt unresolved (section 18). No evidence of COO/CTO round-trip tests.
+- BC2 approved for three executives. Official bilingual logo, serif name, uppercase role, fine orange divider, corporate email and website, centered italic philosophy, no phone. Serif exception applies to these signatures only. Private HTML, text and Roundcube installation guide delivered. Embedded images, fonts, responsive layout and links still need recipient-side QA. Actual installation unconfirmed.
+- iPhone and Surface Laptop 1. User added CEO mailbox to Apple Mail but Inbox appeared empty. Direct Roundcube via iPhone home screen works and is preferred for now. Skip icon customization. SSO previously failed. Surface mail client not confirmed configured.
+
 
 ### Domain Usage and Business Cards — APPROVED DIRECTION (2026-12-23)
 
@@ -536,7 +560,7 @@ SHADOW / سایه
 - E-commerce/retail customer-facing business cards and communications for the Iranian market: use only `shadow-tech.ir`.
 - Do not display both domains on these cards; preserve a clean layout.
 - User selected a unified card family (direction D): management cards with consistent design, general corporate card and retail/e-commerce customer card. Preserve the approved official logos, palette, typography and Light First visual language.
-- Exact artwork, contact details, bilingual layout as appropriate, dimensions, print proof and production remain pending. No shareholder information recorded here; no printing or DNS changes authorized.
+- See specific card decisions below. No production authorization implied.
 - This is an approved brand/communication usage policy, not a deployed technical routing or canonical-domain configuration.
 
 ### Executive Business Card — Hybrid A/B (AB5), DESIGN APPROVED
@@ -544,8 +568,8 @@ SHADOW / سایه
 - User shortlisted A (Light Signature) and B (Graphite Executive), requested A brand side plus B contact side and balanced information distribution.
 - Contact side of AB4 explicitly approved: Shadow Black #222222; Signature Orange #FF901F narrow edge; two optically balanced columns (name/role and contact details), subtle divider, no duplicate logo, footer with exact philosophy Less Noise More Value (More Value orange).
 - Brand side AB5 explicitly approved on 2026-12-23: Warm White #F8F7F5 and unchanged official bilingual logo; Persian fragment «فراتر از» upper right (Estedad) and English fragment "Beyond the" lower left (Space Grotesk), visually completed by the logo. This composition does not change the fixed official logo or tagline hierarchy.
-- Three personalized executive card design previews prepared and visually checked (CEO, COO, CTO). Adjusted name font sizing for longer names while retaining the approved grid, colors, front and footer. Personal contact information and preview files remain private. Executive role mailboxes are proposed, not activated; confirm before print.
-- Use only shadow-tech.co for executive cards; 85 × 55 mm double-sided matte stock is proposed. Confirm contact text, mailbox activation, individual layout fit, print proof and production before printing.
+- Three personalized executive card design previews prepared and visually checked (CEO, COO, CTO). Adjusted name font sizing for longer names while retaining the approved grid, colors, front and footer. Personal contact information and preview files remain private. Executive mailboxes now exist; verify individually before print.
+- Private AB5 PDFs delivered. Checked three two-page files, 85 × 55 mm trim and 3 mm bleed on all sides. Physical proof and print order unconfirmed.
 - Private contact details, shareholder information and personalized artwork are not recorded or uploaded to GitHub.
 
 ### Telegram Channel — USER-CONFIRMED DIGITAL GOAL (2026-12-23)
@@ -553,7 +577,7 @@ SHADOW / سایه
 - Establish Telegram as a dedicated customer-facing digital channel alongside the Persian-first e-commerce website and physical store. The user explicitly reminded the project to include this goal.
 - Proposed positioning (not yet approved): curated product announcements, pricing/availability linked to verified listings, educational purchasing content, authenticity and warranty information, customer communication and transitions to shadow-tech.ir.
 - The user confirmed securing the Telegram username @sayetech on 2026-12-23. Intended public URL: https://t.me/sayetech. The handle is user-confirmed and the public listing resolves; administrator ownership and access remain unverified. Approved display name: «سایه | SHADOWTECH» (uppercase, no hyphen). Approved profile direction: official standalone S symbol on the light background, with no bilingual lettering in the small circular avatar. Use the full official bilingual logo in the launch post; retain the standalone symbol for product/price templates as a design direction. Public listing checked on 2026-12-23: https://t.me/sayetech resolves to a Telegram channel, title displayed as «SHADOWTECH | سایه», one subscriber at review time, and description includes فراتر از سایه, selected Apple/mobile/accessory products, authenticity/transparency, هیاهوی کمتر، ارزش بیشتر and shadow-tech.ir. RTL display order differs from the written design specification but both names are present. User-supplied Telegram screenshot on 2026-12-23 visually confirms the approved light-background standalone S avatar and bilingual title; visual QA passes. The earlier narrow mobile/Apple wording was rejected and superseded. On 2026-12-23 the user explicitly gave final approval to the revised bio and confirmed applying it to the channel. Approved lines in order: «سایه» / «هیاهوی کمتر، ارزش بیشتر» / «تجربه‌ای فراتر از خرید» / «محصولات منتخب، اصالت و شفافیت در خرید» / shadow-tech.ir. Final text design QA: PASS; implementation is user-confirmed. Independent post-change public readback could not be completed because Telegram listing and preview were inaccessible via the retrieval tool; screenshot or later live readback remains pending. Earlier live-link and screenshot-based name/avatar QA remain valid for the observed state. Administrator ownership has not been independently authenticated. Website readiness, support workflow, content cadence, visual templates and launch timing remain pending.
-- Retail business-card contact hierarchy may include @sayetech after user approval and live-link verification; do not print an unverified address. Preserve separate corporate domain and Iranian retail domain policy.
+- R5 includes @sayetech. Verify channel and contact details before printing.
 - No channel, account, bot or message has been created or published by the assistant.
 
 ### Website Principles
@@ -689,27 +713,18 @@ Status: PENDING
 
 ## 18. Current Next Actions
 
-Current priority override (2026-12-19): main hall baseline and SHADOWTECH feature wall approved (10H); former reception recess/stair feature wall concept approved (10I); executive office Concept F selected for refinement (10J); proceed with final visual confirmation and lounge furniture selection. Detailed execution and measurements pending. Retail measurements pending; product photography deferred.
-
-1. Resume from sections 10D–10E: approved Signature Store Concept 2; prepare measured low-cost implementation plan and confirm specific sign selection. physical store name «سایه», website name SHADOWTECH confirmed; review compact sign concept and confirm dimensions/placement, then complete sign design and proceed to product photography direction. Refined B remains visually approved; actual browser/device and real-world physical proofs remain pending; preserve approved assets.
-2. Initial digital QA of all three kits is complete (conditional pass). Complete remaining desktop/editor, vector refinement, cross-format and print QA at the appropriate production stage; then proceed with product photography direction and remaining visual identity work.
-3. Apply the approved seven-color palette to visual identity deliverables.
-4. Apply the approved three-font typography system.
-5. Prepare production-ready vector logo files.
-6. Prepare light, dark, and monochrome logo variants.
-7. Finalize brand icon and favicon.
-8. Finalize packaging and shopping bags.
-9. Finalize store signage and business cards.
-10. Resume retail/customer-facing card design now, per explicit user priority on 2026-12-23. Preserve the approved D card family and retail domain; propose @sayetech integration. Telegram opening post and content work are deferred, not cancelled; independently check final bio when accessible. Do not publish or print without user authorization.
-11. Complete Visual Identity Guidelines.
-12. Begin website architecture and UI/UX; plan deployment for the purchased shadow-tech.ir and shadow-tech.co domains (section 11).
+1. **اول دریافت ایمیل** — تیکت نت‌افراز برای دریافت فروشگاه و گزارش سفید SMTP ثبت شده. آخرین پاسخ فنی و اعلان‌های تأخیر Gmail را با دسترسی مجاز بررسی کن. دو گزارش تأخیر برای مقصد پشتیبانی نشان دادند اتصال برقرار شد اما تراکنش به علت زمان‌پایان یا کیفیت ارتباط کامل نشد. MX و تحویل محلی در پنل فعال دیده شدند. علت قطعی مشخص نیست. تیکت تکمیلی یا انتقال سرور تأیید نشده است.
+2. **دو مورد را جدا نگه دار** — ایمیل دارای ZIP امضا به صندوق مدیرعامل در Sent مشاهده شد. کاربر دریافت آن را تأیید نکرده و برای این پیام خطای مشخصی مشاهده نشد. مشکل پیوست یا خرابی مشترک دو دامنه اثبات نشده است. شناسه‌ها و زمان‌های دقیق را از پیام اصلی خصوصی بگیر. آزمون متن ساده تازه روی هر دو دامنه، سپس مقایسه پیوست و بررسی لاگ تحویل، Inbox و Spam را پیگیری کن. نتیجه هر صندوق را جدا ثبت کن.
+3. **معیار تکمیل** — دریافت و پاسخ خارجی پشتیبانی، بازآزمایی مدیرعامل، تست مستقل Gmail و دو صندوق دیگر، بررسی کپی پشتیبان و بازیابی، امنیت دسترسی و سیاست گزارش‌گیری DMARC. بدون بررسی منابع ارسال، سیاست را سخت‌گیرانه نکن. نصب BC2 ابتدا برای مدیرعامل و بررسی گیرنده روی گوشی و دسکتاپ، سپس دو مدیر دیگر. نسخه فارسی پشتیبانی هنوز طراحی نشده است.
+4. **مسیرهای باز با نظر کاربر** — طراحی فرایند خدمات مشتری، ست اداری و پیش‌فاکتور، محتوای تلگرام یا معماری فروشگاه و پنل. پست افتتاحیه عقب افتاده است. هیچ‌یک به‌عنوان مرحله منتخب جدید ثبت نشود مگر با تصمیم کاربر.
+5. **فضا و چاپ** — اجرای دفتر طبق گزارش کاربر در جریان است. تصاویر جدید، اندازه‌برداری، سلامت سقف و مسیر رفت‌وآمد بررسی شود. سالن بدون کانتر، حفظ هر دو پنجره، میز کنفرانس کنار مدیریت و گاوصندوق گوشه راست اتاق ثابت‌اند. نقشه جهان، کاربرد فارسی روی دیوار، رنگ نهایی قرنیزها و خرید نشیمن نیاز به تعیین تکلیف دارند. برای مغازه منتظر ابعاد واقعی و برای R5 منتظر موبایل اختصاصی بمان. آزمایش چاپ، بردار، آیکون، بسته‌بندی، عکاسی محصول و راهنمای برند همچنان بازند.
 
 ## 19. Open Issues and Dependencies
 
 - Trademark availability is not verified.
 - Both domains purchased per user confirmation (section 11); registrar ownership, expiry and technical configuration remain to be verified.
-- Social media username availability is not verified.
-- Contact information shown in design previews is illustrative.
+- Telegram @sayetech confirmed by user. Other handles unresolved.
+- Confirm operational contacts before release using private approved artwork.
 - Final production logo files are not yet available.
 - Color codes and font families are approved; implementation and license-file checks remain pending.
 - Technical stack compatibility requires validation.
@@ -1095,5 +1110,10 @@ Current priority override (2026-12-19): main hall baseline and SHADOWTECH featur
 
 - 2026-12-26: User approved executive email signature BC2. Bilingual logo, serif name, uppercase role, orange vertical rule, corporate email and website, centered italic Less Noise More Value. Serif is limited to this design. CEO/COO/CTO HTML, plain text and installation guide prepared. Actual Roundcube installation and client rendering tests pending.
 - User uses Roundcube via iPhone Home Screen, no custom icon requested. Apple Mail sync unresolved. Retail inbound ticket still pending verification.
+
+### Version 1.68
+
+- 2026-12-26: Cross-checked sections 1–20 and v1.0–1.67 against available evidence. Consolidated conflicting earlier checkpoints, email state, retail R5, BC2 and physical work. No new business selection. Preserved historical entries. Verified main file identities for all seven referenced ZIPs and five associated review/application PNGs against historical Git blob IDs. Approved logo matches local copy. No new production certification or live DNS claim.
+- Recovery order: section 0, section 18, latest history, relevant specifications and private assets. Preserve later changes when consulting the v1.68 snapshot.
 
 ## End of Project Master
