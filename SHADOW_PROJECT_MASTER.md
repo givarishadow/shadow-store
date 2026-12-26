@@ -1,7 +1,7 @@
 
 # SHADOW — Project Master
 
-Version: 1.66
+Version: 1.67
 Last updated: 2026-12-26
 Project language: Persian (fa), RTL
 Document status: Active
@@ -1090,5 +1090,10 @@ Current priority override (2026-12-19): main hall baseline and SHADOWTECH featur
 ### Version 1.66
 
 - 2026-12-26: User submitted a Netafraz ticket on missing retail inbound mail and blank incoming SMTP log. DirectAdmin screenshot shows local mail enabled and MX 10 mail.shadow-tech.ir. Await provider findings and confirm receipt before closing retail QA.
+
+### Version 1.67
+
+- 2026-12-26: User approved executive email signature BC2. Bilingual logo, serif name, uppercase role, orange vertical rule, corporate email and website, centered italic Less Noise More Value. Serif is limited to this design. CEO/COO/CTO HTML, plain text and installation guide prepared. Actual Roundcube installation and client rendering tests pending.
+- User uses Roundcube via iPhone Home Screen, no custom icon requested. Apple Mail sync unresolved. Retail inbound ticket still pending verification.
 
 ## End of Project Master
