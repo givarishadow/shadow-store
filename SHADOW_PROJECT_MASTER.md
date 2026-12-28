@@ -1,7 +1,7 @@
 
 # SHADOW — Project Master
 
-Version: 2.10
+Version: 2.11
 Last updated: 2026-12-28
 Project language: Persian (fa), RTL
 Document status: Active
@@ -10,7 +10,7 @@ Document status: Active
 
 اول آخرین نسخه همین فایل را از شاخه main در givarishadow/shadow-store بخوان. سپس بخش ۱۸، آخرین یادداشت‌های بخش ۲۰ و جزئیات همان حوزه را بررسی کن. تاریخچه برای ردیابی تصمیم‌هاست. درخواست تازه کاربر و آخرین تصمیم تأییدشده مقدم‌اند. در هر تحویل، نسخه و وضعیت واقعی بخش‌های مرتبط را نیز به‌روز و از مخزن بازخوانی کن. اطلاعات خصوصی، مشخصات شرکا، داده‌های تماس شخصی، تصاویر محیط و اطلاعات ورود را در مخزن عمومی ننویس.
 
-**نقطه توقف در روز ۵ دی ۱۴۰۵** — کاربر پیش از انتخاب مرحله بعد خواست یک ممیزی کامل انجام شود. موضوع باز فوری، قابلیت اتکای دریافت ایمیل خارجی است. از بخش ۱۸ ادامه بده. مبنای اسناد چاپی BC10، B15 و R6 است. آخرین یادداشت ۲.۱۰ را بخوان. سفارش خرید، چاپ، انتشار، ارسال پیام، تغییر تنظیمات و تصمیم‌های حساس به مجوز روشن کاربر نیاز دارند.
+**نقطه توقف در روز ۵ دی ۱۴۰۵** — کاربر پیش از انتخاب مرحله بعد خواست یک ممیزی کامل انجام شود. موضوع باز فوری، قابلیت اتکای دریافت ایمیل خارجی است. از بخش ۱۸ ادامه بده. مبنای اسناد چاپی BC10، B15 و R6 است. آخرین یادداشت ۲.۱۱ را بخوان. سفارش خرید، چاپ، انتشار، ارسال پیام، تغییر تنظیمات و تصمیم‌های حساس به مجوز روشن کاربر نیاز دارند.
 
 | حوزه | تصمیم ماندگار | مرجع |
 |---|---|---|
@@ -503,7 +503,7 @@ Date: 2026-12-15. User approved refined B and requested practical usage design/t
 
 - User approved the corrected baseline render preserving both real high windows on the right wall, then approved the subsequent feature-wall refinement. Maintain both windows in their real positions and dimensions, without covering or shrinking either; existing blinds may be refined later.
 - Remove the existing reception counter entirely. Use a central lounge (two proposed single armchairs, round coffee table, neutral rug) offset to maintain the free route to management. Armchairs are not purchased; final selection pending. Keep the actual white-base wood-top conference table (150 × 80 cm) near the executive glass partition with four purchased black chairs; remove the invented duplicate table. Preserve existing two wooden storage cabinets and architecture.
-- Commercial identity SHADOWTECH replaces the earlier master-logo proposal on the right feature wall, beneath the windows, with graphite diagonal graphic and restrained orange accent. Use official approved combined lockup B from repository; preserve charcoal/graphite lettering, orange crossbar-free A and orange horizontal crossbar only in final H. Rendered approximations (including all-orange TECH or altered S) are not approved logo assets. No unapproved E-Commerce & Digital Solutions caption. Master identity remains at entrance and executive office. Opposite wall retains Less Noise / More Value; narrative Beyond the Shadow remains approved, with any additional lounge placement subject to later refinement.
+- Commercial identity SHADOWTECH replaces the earlier master-logo proposal on the right feature wall, beneath the windows, with graphite diagonal graphic and restrained orange accent. Use official approved combined lockup B from repository; preserve charcoal/graphite lettering, orange crossbar-free A and orange horizontal crossbar only in final H. Rendered approximations (including all-orange TECH or altered S) are not approved logo assets. No unapproved E-Commerce & Digital Solutions caption. Master identity remains at entrance and executive office. Opposite wall superseded by H4-F (v2.11); narrative Beyond the Shadow remains approved, with any additional lounge placement subject to later refinement.
 - Baseline visual concept approved; detailed finishes, exact signage dimensions, furniture purchase, verified measurements, circulation, ceiling moisture remediation, print/installation QA and fabrication remain pending. User may revise details later without reopening the overall concept. Private reference photos and renders not uploaded.
 - See section 18 for remaining site decisions.
 
@@ -1298,5 +1298,9 @@ CARE+ شامل انتقال اطلاعات رایگان با دفعات نامح
 ### v2.10 — تأیید ورودی A3 و شروع سالن اصلی
 
 کانسپت ورودی A3 تأیید شد. لوگوی دوزبانه بالا، شعار Less Noise / More Value در دو خط، تابلوی ورودی / ENTRANCE با فلش نارنجی به راست، نور مخفی گرم و چراغ خطی دیواری مشکی مات با تابش پایین در محل مهتابی. پیش از اجرا ایمنی راه‌پله بررسی شود. مرحله بعد طراحی سالن اصلی بر اساس رنگ اجراشده و دو پنجره موجود، بدون پیشخوان، میز ۱۵۰×۸۰ با چهار صندلی کنار اتاق مدیریت و نشیمن مهمان است.
+
+### v2.11 — تأیید H4-F برای دیوار کنار کتابخانه
+
+راست خط نارنجی موجود، «فراتر از» بالای لوگوتایپ فارسی «سایه». چپ، نشانی shadow-tech.ir با کره زمین ظریف داخل قاب نارنجی متصل به خط عمودی، انتهای چپ گرد و بدون نشانگر ماوس. جایگزین شعار انگلیسی روی این دیوار است. شعار انگلیسی در ورودی A3 و نشان SHADOWTECH روی دیوار زیر پنجره‌ها حفظ می‌شوند. فایل 02-Slogan قدیمی برای سفارش سالن استفاده نشود. پیش از تهیه الگوی برش، عرض دو طرف خط و عرض خود خط اندازه‌گیری شود.
 
 ## End of Project Master
