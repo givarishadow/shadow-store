@@ -1,0 +1,156 @@
+# SHADOW Digital — Master
+Baseline: D-001 | 2026-12-30 | source master v2.46
+Protocol: [Continuity](SHADOW_CONTINUITY_PROTOCOL.md). Shared identity and historical decisions: [Project Master](SHADOW_PROJECT_MASTER.md). No new design approval or deployment implied.
+
+## نقطه ادامه فعال
+- بازبینی SHADOW-Cinema-07.html و SHADOW-Categories.html؛ مگامنوی ۱۲ دسته، ۱۱ مرجع و شلف خاص. زیرگروه‌های نامشخص را حدس نزن. آزمون آیفون واقعی باز است.
+- چهار نمایش مستقل طبق 2.31: گوشی نو انتها (دو خانواده هر برند، سپس مدل)، تمام اقلام کارکرده واقعی جلو، یک نماینده هر دسته لوازم عمومی دیوار راست، لوازم خاص شلف ورودی راست. عکس جعبه و مدل باید مطابق واقعیت باشد.
+- ورود سینمایی 2.40، آغاز هویت بدون مغازه، لوگو چپ و منو راست پس از افتتاحیه؛ دسترسی مستقیم مستقل از رسانه، صفحه اصلی، محصولات، تماس، سبد. نمونه‌ها موجودی واقعی نیستند.
+- فاز صفر: WordPress/WooCommerce تأیید، تست محلی 2.24 موفق؛ میزبانی آزمایشی مستقل، حساب محدود خارجی، تست پیش‌نویس ساختگی و rollback باز. خرید و انتشار مجاز نیست.
+- ایمیل: پاسخ به درخواست لاگ نت‌افراز تأیید نشده؛ مشکلات پشتیبانی و مدیرعامل جدا بررسی شوند. متن ساده، پیوست، لاگ، Inbox/Spam، پشتیبان و DMARC؛ امضای BC2. جزئیات بخش 18 مادر.
+- استاندارد کارکرده 1.80، Pre-Owned 1.77، اسناد RTL7 و کارت RTL6 وابستگی مشترک؛ چاپ در Physical. استودیو A وابستگی فیزیکی.
+- اولویت بعدی: بازبینی مگامنو و چهار مسیر با فایل‌های خصوصی واقعی، سپس کنترل کیفیت و نظر کاربر. سایر مسیرها باز، نه انتخاب جدید.
+
+## منابع تاریخی کامل
+بخش‌های 11 تا 14، 18 تا 20 سند مادر؛ نسخه‌های 2.18 تا 2.24 و 2.28 تا 2.46. جزئیات مرجع در سند مادر حفظ شده‌اند.
+
+## متن مبنای حوزه (از سند مادر 2.46)
+## 11. Digital Experience — communications active, website in local testing
+
+Retail R5 notes below are historical. RTL6 supersedes R5 per v2.14.
+
+### Website Identity
+
+Commercial identity:
+SHADOWTECH
+
+Master brand:
+SHADOW / سایه
+
+### Domain Registration — PURCHASE CONFIRMED BY USER (2026-12-23)
+
+- `shadow-tech.ir` — intended Iranian market domain.
+- `shadow-tech.co` — intended international / future expansion domain.
+- User deliberately selected the same hyphenated spelling for both domains, to keep digital addresses consistent.
+- SHADOWTECH remains the commercial name without a hyphen; SHADOW / سایه remains the master brand. Domain spelling does not change approved logos, typography or taglines.
+### Retail R5, communications and email — current state
+
+- Retail R5 / Digital First approved. Keep AB5 front. Back: Persian philosophy above contact block, landline in LTR groups 4–3–4, Telegram marker and @sayetech directly beneath, shop address opposite, online-store caption and shadow-tech.ir at bottom. Dedicated shop mobile not yet confirmed. No personal numbers or office address on retail card. Existing R5 PDF is a review sheet. General corporate card remains open.
+- Both domains registered via Pars Host per user. Netafraz Silver purchased for email. DirectAdmin confirmed active service, 8192 MB shared, both domains independent. User submitted NS changes. Earlier selection alternatives are historical. Recheck live records when needed. Website deployment, renewals and account security review separate.
+- Executive CEO, COO and CTO mailboxes on shadow-tech.co and support on shadow-tech.ir confirmed created. Observed management quotas 500/300/300 MB. Other suggested aliases, mailbox limits and staff access are not confirmed deployed. Do not copy contact or security data into this repo.
+- CEO and support outbound samples reached one Gmail Inbox with SPF, DKIM and DMARC pass under p=none. Earlier CEO tests landed in Spam and were manually marked not spam. One CEO reply arrived per user. No broad deliverability guarantee. Retail inbound and subsequent CEO attachment receipt unresolved (section 18). No evidence of COO/CTO round-trip tests.
+- BC2 approved for three executives. Official bilingual logo, serif name, uppercase role, fine orange divider, corporate email and website, centered italic philosophy, no phone. Serif exception applies to these signatures only. Private HTML, text and Roundcube installation guide delivered. Embedded images, fonts, responsive layout and links still need recipient-side QA. Actual installation unconfirmed.
+- iPhone and Surface Laptop 1. User added CEO mailbox to Apple Mail but Inbox appeared empty. Direct Roundcube via iPhone home screen works and is preferred for now. Skip icon customization. SSO previously failed. Surface mail client not confirmed configured.
+
+
+### Domain Usage and Business Cards — APPROVED DIRECTION (2026-12-23)
+
+- Corporate/management business cards, corporate identity and commercial correspondence: use only `shadow-tech.co`.
+- E-commerce/retail customer-facing business cards and communications for the Iranian market: use only `shadow-tech.ir`.
+- Do not display both domains on these cards; preserve a clean layout.
+- User selected a unified card family (direction D): management cards with consistent design, general corporate card and retail/e-commerce customer card. Preserve the approved official logos, palette, typography and Light First visual language.
+- See specific card decisions below. No production authorization implied.
+- This is an approved brand/communication usage policy, not a deployed technical routing or canonical-domain configuration.
+
+### Executive Business Card — Hybrid A/B (AB5), DESIGN APPROVED
+
+- User shortlisted A (Light Signature) and B (Graphite Executive), requested A brand side plus B contact side and balanced information distribution.
+- Contact side of AB4 explicitly approved: Shadow Black #222222; Signature Orange #FF901F narrow edge; two optically balanced columns (name/role and contact details), subtle divider, no duplicate logo, footer with exact philosophy Less Noise More Value (More Value orange).
+- Brand side AB5 explicitly approved on 2026-12-23: Warm White #F8F7F5 and unchanged official bilingual logo; Persian fragment «فراتر از» upper right (Estedad) and English fragment "Beyond the" lower left (Space Grotesk), visually completed by the logo. This composition does not change the fixed official logo or tagline hierarchy.
+- Three personalized executive card design previews prepared and visually checked (CEO, COO, CTO). Adjusted name font sizing for longer names while retaining the approved grid, colors, front and footer. Personal contact information and preview files remain private. Executive mailboxes now exist; verify individually before print.
+- Private AB5 PDFs delivered. Checked three two-page files, 85 × 55 mm trim and 3 mm bleed on all sides. Physical proof and print order unconfirmed.
+- Private contact details, shareholder information and personalized artwork are not recorded or uploaded to GitHub.
+
+### Telegram Channel — USER-CONFIRMED DIGITAL GOAL (2026-12-23)
+
+- Establish Telegram as a dedicated customer-facing digital channel alongside the Persian-first e-commerce website and physical store. The user explicitly reminded the project to include this goal.
+- Proposed positioning (not yet approved): curated product announcements, pricing/availability linked to verified listings, educational purchasing content, authenticity and warranty information, customer communication and transitions to shadow-tech.ir.
+- The user confirmed securing the Telegram username @sayetech on 2026-12-23. Intended public URL: https://t.me/sayetech. The handle is user-confirmed and the public listing resolves; administrator ownership and access remain unverified. Approved display name: «سایه | SHADOWTECH» (uppercase, no hyphen). Approved profile direction: official standalone S symbol on the light background, with no bilingual lettering in the small circular avatar. Use the full official bilingual logo in the launch post; retain the standalone symbol for product/price templates as a design direction. Public listing checked on 2026-12-23: https://t.me/sayetech resolves to a Telegram channel, title displayed as «SHADOWTECH | سایه», one subscriber at review time, and description includes فراتر از سایه, selected Apple/mobile/accessory products, authenticity/transparency, هیاهوی کمتر، ارزش بیشتر and shadow-tech.ir. RTL display order differs from the written design specification but both names are present. User-supplied Telegram screenshot on 2026-12-23 visually confirms the approved light-background standalone S avatar and bilingual title; visual QA passes. The earlier narrow mobile/Apple wording was rejected and superseded. On 2026-12-23 the user explicitly gave final approval to the revised bio and confirmed applying it to the channel. Approved lines in order: «سایه» / «هیاهوی کمتر، ارزش بیشتر» / «تجربه‌ای فراتر از خرید» / «محصولات منتخب، اصالت و شفافیت در خرید» / shadow-tech.ir. Final text design QA: PASS; implementation is user-confirmed. Independent post-change public readback could not be completed because Telegram listing and preview were inaccessible via the retrieval tool; screenshot or later live readback remains pending. Earlier live-link and screenshot-based name/avatar QA remain valid for the observed state. Administrator ownership has not been independently authenticated. Website readiness, support workflow, content cadence, visual templates and launch timing remain pending.
+- R5 includes @sayetech. Verify channel and contact details before printing.
+- No channel, account, bot or message has been created or published by the assistant.
+
+### Website Principles
+
+- Persian-first interface
+- RTL layout
+- Responsive design
+- Mobile-friendly experience
+- Minimal and premium visual language
+- Clear product information
+- Transparent purchasing process
+- Accessible navigation
+- Customer trust
+- Consistent brand identity
+
+Detailed website architecture and UI/UX require a separate design phase.
+
+## 12. E-commerce Requirements
+
+۲.۳۳ — جعبه متناسب با سری و مدل از عکس معتبر، نمایش رنگ، حافظه، قیمت و افزودن به سبد، بررسی جزئیات بدنه و نمای نزدیک مدل‌های گارد در طراحی لحاظ شود.
+
+**۲.۳۱ — نقشه کالا و نمایش ویترین تعاملی**
+
+- گوشی نو در انتهای مغازه. برای هر برند دو خانواده در نمای اول نمایش داده شود. انتخاب خانواده مدل‌های همان خانواده را نشان می‌دهد. مثال نمایشی کاربر برای اپل، سری ۱۸ و سری ۱۷ و سپس پرو مکس و پرو در خانواده ۱۸ است. مثال‌ها بیانگر موجودی قطعی نیستند.
+- کالاهای کارکرده در ویترین جلو. همه و فقط اقلام کارکرده موجود در مغازه، هر قلم به‌صورت مستقل، از جمله گوشی، لوازم جانبی، لپ‌تاپ، ایرپاد و اپل واچ. محدودیت قبلی به گوشی لغو شد.
+- لوازم جانبی عمومی روی دیوار راست. در نمای اول از هر دسته یک مدل نماینده نمایش داده شود. با انتخاب آن، مدل‌های همان دسته باز شوند. نمونه‌ها شامل گارد، گلس، باتری، محافظ لنز، آداپتور اپل، تبدیل ۳ به ۲، قلم، پاوربانک و آداپتور سامسونگ هستند.
+- شلف‌های سمت راست ورودی مخصوص لوازم جانبی خاص هستند و به محصولات صوتی محدود نیستند.
+
+**۲.۲۸ — بازدید تعاملی**. کانسپت B (Cinematic Shadow) با معماری قابل تشخیص مغازه و شرکت، نورپردازی سینمایی و حرکت هدایت‌شده میان ویترین‌ها انتخاب شد. جهت طراحی ۲.۲۰ و زیرساخت وردپرس و ووکامرس پابرجاست.
+
+The website must be a functional online store.
+
+Required management capabilities:
+- Product creation and editing
+- Product categorization
+- Price management
+- Inventory management
+- Order management
+- Content management
+- Product image management
+
+Detailed operational requirements must be defined before implementation.
+
+Payment, shipping, warranty, return policies, and customer-account requirements are not yet finalized.
+
+## 13. WordPress + WooCommerce — confirmed v2.16
+
+Custom business logic in a plugin. Hosting and theme pending.
+
+### Historical alternative (superseded)
+
+- Next.js App Router
+- TypeScript
+- Tailwind CSS
+- Supabase
+- PostgreSQL
+- Supabase Auth
+- Supabase Storage
+- GitHub
+- Vercel
+- Codex (cloud environment configured; write access tested)
+- Claude Code (previously proposed, not implemented)
+
+The technical stack is proposed, not implemented.
+
+Validate:
+- Current version compatibility
+- Hosting availability
+- Regional accessibility
+- Hardware compatibility
+- Security requirements
+- Operational costs
+
+Do not claim that any component is implemented until it has been built and tested.
+
+## 14. User Hardware and Workflow
+
+Current development computer:
+Surface Laptop 4, RAM 16 GB, storage 512 GB
+
+Requirements:
+- Windows-compatible workflow
+- Beginner-friendly instructions
+- Step-by-step guidance
+- Copy-paste-ready commands
+- Validate hardware and operating system compatibility before installing heavy development tools.
+
