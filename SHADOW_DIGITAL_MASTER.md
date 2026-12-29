@@ -163,3 +163,7 @@ Requirements:
 - Copy-paste-ready commands
 - Validate hardware and operating system compatibility before installing heavy development tools.
 
+
+
+## D-004 — 2026-12-30 — C-01: ترکیب سه زبان حرکتی (تأیید کاربر)
+ترکیب Kinetic Identity، Product Choreography و The Shadow Effect تأیید شد. وزن ۲۰/۳۵/۴۵ صرفاً پیشنهاد طراحی است، نه الزام تأییدشده. اتودهای شماتیک در گفتگو بررسی شدند؛ نمونه یکپارچه واقعی و آزمون موبایل هنوز انجام نشده. گام بعد C-02: طراحی صفحه اصلی یکپارچه با سه زبان، خرید مستقل و ۹ دسته؛ سپس مقایسه با A. انتخاب نهایی A/C همچنان باز است.
